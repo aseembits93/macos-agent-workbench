@@ -1,0 +1,10 @@
+{
+  "reset_seconds": null,
+  "evaluation_seconds": 0.005406416021287441,
+  "interaction_seconds": 30.793603874975815,
+  "actions": 0,
+  "infrastructure_failure": true,
+  "policy_violation": false,
+  "recorded_frames": 0,
+  "storage_bytes": 2459
+}

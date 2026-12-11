@@ -1,0 +1,96 @@
+{
+  "criteria": [
+    {
+      "name": "square_copy",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "square_product",
+      "weight": 0.04,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "square_layout",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "square_export",
+      "weight": 0.06,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_copy",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_product",
+      "weight": 0.04,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_layout",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_export",
+      "weight": 0.06,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "banner_copy",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "banner_product",
+      "weight": 0.12,
+      "score": 0.7142857142857143,
+      "evidence": "mask_background; mask_detail"
+    },
+    {
+      "name": "banner_layout",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "banner_export",
+      "weight": 0.06,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "cutout_content",
+      "weight": 0.04,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "cutout_transparency",
+      "weight": 0.06,
+      "score": 0.0,
+      "evidence": "Cutout transparency check failed"
+    },
+    {
+      "name": "cutout_matches_project",
+      "weight": 0.04,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    }
+  ],
+  "valid": true,
+  "preservation": []
+}

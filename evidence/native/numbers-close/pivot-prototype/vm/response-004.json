@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "error": "InfrastructureError(\"ssh failed (1): Permission denied: tool 'list_windows' is outside the capability manifest\\n\")",
+  "seconds": 2.0942629580094945
+}

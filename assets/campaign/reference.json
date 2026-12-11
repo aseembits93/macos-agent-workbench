@@ -1,0 +1,84 @@
+{
+  "protected": [
+    {
+      "pixels_sha256": "68258c1e960e0e2319a4568e8acea7691683fb0698c9bb99d3db3f638ce29f11",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1200,
+        1200
+      ],
+      "required_visible": true
+    },
+    {
+      "pixels_sha256": "a934bc9d23652aaf213279b248943f3447033949604a0db2530e00fb7993f39b",
+      "offset": [
+        80,
+        78
+      ],
+      "size": [
+        520,
+        140
+      ],
+      "required_visible": true
+    },
+    {
+      "pixels_sha256": "f1ce5887215baaf068059307aa6e960c6e89fcca1d2254f1214189599eabf031",
+      "offset": [
+        410,
+        550
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "required_visible": false
+    },
+    {
+      "pixels_sha256": "c9bfca1b2604ec6f1d9b6db3d39b15d0127e22699e229ab73ded7611ddc26642",
+      "offset": [
+        410,
+        550
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "required_visible": false
+    }
+  ],
+  "midnight_hash": "f1ce5887215baaf068059307aa6e960c6e89fcca1d2254f1214189599eabf031",
+  "sunrise_hash": "c9bfca1b2604ec6f1d9b6db3d39b15d0127e22699e229ab73ded7611ddc26642",
+  "badge_hash": "9a3b0f511bbf9153ebb3d4cf9453b02e19badfa9dc89f107b23b9c5f83afbc69",
+  "draft_hash": "a1c760e20c634a2f186262f87d4033dbc4a8d892fad2c7b03b8c80fa607f5419",
+  "headline": {
+    "font": "Helvetica Bold",
+    "font_size": 76.0,
+    "color": [
+      0.009134,
+      0.046665,
+      0.042311,
+      1.0
+    ],
+    "offset": [
+      80,
+      330
+    ]
+  },
+  "offer": {
+    "font": "Helvetica Bold",
+    "font_size": 46.0,
+    "color": [
+      0.89627,
+      0.863157,
+      0.737911,
+      1.0
+    ],
+    "offset": [
+      34,
+      44
+    ]
+  }
+}

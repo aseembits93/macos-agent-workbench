@@ -1,0 +1,82 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "window_id=41 pid=1088 elements=234\n\n- [1] AXWindow \"close-01-gold.numbers\" [id=_NS:76 actions=[raise]]\n      - [191] AXRadioButton (Filter) [actions=[press]]\n\n⚠️  AX tree truncated at 300 nodes (app has a very large accessibility tree — Arc, Electron, or similar). Element indices above are still valid. Use pixel clicks for elements not visible in this partial tree.",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "_note": "Prefer `elements` — `tree_markdown` will continue to work but new fields will only be added to the structured side. Issue #22865: use `max_elements` / `max_depth` to bound the AX walk on apps with very large trees.",
+    "background_input": {
+      "exact_window": {
+        "pid": 1088,
+        "status": "matched",
+        "window_id": 41
+      },
+      "observation": {
+        "frame_freshness": "unknown",
+        "one_shot_capture": "unavailable"
+      },
+      "routes": [
+        {
+          "route": "accessibility",
+          "status": "available"
+        },
+        {
+          "route": "window_pointer",
+          "status": "available"
+        },
+        {
+          "reason": "same_pid_keyboard_ambiguity",
+          "route": "pid_keyboard",
+          "status": "refused"
+        }
+      ]
+    },
+    "element_count": 234,
+    "elements": [
+      {
+        "depth": 0,
+        "element_index": 1,
+        "element_token": "s00000002:1",
+        "frame": {
+          "h": 870.0,
+          "w": 1260.0,
+          "x": 90.0,
+          "y": 30.0
+        },
+        "label": "close-01-gold.numbers",
+        "role": "AXWindow"
+      },
+      {
+        "depth": 3,
+        "element_index": 191,
+        "element_token": "s00000002:191",
+        "enabled": true,
+        "frame": {
+          "h": 28.0,
+          "w": 136.0,
+          "x": 1224.0,
+          "y": 95.0
+        },
+        "label": "Filter",
+        "parent_index": 1,
+        "role": "AXRadioButton",
+        "selected": false,
+        "value": "0"
+      }
+    ],
+    "elements_complete": false,
+    "filtered_element_count": 2,
+    "pid": 1088,
+    "returned_element_count": 2,
+    "snapshot_id": "s00000002",
+    "total_element_count": 234,
+    "tree_markdown": "- [1] AXWindow \"close-01-gold.numbers\" [id=_NS:76 actions=[raise]]\n      - [191] AXRadioButton (Filter) [actions=[press]]\n\n⚠️  AX tree truncated at 300 nodes (app has a very large accessibility tree — Arc, Electron, or similar). Element indices above are still valid. Use pixel clicks for elements not visible in this partial tree.",
+    "window_id": 41
+  },
+  "isError": false
+}

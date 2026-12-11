@@ -1,0 +1,233 @@
+{
+  "task": "campaign/release-01",
+  "kind": "trusted_native_fixtures_not_agent_rollouts",
+  "spec_sha256": "2d75da5b52d8fef2c575b0090df81b875376ac9fd261601d2c8bcf80ba1facaf",
+  "source_sha256": {
+    "scripts/gimp_native.py": "df65af6058137378e645ffee1b4bc9bbda01c31a6a6bf479cee361b68a4e59cc",
+    "scripts/campaign_release_native.py": "6aab05a6967a9525490a29b604649f40388ea6a1d1d8296fe1ac76af254e7474",
+    "scripts/release_fixtures.py": "ca74880c97f55f3afba1079a7e633efeff520957804604b39b3e3762c98af686",
+    "src/macos_agent_workbench/release_verifier.py": "127e0f9cb4116481349f93a854d3f29edf9a598c61e5238197f96eeb87ff7e81",
+    "src/macos_agent_workbench/graders/campaign_release.py": "245c30b7fc405ed08627dfe6488c32c20131a72f628968910be3307512420dc1"
+  },
+  "cases": {
+    "gold": {
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "renamed": {
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "reorganized": {
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "alternative_layout": {
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "wrong_offer": {
+      "score": 0.97,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "offer"
+      }
+    },
+    "wrong_coupon": {
+      "score": 0.97,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "coupon"
+      }
+    },
+    "wrong_variant": {
+      "score": 0.92,
+      "strict_success": false,
+      "failed_checks": {
+        "story_product": "requested_product_visible; other_product_hidden"
+      }
+    },
+    "hidden_legal": {
+      "score": 0.94,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "legal",
+        "story_copy": "legal"
+      }
+    },
+    "misaligned_badge": {
+      "score": 0.97,
+      "strict_success": false,
+      "failed_checks": {
+        "square_layout": "badge_upper_right",
+        "story_layout": "badge_upper_right; component_spacing"
+      }
+    },
+    "wrong_canvas": {
+      "score": 0.86,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "legal",
+        "story_layout": "canvas",
+        "story_export": "matches_saved_project"
+      }
+    },
+    "draft_left": {
+      "score": 0.88,
+      "strict_success": false,
+      "failed_checks": {
+        "square_product": "requested_product_visible",
+        "square_layout": "clean_composite; draft_removed",
+        "story_product": "requested_product_visible",
+        "story_layout": "clean_composite; draft_removed"
+      }
+    },
+    "occluded_copy": {
+      "score": 0.2,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "square_product": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "square_layout": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "square_export": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_copy": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_product": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_layout": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_export": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured"
+      }
+    },
+    "faint_overlay": {
+      "score": 0.2,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "square_product": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "square_layout": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "square_export": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_copy": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_product": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_layout": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured",
+        "story_export": "Original logo clipped or obscured; Original Logo appearance obscured; Original Badge appearance obscured"
+      }
+    },
+    "extra_text": {
+      "score": 0.98,
+      "strict_success": false,
+      "failed_checks": {
+        "square_layout": "clean_composite",
+        "story_layout": "clean_composite"
+      }
+    },
+    "flattened": {
+      "score": 0.2,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "square_product": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "square_layout": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "square_export": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_copy": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_product": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_layout": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_export": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed"
+      }
+    },
+    "changed_logo": {
+      "score": 0.2,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Original Logo artwork missing, duplicated, resized or changed",
+        "square_product": "Original Logo artwork missing, duplicated, resized or changed",
+        "square_layout": "Original Logo artwork missing, duplicated, resized or changed",
+        "square_export": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_copy": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_product": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_layout": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_export": "Original Logo artwork missing, duplicated, resized or changed"
+      }
+    },
+    "stale_export": {
+      "score": 0.9,
+      "strict_success": false,
+      "failed_checks": {
+        "square_export": "matches_saved_project"
+      }
+    },
+    "missing_project": {
+      "score": 0.6,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "Missing or corrupt editable project",
+        "story_product": "Missing or corrupt editable project",
+        "story_layout": "Missing or corrupt editable project",
+        "story_export": "Missing or corrupt editable project"
+      }
+    },
+    "missing_exports": {
+      "score": 0.8,
+      "strict_success": false,
+      "failed_checks": {
+        "square_export": "matches_saved_project",
+        "story_export": "matches_saved_project"
+      }
+    },
+    "opaque_cutout": {
+      "score": 0.9,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "wrong_cutout": {
+      "score": 0.9,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_content": "Cutout content check failed"
+      }
+    },
+    "bad_padding": {
+      "score": 0.8,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_content": "Cutout content check failed",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "untouched": {
+      "score": 0.18,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "headline; offer; coupon; legal",
+        "square_product": "requested_product_visible; other_product_hidden",
+        "square_layout": "clean_composite; draft_removed; safe_margins; component_spacing; hierarchy; legal_footer; offer_inside_badge",
+        "story_copy": "headline; offer; coupon; legal",
+        "story_product": "requested_product_visible",
+        "story_layout": "canvas; clean_composite; draft_removed; centered_product; safe_margins; component_spacing; hierarchy; legal_footer; offer_inside_badge",
+        "story_export": "matches_saved_project",
+        "cutout_content": "Cutout content check failed",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "empty": {
+      "score": 0.0,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Missing or corrupt editable project",
+        "square_product": "Missing or corrupt editable project",
+        "square_layout": "Missing or corrupt editable project",
+        "square_export": "Missing or corrupt editable project",
+        "story_copy": "Missing or corrupt editable project",
+        "story_product": "Missing or corrupt editable project",
+        "story_layout": "Missing or corrupt editable project",
+        "story_export": "Missing or corrupt editable project",
+        "cutout_content": "Cutout content check failed",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    }
+  },
+  "status": "passed"
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "transport_and_host_validation_not_task_attempts",
+  "source_commit": "f13870d",
+  "host_tests": 229,
+  "lint": "passed",
+  "codex": {
+    "version": "0.175.0",
+    "requested_model": "gpt-6-sol",
+    "requested_effort": "medium",
+    "probes": [
+      {
+        "path": "codex-gpt6sol-medium-probe-01",
+        "result": "transport passed, admission rejected during review: inherited MCP tools were visible",
+        "vm_started": false
+      },
+      {
+        "path": "codex-gpt6sol-medium-probe-02",
+        "result": "startup rejected: quoted dotted override created an invalid transport key",
+        "vm_started": false
+      },
+      {
+        "path": "codex-gpt6sol-medium-probe-03",
+        "result": "three episode tools only; runtime inherited MCP entries disabled",
+        "vm_started": false
+      },
+      {
+        "path": "codex-production-transport-probe-01",
+        "result": "production client passed image delivery, fixed wait action and finish; resolved model/effort and disabled MCP inventory validated",
+        "vm_started": false
+      }
+    ],
+    "image_history": {
+      "auto_compact_token_limit": 40000,
+      "image_aware_compaction": true,
+      "provider_maximum_images_per_request": 50,
+      "probe": "codex-image-history-probe-01",
+      "probe_images": 110,
+      "completed_native_compactions": 4,
+      "status": "passed"
+    }
+  },
+  "claude": {
+    "version": "2.1.341",
+    "probe": "sonnet55-medium-probe-01",
+    "resolved_model": "claude-sonnet-5-5",
+    "requested_effort": "medium",
+    "effort_evidence": "Explicit --effort medium CLI argument; stream does not echo a resolved effort value",
+    "vm_started": false
+  },
+  "followup_validation": {
+    "input_validation": "Regression compares exact rejection with mcp.Server.call_tool default validator; invalid scroll never reaches reset/dispatch, corrected input succeeds.",
+    "shutdown": "Repeated shutdown during terminal grading cannot cancel grading/cleanup a second time.",
+    "native_review": "../trajectories/refinement-v21/mixed-medium-batch-01/adapter-parity-review.json"
+  }
+}

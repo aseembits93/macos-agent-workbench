@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "output": "{\n  \"daemon_running\": false,\n  \"reason\": \"no CuaDriver daemon is running under the driver's own identity (com.trycua.driver), so its real TCC status can't be read from this process. Run `cua-driver permissions grant` to grant + verify.\",\n  \"status\": \"unknown\"\n}\n",
+  "seconds": 3.4472507500031497
+}

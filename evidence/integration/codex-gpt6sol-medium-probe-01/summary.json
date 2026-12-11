@@ -1,0 +1,88 @@
+{
+  "kind": "transport_probe_not_agent_rollout",
+  "initialize": {
+    "userAgent": "macos_agent_workbench_transport_probe/0.175.0 (Mac OS 27.2.1; arm64) ghostty/1.4.0 (macos_agent_workbench_transport_probe; 0.1.0)",
+    "codexHome": "/Users/example/.codex",
+    "platformFamily": "unix",
+    "platformOs": "macos"
+  },
+  "thread": {
+    "thread": {
+      "id": "01a262e9-f322-7a23-ab3b-0883dc19bedf",
+      "environments": [],
+      "extra": null,
+      "sessionId": "01a262e9-f322-7a23-ab3b-0883dc19bedf",
+      "forkedFromId": null,
+      "attachedToThreadId": null,
+      "parentThreadId": null,
+      "preview": "",
+      "ephemeral": true,
+      "section": null,
+      "sectionEnteredAt": null,
+      "projectId": null,
+      "historyMode": "paginated",
+      "modelProvider": "azure",
+      "model": "gpt-6-sol",
+      "reasoningEffort": "medium",
+      "createdAt": 1796955829,
+      "updatedAt": 1796955829,
+      "recencyAt": 1796955829,
+      "status": {
+        "type": "idle"
+      },
+      "path": null,
+      "cwd": "/var/folders/gt/6989l91x4ls_47vdhp33t7sm0000gn/T/hm-codex-probe-loxdsqef",
+      "cliVersion": "0.175.0",
+      "originator": "macos_agent_workbench_transport_probe",
+      "source": "vscode",
+      "canAcceptDirectInput": true,
+      "threadSource": null,
+      "agentNickname": null,
+      "agentRole": null,
+      "gitInfo": null,
+      "name": null,
+      "daybreakEnabled": null,
+      "daybreakProgramPropagationEnrolled": false,
+      "turns": []
+    },
+    "model": "gpt-6-sol",
+    "modelProvider": "azure",
+    "serviceTier": "default",
+    "disabledPluginIds": [],
+    "cwd": "/var/folders/gt/6989l91x4ls_47vdhp33t7sm0000gn/T/hm-codex-probe-loxdsqef",
+    "runtimeWorkspaceRoots": [],
+    "instructionSources": [],
+    "approvalPolicy": "never",
+    "approvalsReviewer": "user",
+    "sandbox": {
+      "type": "readOnly",
+      "networkAccess": false
+    },
+    "activePermissionProfile": null,
+    "reasoningEffort": "medium",
+    "multiAgentMode": "explicitRequestOnly"
+  },
+  "requested_model": "gpt-6-sol",
+  "requested_effort": "medium",
+  "calls": [
+    "observe",
+    "finish"
+  ],
+  "notification_methods": [
+    "account/rateLimits/updated",
+    "item/agentMessage/delta",
+    "item/completed",
+    "item/started",
+    "item/tool/call",
+    "mcpServer/startupStatus/updated",
+    "rawResponse/completed",
+    "rawResponseItem/completed",
+    "remoteControl/status/changed",
+    "thread/started",
+    "thread/status/changed",
+    "thread/tokenUsage/updated",
+    "turn/completed",
+    "turn/started"
+  ],
+  "status": "completed"
+}

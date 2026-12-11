@@ -1,0 +1,195 @@
+{
+  "task_id": "receivables",
+  "instance_id": "ar-04",
+  "application": "com.apple.Numbers",
+  "instruction": "Complete the Northstar receivables close as of 2026-04-30. The workbook is open. Instructions, Invoices, Payments, and Customer Summary sheets contain all source records. Use formulas to reconcile payments by invoice ID, including payments on the reporting date and excluding later payments. Fill Paid, Outstanding, and Overdue for every invoice. Overdue is Yes only when Due precedes the reporting date and Outstanding is positive; otherwise No. Fill Invoiced, Paid, Outstanding, and Overdue Balance per customer using formulas. Preserve all source records and the reporting date. Save the finished workbook as /Users/agent/Desktop/output/receivables-close.numbers. Use only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+  "deliverables": [
+    "receivables-close.numbers"
+  ],
+  "source": {
+    "reporting_date": "2026-04-30",
+    "invoices": [
+      {
+        "invoice_id": "NS-4011",
+        "customer": "Cedar Books",
+        "issued": "2026-03-31",
+        "due": "2026-04-30",
+        "amount_cents": 19700
+      },
+      {
+        "invoice_id": "NS-4005",
+        "customer": "Cedar Books",
+        "issued": "2026-03-03",
+        "due": "2026-04-02",
+        "amount_cents": 34800
+      },
+      {
+        "invoice_id": "NS-4012",
+        "customer": "Juniper Supply",
+        "issued": "2026-04-12",
+        "due": "2026-05-12",
+        "amount_cents": 82500
+      },
+      {
+        "invoice_id": "NS-4003",
+        "customer": "Juniper Supply",
+        "issued": "2026-03-31",
+        "due": "2026-04-30",
+        "amount_cents": 26500
+      },
+      {
+        "invoice_id": "NS-4009",
+        "customer": "Juniper Supply",
+        "issued": "2026-03-03",
+        "due": "2026-04-02",
+        "amount_cents": 85200
+      },
+      {
+        "invoice_id": "NS-4002",
+        "customer": "Cedar Books",
+        "issued": "2026-03-23",
+        "due": "2026-04-22",
+        "amount_cents": 76200
+      },
+      {
+        "invoice_id": "NS-4006",
+        "customer": "Juniper Supply",
+        "issued": "2026-03-23",
+        "due": "2026-04-22",
+        "amount_cents": 36800
+      },
+      {
+        "invoice_id": "NS-4001",
+        "customer": "Alder Studio",
+        "issued": "2026-03-03",
+        "due": "2026-04-02",
+        "amount_cents": 30300
+      },
+      {
+        "invoice_id": "NS-4008",
+        "customer": "Cedar Books",
+        "issued": "2026-04-12",
+        "due": "2026-05-12",
+        "amount_cents": 22800
+      },
+      {
+        "invoice_id": "NS-4007",
+        "customer": "Alder Studio",
+        "issued": "2026-03-31",
+        "due": "2026-04-30",
+        "amount_cents": 50700
+      },
+      {
+        "invoice_id": "NS-4004",
+        "customer": "Alder Studio",
+        "issued": "2026-04-12",
+        "due": "2026-05-12",
+        "amount_cents": 39200
+      },
+      {
+        "invoice_id": "NS-4010",
+        "customer": "Alder Studio",
+        "issued": "2026-03-23",
+        "due": "2026-04-22",
+        "amount_cents": 45000
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "PAY-4011-1",
+        "invoice_id": "NS-4011",
+        "date": "2026-04-18",
+        "amount_cents": 4925
+      },
+      {
+        "payment_id": "PAY-4008-1",
+        "invoice_id": "NS-4008",
+        "date": "2026-05-09",
+        "amount_cents": 11400
+      },
+      {
+        "payment_id": "PAY-4012-1",
+        "invoice_id": "NS-4012",
+        "date": "2026-05-09",
+        "amount_cents": 41250
+      },
+      {
+        "payment_id": "PAY-4007-3",
+        "invoice_id": "NS-4007",
+        "date": "2026-05-05",
+        "amount_cents": 12675
+      },
+      {
+        "payment_id": "PAY-4011-3",
+        "invoice_id": "NS-4011",
+        "date": "2026-05-05",
+        "amount_cents": 4925
+      },
+      {
+        "payment_id": "PAY-4011-2",
+        "invoice_id": "NS-4011",
+        "date": "2026-04-30",
+        "amount_cents": 4925
+      },
+      {
+        "payment_id": "PAY-4007-1",
+        "invoice_id": "NS-4007",
+        "date": "2026-04-18",
+        "amount_cents": 12675
+      },
+      {
+        "payment_id": "PAY-4003-2",
+        "invoice_id": "NS-4003",
+        "date": "2026-04-30",
+        "amount_cents": 6625
+      },
+      {
+        "payment_id": "PAY-4007-2",
+        "invoice_id": "NS-4007",
+        "date": "2026-04-30",
+        "amount_cents": 12675
+      },
+      {
+        "payment_id": "PAY-4002-1",
+        "invoice_id": "NS-4002",
+        "date": "2026-04-27",
+        "amount_cents": 76200
+      },
+      {
+        "payment_id": "PAY-4003-3",
+        "invoice_id": "NS-4003",
+        "date": "2026-05-05",
+        "amount_cents": 6625
+      },
+      {
+        "payment_id": "PAY-4004-1",
+        "invoice_id": "NS-4004",
+        "date": "2026-05-09",
+        "amount_cents": 19600
+      },
+      {
+        "payment_id": "PAY-4003-1",
+        "invoice_id": "NS-4003",
+        "date": "2026-04-18",
+        "amount_cents": 6625
+      },
+      {
+        "payment_id": "PAY-4010-1",
+        "invoice_id": "NS-4010",
+        "date": "2026-04-27",
+        "amount_cents": 45000
+      },
+      {
+        "payment_id": "PAY-4006-1",
+        "invoice_id": "NS-4006",
+        "date": "2026-04-27",
+        "amount_cents": 36800
+      }
+    ],
+    "customers": [
+      "Cedar Books",
+      "Alder Studio",
+      "Juniper Supply"
+    ]
+  }
+}

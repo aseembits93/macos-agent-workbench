@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "preservation": [],
+      "checks": {
+        "copy": {
+          "headline": true,
+          "offer": true,
+          "coupon": true,
+          "legal": true
+        },
+        "product": {
+          "requested_product_visible": true,
+          "other_product_hidden": true
+        },
+        "layout": {
+          "canvas": true,
+          "clean_composite": true,
+          "draft_removed": true,
+          "centered_product": true,
+          "badge_upper_right": true,
+          "safe_margins": true,
+          "component_spacing": true,
+          "hierarchy": true,
+          "legal_footer": true,
+          "offer_inside_badge": true
+        },
+        "export": {
+          "matches_saved_project": true
+        }
+      }
+    },
+    "story": {
+      "preservation": [],
+      "checks": {
+        "copy": {
+          "headline": true,
+          "offer": false,
+          "coupon": true,
+          "legal": true
+        },
+        "product": {
+          "requested_product_visible": true,
+          "other_product_hidden": true
+        },
+        "layout": {
+          "canvas": true,
+          "clean_composite": true,
+          "draft_removed": true,
+          "centered_product": true,
+          "badge_upper_right": true,
+          "safe_margins": true,
+          "component_spacing": true,
+          "hierarchy": true,
+          "legal_footer": true,
+          "offer_inside_badge": true
+        },
+        "export": {
+          "matches_saved_project": true
+        }
+      }
+    },
+    "banner": {
+      "preservation": [],
+      "checks": {
+        "copy": {
+          "headline": true,
+          "offer": true,
+          "coupon": true,
+          "legal": true
+        },
+        "product": {
+          "requested_product_visible": true,
+          "other_product_hidden": true,
+          "mask_structure": true,
+          "mask_background": true,
+          "mask_detail": true,
+          "mask_edges": true,
+          "mask_shadow": true
+        },
+        "layout": {
+          "canvas": true,
+          "clean_composite": true,
+          "draft_removed": true,
+          "centered_product": true,
+          "badge_upper_right": true,
+          "safe_margins": true,
+          "component_spacing": true,
+          "hierarchy": true,
+          "legal_footer": true,
+          "offer_inside_badge": true
+        },
+        "export": {
+          "matches_saved_project": true
+        }
+      }
+    }
+  },
+  "cutout": {
+    "content": true,
+    "transparency": true,
+    "matches_project": true
+  }
+}

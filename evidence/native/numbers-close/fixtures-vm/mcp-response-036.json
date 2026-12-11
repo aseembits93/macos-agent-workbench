@@ -1,0 +1,19 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "Dragged desktop from (1165.0, 278.0) to (1195.0, 828.0).",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "delivery": {
+      "mode": "not_applicable"
+    },
+    "effect": "unverifiable",
+    "route": "global_input"
+  },
+  "isError": false
+}

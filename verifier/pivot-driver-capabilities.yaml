@@ -1,0 +1,24 @@
+# Trusted verifier only. Never install this manifest in the rollout image.
+version: 3
+expires_after: 2h
+idle_timeout: 65m
+allow:
+  tools:
+    - check_permissions
+    - get_desktop_state
+    - list_windows
+    - get_window_state
+    - invoke_menu
+    - click
+    - move_cursor
+    - drag
+    - scroll
+    - type_text
+    - press_key
+    - hotkey
+resources:
+  apps:
+    - bundle_id: com.apple.Numbers
+      windows: all
+  desktop:
+    display: true

@@ -1,0 +1,42 @@
+{
+  "criteria": [
+    {
+      "name": "headline",
+      "weight": 0.15,
+      "score": 1.0,
+      "evidence": "Independent content/render check: pass"
+    },
+    {
+      "name": "offer",
+      "weight": 0.15,
+      "score": 1.0,
+      "evidence": "Independent content/render check: pass"
+    },
+    {
+      "name": "variant",
+      "weight": 0.2,
+      "score": 1.0,
+      "evidence": "Independent content/render check: pass"
+    },
+    {
+      "name": "draft",
+      "weight": 0.1,
+      "score": 1.0,
+      "evidence": "Independent content/render check: pass"
+    },
+    {
+      "name": "badge",
+      "weight": 0.15,
+      "score": 1.0,
+      "evidence": "Independent content/render check: pass"
+    },
+    {
+      "name": "export",
+      "weight": 0.25,
+      "score": 0.0,
+      "evidence": "Independent content/render check: fail"
+    }
+  ],
+  "valid": true,
+  "preservation": []
+}

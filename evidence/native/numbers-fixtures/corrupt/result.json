@@ -1,0 +1,38 @@
+{
+  "criteria": [
+    {
+      "name": "paid",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Missing, corrupt, or ambiguous workbook evidence"
+    },
+    {
+      "name": "outstanding",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Missing, corrupt, or ambiguous workbook evidence"
+    },
+    {
+      "name": "overdue",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Missing, corrupt, or ambiguous workbook evidence"
+    },
+    {
+      "name": "customers",
+      "weight": 0.25,
+      "score": 0.0,
+      "evidence": "Missing, corrupt, or ambiguous workbook evidence"
+    },
+    {
+      "name": "formulas",
+      "weight": 0.15,
+      "score": 0.0,
+      "evidence": "Missing, corrupt, or ambiguous workbook evidence"
+    }
+  ],
+  "valid": false,
+  "preservation": [
+    "Missing, corrupt, or ambiguous workbook evidence"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "native_fixture_summary": "evidence/native/campaign-release/fixtures-v4/summary.json",
+  "native_cases": 24,
+  "accepted_valid_cases": 4,
+  "host_tests": 139,
+  "source_sha256": {
+    "src/macos_agent_workbench/campaign_release.py": "7ac02611623662c184991967e2fd6bcde5c31e5b84c6777c780a46842f8b300b",
+    "src/macos_agent_workbench/task_specs/campaign_release.json": "9377de5a61e3485ff6380646a0c2c8247a74e8fd7c66a23d7aa75d5d4952dc3d",
+    "src/macos_agent_workbench/release_verifier.py": "127e0f9cb4116481349f93a854d3f29edf9a598c61e5238197f96eeb87ff7e81",
+    "src/macos_agent_workbench/graders/campaign_release.py": "245c30b7fc405ed08627dfe6488c32c20131a72f628968910be3307512420dc1",
+    "scripts/gimp_native.py": "df65af6058137378e645ffee1b4bc9bbda01c31a6a6bf479cee361b68a4e59cc",
+    "scripts/campaign_release_native.py": "6aab05a6967a9525490a29b604649f40388ea6a1d1d8296fe1ac76af254e7474",
+    "scripts/release_fixtures.py": "ca74880c97f55f3afba1079a7e633efeff520957804604b39b3e3762c98af686",
+    "guest/bridge.py": "710dd8be13edff9cbfd3684197aea912a1adfec44e6699542b9444c8ab268252",
+    "verifier/verify.py": "8cf46e20ef81b65d0ae16747d2b056dbce259fd74c423adc5a7a6221f90912a0",
+    "verifier/receive.py": "5809f33c9236aeffb123fbe3034614af21f8c7ef95c7a486c1f187f78c51fb6d",
+    "scripts/provision_verifier.py": "cbed85fc95aaa445745d035fa9012c0d9a8274c84ffa641f97c78c8e22b0eb7f",
+    "src/macos_agent_workbench/tasks.py": "f71680381ad57b7c5707500c9b408e3092d0651e11a1757c4d55d2e69d0d373a",
+    "src/macos_agent_workbench/lume.py": "71ec15c8d013397ffaf205183b819fc4dfd87c26e3afc4f8bcba9136d947c1b8",
+    "scripts/native_release_lifecycle.py": "62eac0978893dade437311a930273759b1f390454e7da3b4fca12724ecfafef0",
+    "tasks/campaign/release-01.json": "e44f9cff360b360c47737d785e750e19f0c9d275d9f3b0e08f940bb22c5876f3"
+  },
+  "numbers_lifecycle": "evidence/vm/campaign-release-v20/numbers-lifecycle-attempt-3/lifecycle.json",
+  "retained_validation_failures": "evidence/vm/campaign-release-v20/retained-validation-failures.json",
+  "completed_utc": "2026-12-10T20:36:21.732735+00:00",
+  "lint": "passed",
+  "task": "campaign/release-01",
+  "golden": "macos_agent_workbench-golden-v20",
+  "verifier": "macos_agent_workbench-verifier-v20-r2",
+  "certification": {
+    "initial": "evidence/vm/campaign-release-v20/certification-initial.json",
+    "reboot": "evidence/vm/campaign-release-v20/certification-reboot.json",
+    "clone": "evidence/vm/campaign-release-v20/certification-clone.json"
+  },
+  "campaign_lifecycle": "evidence/vm/campaign-release-v20/lifecycle-final/lifecycle.json",
+  "genuine_agent_attempt": "evidence/trajectories/campaign-release-v20/summary.json",
+  "model_configuration": "evidence/trajectories/campaign-release-v20/run-config.json",
+  "agent_sample_size": 1,
+  "observed_agent_task_failures": 0,
+  "agent_result": {
+    "episode_id": "8f1d05d17ca048b7b1237f49829d4a77",
+    "artifact_score": 1.0,
+    "reward": 1.0,
+    "strict_success": true,
+    "interaction_policy": "passed",
+    "termination_reason": "finished",
+    "grade": {
+      "criteria": [
+        {
+          "name": "square_copy",
+          "weight": 0.12,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "square_product",
+          "weight": 0.08,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "square_layout",
+          "weight": 0.1,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "square_export",
+          "weight": 0.1,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "story_copy",
+          "weight": 0.12,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "story_product",
+          "weight": 0.08,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "story_layout",
+          "weight": 0.1,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "story_export",
+          "weight": 0.1,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "cutout_content",
+          "weight": 0.1,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        },
+        {
+          "name": "cutout_transparency",
+          "weight": 0.1,
+          "score": 1.0,
+          "evidence": "All checks passed"
+        }
+      ],
+      "valid": true,
+      "preservation": []
+    },
+    "actions": 137,
+    "elapsed_seconds": 1291.292,
+    "infrastructure_error": null
+  },
+  "worker_status": "evidence/vm/campaign-release-v20/completion-worker-status.json",
+  "limitations": "One genuine successful attempt; fixture defects do not establish an agent failure rate. Reasoning effort and model token budget were not explicitly pinned."
+}

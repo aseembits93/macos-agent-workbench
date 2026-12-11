@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "commit": "e03864e37b36f626c3087d703afe7bde83a8b3db",
+  "checkout": "new Git clone; no host .local, .cache or .venv copied",
+  "commands": [
+    {
+      "command": [
+        "git",
+        "clone",
+        "--no-hardlinks",
+        "/Users/example/Downloads/macos_agent_workbench",
+        "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v22-final"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--frozen",
+        "--all-extras"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "src",
+        "scripts",
+        "guest",
+        "verifier",
+        "tests",
+        "examples"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "checked_utc": "2026-12-11T04:53:56.628291+00:00",
+  "tests_passed": 235,
+  "log": "evidence/integration/fresh-checkout-v22-final.log",
+  "log_sha256": "99a13ebb4fb12d72e428a672e350d801974bee0a0423787181c9936700d27ea0",
+  "scope": "Portable clean-checkout validation; native notification provisioning and reset tests recorded separately."
+}

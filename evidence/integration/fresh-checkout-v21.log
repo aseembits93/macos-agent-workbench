@@ -1,0 +1,1286 @@
+Cloning into '.cache/release-checkout-v21'...
+Updating files:  63% (2281/3580)
+Updating files:  64% (2292/3580)
+Updating files:  65% (2327/3580)
+Updating files:  66% (2363/3580)
+Updating files:  67% (2399/3580)
+Updating files:  68% (2435/3580)
+Updating files:  69% (2471/3580)
+Updating files:  70% (2506/3580)
+Updating files:  71% (2542/3580)
+Updating files:  72% (2578/3580)
+Updating files:  73% (2614/3580)
+Updating files:  74% (2650/3580)
+Updating files:  75% (2685/3580)
+Updating files:  76% (2721/3580)
+Updating files:  77% (2757/3580)
+Updating files:  78% (2793/3580)
+Updating files:  79% (2829/3580)
+Updating files:  80% (2864/3580)
+Updating files:  81% (2900/3580)
+Updating files:  82% (2936/3580)
+Updating files:  83% (2972/3580)
+Updating files:  84% (3008/3580)
+Updating files:  85% (3043/3580)
+Updating files:  86% (3079/3580)
+Updating files:  87% (3115/3580)
+Updating files:  88% (3151/3580)
+Updating files:  89% (3187/3580)
+Updating files:  90% (3222/3580)
+Updating files:  91% (3258/3580)
+Updating files:  92% (3294/3580)
+Updating files:  93% (3330/3580)
+Updating files:  94% (3366/3580)
+Updating files:  94% (3396/3580)
+Updating files:  95% (3401/3580)
+Updating files:  96% (3437/3580)
+Updating files:  97% (3473/3580)
+Updating files:  98% (3509/3580)
+Updating files:  99% (3545/3580)
+Updating files: 100% (3580/3580)
+Updating files: 100% (3580/3580), done.
+Using CPython 3.13.7
+Creating virtual environment at: .venv
+   Building macos_agent_workbench-macos @ file:///Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21
+      Built macos_agent_workbench-macos @ file:///Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21
+Prepared 1 package in 813ms
+Installed 54 packages in 156ms
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + compact-json==1.8.2
+ + cramjam==2.15.0
+ + cryptography==51.0.1
+ + enum-tools==0.13.0
+ + h11==0.16.0
+ + macos_agent_workbench-macos==0.1.0 (from file:///Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21)
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + httpx-sse==0.4.3
+ + idna==3.21
+ + importlib-resources==7.1.0
+ + iniconfig==2.3.1
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + mcp==1.23.1
+ + numbers-parser==4.23.2
+ + packaging==26.4
+ + pillow==12.0.0
+ + pluggy==1.7.0
+ + protobuf==7.37.0
+ + pycparser==3.12
+ + pydantic==2.12.5
+ + pydantic-core==2.41.5
+ + pydantic-settings==2.16.4
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pytest==9.0.1
+ + pytest-asyncio==1.3.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + python-multipart==0.0.34
+ + python-snappy==0.7.3
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rpds-py==2026.9.1
+ + ruff==0.14.8
+ + security==1.3.1
+ + setuptools==84.2.1
+ + sigfig==1.4.1
+ + sse-starlette==3.7.1
+ + starlette==1.10.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.56.0
+ + wcwidth==0.9.6
+........................................................................ [ 33%]
+........................................................................ [ 67%]
+......................................................................   [100%]
+214 passed in 12.48s
+All checks passed!
+[
+  {
+    "task_id": "receivables-close",
+    "instance_id": "close-01",
+    "application": "com.apple.Numbers",
+    "instruction": "Prepare Northstar's month-end receivables close as of 2026-11-30 from the open workbook's imported invoices, receipts and credit notes. Follow the policy and report definitions on Brief. Preserve the imports and make exceptions traceable. Complete Invoice Close, Exceptions and Controls using reusable formulas. Create two new native Numbers pivots: customer aging and exception analysis, connected to the complete output tables. Finance needs refreshable reports with totals. Refresh both after your final edits. Keep signed credit balances and unapplied cash visible separately. Keep supplied table names and column headers. Use the supplied output tables; helpers, formulas, sorting and presentation are your choice. Save /Users/agent/Desktop/output/month-end-close.numbers. Use only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+    "deliverables": [
+      "month-end-close.numbers"
+    ],
+    "source": {
+      "schema_version": 1,
+      "instance_id": "close-01",
+      "reporting_date": "2026-11-30",
+      "customers": [
+        {
+          "customer_id": "CUS-102",
+          "name": "Alder Studio"
+        },
+        {
+          "customer_id": "CUS-103",
+          "name": "Cedar Books"
+        },
+        {
+          "customer_id": "CUS-104",
+          "name": "Juniper Supply"
+        },
+        {
+          "customer_id": "CUS-101",
+          "name": "Alder Studio"
+        }
+      ],
+      "invoices": [
+        {
+          "invoice_id": "INV-1003",
+          "customer_id": "CUS-103",
+          "issued": "2026-10-01",
+          "due": "2026-10-31",
+          "amount_cents": 80137
+        },
+        {
+          "invoice_id": "INV-1012",
+          "customer_id": "CUS-104",
+          "issued": "2026-08-02",
+          "due": "2026-09-01",
+          "amount_cents": 147637
+        },
+        {
+          "invoice_id": "INV-1011",
+          "customer_id": "CUS-103",
+          "issued": "2026-10-01",
+          "due": "2026-10-31",
+          "amount_cents": 140137
+        },
+        {
+          "invoice_id": "INV-1008",
+          "customer_id": "CUS-104",
+          "issued": "2026-08-01",
+          "due": "2026-08-31",
+          "amount_cents": 117637
+        },
+        {
+          "invoice_id": "INV-1005",
+          "customer_id": "CUS-101",
+          "issued": "2026-09-01",
+          "due": "2026-10-01",
+          "amount_cents": 95137
+        },
+        {
+          "invoice_id": "INV-1010",
+          "customer_id": "CUS-102",
+          "issued": "2026-12-01",
+          "due": "2026-12-30",
+          "amount_cents": 132637
+        },
+        {
+          "invoice_id": "INV-1002",
+          "customer_id": "CUS-102",
+          "issued": "2026-10-30",
+          "due": "2026-11-29",
+          "amount_cents": 72637
+        },
+        {
+          "invoice_id": "INV-1001",
+          "customer_id": "CUS-101",
+          "issued": "2026-10-31",
+          "due": "2026-11-30",
+          "amount_cents": 65137
+        },
+        {
+          "invoice_id": "INV-1006",
+          "customer_id": "CUS-102",
+          "issued": "2026-08-31",
+          "due": "2026-09-30",
+          "amount_cents": 102637
+        },
+        {
+          "invoice_id": "INV-1007",
+          "customer_id": "CUS-103",
+          "issued": "2026-08-02",
+          "due": "2026-09-01",
+          "amount_cents": 110137
+        },
+        {
+          "invoice_id": "INV-1009",
+          "customer_id": "CUS-101",
+          "issued": "2026-11-05",
+          "due": "2026-12-05",
+          "amount_cents": 125137
+        },
+        {
+          "invoice_id": "INV-1004",
+          "customer_id": "CUS-104",
+          "issued": "2026-09-30",
+          "due": "2026-10-30",
+          "amount_cents": 87637
+        }
+      ],
+      "payments": [
+        {
+          "source_row_id": "ROW-1002",
+          "event_id": "EV-1002",
+          "date": "2026-11-30",
+          "customer_id": "CUS-101",
+          "invoice_id": "INV-1001",
+          "amount_cents": 12117
+        },
+        {
+          "source_row_id": "ROW-1009",
+          "event_id": "EV-1009",
+          "date": "2026-11-26",
+          "customer_id": "CUS-104",
+          "invoice_id": "INV-1011",
+          "amount_cents": 13151
+        },
+        {
+          "source_row_id": "ROW-1007",
+          "event_id": "EV-1007",
+          "date": "2026-11-29",
+          "customer_id": "CUS-101",
+          "invoice_id": "INV-1009",
+          "amount_cents": 19131
+        },
+        {
+          "source_row_id": "ROW-1005",
+          "event_id": "EV-1005",
+          "date": "2026-12-01",
+          "customer_id": "CUS-104",
+          "invoice_id": "INV-1004",
+          "amount_cents": 28111
+        },
+        {
+          "source_row_id": "ROW-1003",
+          "event_id": "EV-1003",
+          "date": "2026-11-27",
+          "customer_id": "CUS-102",
+          "invoice_id": "INV-1002",
+          "amount_cents": 72637
+        },
+        {
+          "source_row_id": "ROW-1006",
+          "event_id": "EV-1006",
+          "date": "2026-11-30",
+          "customer_id": "CUS-101",
+          "invoice_id": "INV-1005",
+          "amount_cents": 23121
+        },
+        {
+          "source_row_id": "ROW-1011",
+          "event_id": "EV-1011",
+          "date": "2026-11-29",
+          "customer_id": "CUS-104",
+          "invoice_id": "",
+          "amount_cents": 11171
+        },
+        {
+          "source_row_id": "ROW-1001",
+          "event_id": "EV-1001",
+          "date": "2026-11-22",
+          "customer_id": "CUS-101",
+          "invoice_id": "INV-1001",
+          "amount_cents": 18123
+        },
+        {
+          "source_row_id": "ROW-1008",
+          "event_id": "EV-1008",
+          "date": "2026-11-29",
+          "customer_id": "CUS-102",
+          "invoice_id": "INV-1010",
+          "amount_cents": 17141
+        },
+        {
+          "source_row_id": "ROW-1004",
+          "event_id": "EV-1004",
+          "date": "2026-11-28",
+          "customer_id": "CUS-103",
+          "invoice_id": "INV-1003",
+          "amount_cents": 92482
+        },
+        {
+          "source_row_id": "ROW-1012",
+          "event_id": "EV-1001",
+          "date": "2026-11-22",
+          "customer_id": "CUS-101",
+          "invoice_id": "INV-1001",
+          "amount_cents": 18123
+        },
+        {
+          "source_row_id": "ROW-1010",
+          "event_id": "EV-1010",
+          "date": "2026-11-25",
+          "customer_id": "CUS-104",
+          "invoice_id": "INV-MISSING",
+          "amount_cents": 15161
+        }
+      ],
+      "credits": [
+        {
+          "credit_id": "CN-1006",
+          "date": "2026-11-29",
+          "customer_id": "CUS-102",
+          "invoice_id": "INV-1010",
+          "amount_cents": 7113
+        },
+        {
+          "credit_id": "CN-1005",
+          "date": "2026-11-29",
+          "customer_id": "CUS-104",
+          "invoice_id": "INV-1009",
+          "amount_cents": 8109
+        },
+        {
+          "credit_id": "CN-1002",
+          "date": "2026-11-28",
+          "customer_id": "CUS-103",
+          "invoice_id": "INV-1007",
+          "amount_cents": 110137
+        },
+        {
+          "credit_id": "CN-1004",
+          "date": "2026-11-29",
+          "customer_id": "CUS-104",
+          "invoice_id": "INV-MISSING",
+          "amount_cents": 9107
+        },
+        {
+          "credit_id": "CN-1003",
+          "date": "2026-12-01",
+          "customer_id": "CUS-101",
+          "invoice_id": "INV-1005",
+          "amount_cents": 18103
+        },
+        {
+          "credit_id": "CN-1001",
+          "date": "2026-11-30",
+          "customer_id": "CUS-102",
+          "invoice_id": "INV-1006",
+          "amount_cents": 21101
+        }
+      ],
+      "starting_state": "blank_close"
+    }
+  },
+  {
+    "task_id": "receivables-close",
+    "instance_id": "close-02",
+    "application": "com.apple.Numbers",
+    "instruction": "Prepare Northstar's month-end receivables close as of 2026-12-31 from the open workbook's imported invoices, receipts and credit notes. Follow the policy and report definitions on Brief. Preserve the imports and make exceptions traceable. Complete Invoice Close, Exceptions and Controls using reusable formulas. Create two new native Numbers pivots: customer aging and exception analysis, connected to the complete output tables. Finance needs refreshable reports with totals. Refresh both after your final edits. Keep signed credit balances and unapplied cash visible separately. Keep supplied table names and column headers. Use the supplied output tables; helpers, formulas, sorting and presentation are your choice. Save /Users/agent/Desktop/output/month-end-close.numbers. Use only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+    "deliverables": [
+      "month-end-close.numbers"
+    ],
+    "source": {
+      "schema_version": 1,
+      "instance_id": "close-02",
+      "reporting_date": "2026-12-31",
+      "customers": [
+        {
+          "customer_id": "CUS-202",
+          "name": "Alder Studio"
+        },
+        {
+          "customer_id": "CUS-204",
+          "name": "Juniper Supply"
+        },
+        {
+          "customer_id": "CUS-201",
+          "name": "Alder Studio"
+        },
+        {
+          "customer_id": "CUS-203",
+          "name": "Cedar Books"
+        }
+      ],
+      "invoices": [
+        {
+          "invoice_id": "INV-2003",
+          "customer_id": "CUS-203",
+          "issued": "2026-11-01",
+          "due": "2026-12-01",
+          "amount_cents": 80274
+        },
+        {
+          "invoice_id": "INV-2008",
+          "customer_id": "CUS-204",
+          "issued": "2026-09-01",
+          "due": "2026-10-01",
+          "amount_cents": 117774
+        },
+        {
+          "invoice_id": "INV-2007",
+          "customer_id": "CUS-203",
+          "issued": "2026-09-02",
+          "due": "2026-10-02",
+          "amount_cents": 110274
+        },
+        {
+          "invoice_id": "INV-2011",
+          "customer_id": "CUS-203",
+          "issued": "2026-11-01",
+          "due": "2026-12-01",
+          "amount_cents": 140274
+        },
+        {
+          "invoice_id": "INV-2014",
+          "customer_id": "CUS-202",
+          "issued": "2026-10-27",
+          "due": "2026-11-26",
+          "amount_cents": 162774
+        },
+        {
+          "invoice_id": "INV-2006",
+          "customer_id": "CUS-202",
+          "issued": "2026-10-01",
+          "due": "2026-10-31",
+          "amount_cents": 102774
+        },
+        {
+          "invoice_id": "INV-2001",
+          "customer_id": "CUS-201",
+          "issued": "2026-12-01",
+          "due": "2026-12-31",
+          "amount_cents": 65274
+        },
+        {
+          "invoice_id": "INV-2013",
+          "customer_id": "CUS-201",
+          "issued": "2026-11-16",
+          "due": "2026-12-16",
+          "amount_cents": 155274
+        },
+        {
+          "invoice_id": "INV-2012",
+          "customer_id": "CUS-204",
+          "issued": "2026-09-02",
+          "due": "2026-10-02",
+          "amount_cents": 147774
+        },
+        {
+          "invoice_id": "INV-2005",
+          "customer_id": "CUS-201",
+          "issued": "2026-10-02",
+          "due": "2026-11-01",
+          "amount_cents": 95274
+        },
+        {
+          "invoice_id": "INV-2009",
+          "customer_id": "CUS-201",
+          "issued": "2026-12-06",
+          "due": "2027-01-05",
+          "amount_cents": 125274
+        },
+        {
+          "invoice_id": "INV-2002",
+          "customer_id": "CUS-202",
+          "issued": "2026-11-30",
+          "due": "2026-12-30",
+          "amount_cents": 72774
+        },
+        {
+          "invoice_id": "INV-2004",
+          "customer_id": "CUS-204",
+          "issued": "2026-10-31",
+          "due": "2026-11-30",
+          "amount_cents": 87774
+        },
+        {
+          "invoice_id": "INV-2010",
+          "customer_id": "CUS-202",
+          "issued": "2027-01-01",
+          "due": "2027-01-30",
+          "amount_cents": 132774
+        }
+      ],
+      "payments": [
+        {
+          "source_row_id": "ROW-2006",
+          "event_id": "EV-2006",
+          "date": "2026-12-31",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2005",
+          "amount_cents": 23242
+        },
+        {
+          "source_row_id": "ROW-2007",
+          "event_id": "EV-2007",
+          "date": "2026-12-30",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2009",
+          "amount_cents": 19262
+        },
+        {
+          "source_row_id": "ROW-2014",
+          "event_id": "EV-2001",
+          "date": "2026-12-23",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2001",
+          "amount_cents": 18246
+        },
+        {
+          "source_row_id": "ROW-2011",
+          "event_id": "EV-2011",
+          "date": "2026-12-30",
+          "customer_id": "CUS-204",
+          "invoice_id": "",
+          "amount_cents": 11342
+        },
+        {
+          "source_row_id": "ROW-2012",
+          "event_id": "EV-2001",
+          "date": "2026-12-23",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2001",
+          "amount_cents": 18246
+        },
+        {
+          "source_row_id": "ROW-2010",
+          "event_id": "EV-2010",
+          "date": "2026-12-26",
+          "customer_id": "CUS-204",
+          "invoice_id": "INV-MISSING",
+          "amount_cents": 15322
+        },
+        {
+          "source_row_id": "ROW-2001",
+          "event_id": "EV-2001",
+          "date": "2026-12-23",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2001",
+          "amount_cents": 18246
+        },
+        {
+          "source_row_id": "ROW-2009",
+          "event_id": "EV-2009",
+          "date": "2026-12-27",
+          "customer_id": "CUS-204",
+          "invoice_id": "INV-2011",
+          "amount_cents": 13302
+        },
+        {
+          "source_row_id": "ROW-2002",
+          "event_id": "EV-2002",
+          "date": "2026-12-31",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2001",
+          "amount_cents": 12234
+        },
+        {
+          "source_row_id": "ROW-2003",
+          "event_id": "EV-2003",
+          "date": "2026-12-28",
+          "customer_id": "CUS-202",
+          "invoice_id": "INV-2002",
+          "amount_cents": 72774
+        },
+        {
+          "source_row_id": "ROW-2005",
+          "event_id": "EV-2005",
+          "date": "2027-01-01",
+          "customer_id": "CUS-204",
+          "invoice_id": "INV-2004",
+          "amount_cents": 28222
+        },
+        {
+          "source_row_id": "ROW-2013",
+          "event_id": "EV-2013",
+          "date": "2026-12-25",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2013",
+          "amount_cents": 33362
+        },
+        {
+          "source_row_id": "ROW-2004",
+          "event_id": "EV-2004",
+          "date": "2026-12-29",
+          "customer_id": "CUS-203",
+          "invoice_id": "INV-2003",
+          "amount_cents": 92619
+        },
+        {
+          "source_row_id": "ROW-2008",
+          "event_id": "EV-2008",
+          "date": "2026-12-30",
+          "customer_id": "CUS-202",
+          "invoice_id": "INV-2010",
+          "amount_cents": 17282
+        }
+      ],
+      "credits": [
+        {
+          "credit_id": "CN-2001",
+          "date": "2026-12-31",
+          "customer_id": "CUS-202",
+          "invoice_id": "INV-2006",
+          "amount_cents": 21202
+        },
+        {
+          "credit_id": "CN-2002",
+          "date": "2026-12-29",
+          "customer_id": "CUS-203",
+          "invoice_id": "INV-2007",
+          "amount_cents": 110274
+        },
+        {
+          "credit_id": "CN-2006",
+          "date": "2026-12-30",
+          "customer_id": "CUS-202",
+          "invoice_id": "INV-2010",
+          "amount_cents": 7226
+        },
+        {
+          "credit_id": "CN-2005",
+          "date": "2026-12-30",
+          "customer_id": "CUS-204",
+          "invoice_id": "INV-2009",
+          "amount_cents": 8218
+        },
+        {
+          "credit_id": "CN-2004",
+          "date": "2026-12-30",
+          "customer_id": "CUS-204",
+          "invoice_id": "INV-MISSING",
+          "amount_cents": 9214
+        },
+        {
+          "credit_id": "CN-2003",
+          "date": "2027-01-01",
+          "customer_id": "CUS-201",
+          "invoice_id": "INV-2005",
+          "amount_cents": 18206
+        }
+      ],
+      "starting_state": "unfinished_draft"
+    }
+  },
+  {
+    "task_id": "receivables-close",
+    "instance_id": "close-03",
+    "application": "com.apple.Numbers",
+    "instruction": "Prepare Northstar's month-end receivables close as of 2027-01-31 from the open workbook's imported invoices, receipts and credit notes. Follow the policy and report definitions on Brief. Preserve the imports and make exceptions traceable. Complete Invoice Close, Exceptions and Controls using reusable formulas. Create two new native Numbers pivots: customer aging and exception analysis, connected to the complete output tables. Finance needs refreshable reports with totals. Refresh both after your final edits. Keep signed credit balances and unapplied cash visible separately. Keep supplied table names and column headers. Use the supplied output tables; helpers, formulas, sorting and presentation are your choice. Save /Users/agent/Desktop/output/month-end-close.numbers. Use only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+    "deliverables": [
+      "month-end-close.numbers"
+    ],
+    "source": {
+      "schema_version": 1,
+      "instance_id": "close-03",
+      "reporting_date": "2027-01-31",
+      "customers": [
+        {
+          "customer_id": "CUS-303",
+          "name": "Cedar Books"
+        },
+        {
+          "customer_id": "CUS-304",
+          "name": "Juniper Supply"
+        },
+        {
+          "customer_id": "CUS-302",
+          "name": "Alder Studio"
+        },
+        {
+          "customer_id": "CUS-301",
+          "name": "Alder Studio"
+        }
+      ],
+      "invoices": [
+        {
+          "invoice_id": "INV-3013",
+          "customer_id": "CUS-301",
+          "issued": "2026-12-17",
+          "due": "2027-01-16",
+          "amount_cents": 155411
+        },
+        {
+          "invoice_id": "INV-3015",
+          "customer_id": "CUS-303",
+          "issued": "2026-10-28",
+          "due": "2026-11-27",
+          "amount_cents": 170411
+        },
+        {
+          "invoice_id": "INV-3010",
+          "customer_id": "CUS-302",
+          "issued": "2027-02-01",
+          "due": "2027-03-02",
+          "amount_cents": 132911
+        },
+        {
+          "invoice_id": "INV-3011",
+          "customer_id": "CUS-303",
+          "issued": "2026-12-02",
+          "due": "2027-01-01",
+          "amount_cents": 140411
+        },
+        {
+          "invoice_id": "INV-3001",
+          "customer_id": "CUS-301",
+          "issued": "2027-01-01",
+          "due": "2027-01-31",
+          "amount_cents": 65411
+        },
+        {
+          "invoice_id": "INV-3007",
+          "customer_id": "CUS-303",
+          "issued": "2026-10-03",
+          "due": "2026-11-02",
+          "amount_cents": 110411
+        },
+        {
+          "invoice_id": "INV-3009",
+          "customer_id": "CUS-301",
+          "issued": "2027-01-06",
+          "due": "2027-02-05",
+          "amount_cents": 125411
+        },
+        {
+          "invoice_id": "INV-3012",
+          "customer_id": "CUS-304",
+          "issued": "2026-10-03",
+          "due": "2026-11-02",
+          "amount_cents": 147911
+        },
+        {
+          "invoice_id": "INV-3008",
+          "customer_id": "CUS-304",
+          "issued": "2026-10-02",
+          "due": "2026-11-01",
+          "amount_cents": 117911
+        },
+        {
+          "invoice_id": "INV-3005",
+          "customer_id": "CUS-301",
+          "issued": "2026-11-02",
+          "due": "2026-12-02",
+          "amount_cents": 95411
+        },
+        {
+          "invoice_id": "INV-3002",
+          "customer_id": "CUS-302",
+          "issued": "2026-12-31",
+          "due": "2027-01-30",
+          "amount_cents": 72911
+        },
+        {
+          "invoice_id": "INV-3004",
+          "customer_id": "CUS-304",
+          "issued": "2026-12-01",
+          "due": "2026-12-31",
+          "amount_cents": 87911
+        },
+        {
+          "invoice_id": "INV-3014",
+          "customer_id": "CUS-302",
+          "issued": "2026-11-27",
+          "due": "2026-12-27",
+          "amount_cents": 162911
+        },
+        {
+          "invoice_id": "INV-3003",
+          "customer_id": "CUS-303",
+          "issued": "2026-12-02",
+          "due": "2027-01-01",
+          "amount_cents": 80411
+        },
+        {
+          "invoice_id": "INV-3016",
+          "customer_id": "CUS-304",
+          "issued": "2026-09-28",
+          "due": "2026-10-28",
+          "amount_cents": 177911
+        },
+        {
+          "invoice_id": "INV-3006",
+          "customer_id": "CUS-302",
+          "issued": "2026-11-01",
+          "due": "2026-12-01",
+          "amount_cents": 102911
+        }
+      ],
+      "payments": [
+        {
+          "source_row_id": "ROW-3016",
+          "event_id": "EV-3016",
+          "date": "2027-02-02",
+          "customer_id": "CUS-304",
+          "invoice_id": "INV-3016",
+          "amount_cents": 22579
+        },
+        {
+          "source_row_id": "ROW-3003",
+          "event_id": "EV-3003",
+          "date": "2027-01-28",
+          "customer_id": "CUS-302",
+          "invoice_id": "INV-3002",
+          "amount_cents": 72911
+        },
+        {
+          "source_row_id": "ROW-3011",
+          "event_id": "EV-3011",
+          "date": "2027-01-30",
+          "customer_id": "CUS-304",
+          "invoice_id": "",
+          "amount_cents": 11513
+        },
+        {
+          "source_row_id": "ROW-3006",
+          "event_id": "EV-3006",
+          "date": "2027-01-31",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3005",
+          "amount_cents": 23363
+        },
+        {
+          "source_row_id": "ROW-3005",
+          "event_id": "EV-3005",
+          "date": "2027-02-01",
+          "customer_id": "CUS-304",
+          "invoice_id": "INV-3004",
+          "amount_cents": 28333
+        },
+        {
+          "source_row_id": "ROW-3014",
+          "event_id": "EV-3001",
+          "date": "2027-01-23",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3001",
+          "amount_cents": 18369
+        },
+        {
+          "source_row_id": "ROW-3008",
+          "event_id": "EV-3008",
+          "date": "2027-01-30",
+          "customer_id": "CUS-302",
+          "invoice_id": "INV-3010",
+          "amount_cents": 17423
+        },
+        {
+          "source_row_id": "ROW-3004",
+          "event_id": "EV-3004",
+          "date": "2027-01-29",
+          "customer_id": "CUS-303",
+          "invoice_id": "INV-3003",
+          "amount_cents": 92756
+        },
+        {
+          "source_row_id": "ROW-3009",
+          "event_id": "EV-3009",
+          "date": "2027-01-27",
+          "customer_id": "CUS-304",
+          "invoice_id": "INV-3011",
+          "amount_cents": 13453
+        },
+        {
+          "source_row_id": "ROW-3013",
+          "event_id": "EV-3013",
+          "date": "2027-01-25",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3013",
+          "amount_cents": 33543
+        },
+        {
+          "source_row_id": "ROW-3007",
+          "event_id": "EV-3007",
+          "date": "2027-01-30",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3009",
+          "amount_cents": 19393
+        },
+        {
+          "source_row_id": "ROW-3015",
+          "event_id": "EV-3015",
+          "date": "2027-01-31",
+          "customer_id": "CUS-303",
+          "invoice_id": "INV-3015",
+          "amount_cents": 21573
+        },
+        {
+          "source_row_id": "ROW-3010",
+          "event_id": "EV-3010",
+          "date": "2027-01-26",
+          "customer_id": "CUS-304",
+          "invoice_id": "INV-MISSING",
+          "amount_cents": 15483
+        },
+        {
+          "source_row_id": "ROW-3001",
+          "event_id": "EV-3001",
+          "date": "2027-01-23",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3001",
+          "amount_cents": 18369
+        },
+        {
+          "source_row_id": "ROW-3002",
+          "event_id": "EV-3002",
+          "date": "2027-01-31",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3001",
+          "amount_cents": 12351
+        },
+        {
+          "source_row_id": "ROW-3012",
+          "event_id": "EV-3001",
+          "date": "2027-01-23",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3001",
+          "amount_cents": 18369
+        }
+      ],
+      "credits": [
+        {
+          "credit_id": "CN-3004",
+          "date": "2027-01-30",
+          "customer_id": "CUS-304",
+          "invoice_id": "INV-MISSING",
+          "amount_cents": 9321
+        },
+        {
+          "credit_id": "CN-3007",
+          "date": "2027-01-28",
+          "customer_id": "CUS-302",
+          "invoice_id": "INV-3014",
+          "amount_cents": 27381
+        },
+        {
+          "credit_id": "CN-3001",
+          "date": "2027-01-31",
+          "customer_id": "CUS-302",
+          "invoice_id": "INV-3006",
+          "amount_cents": 21303
+        },
+        {
+          "credit_id": "CN-3005",
+          "date": "2027-01-30",
+          "customer_id": "CUS-304",
+          "invoice_id": "INV-3009",
+          "amount_cents": 8327
+        },
+        {
+          "credit_id": "CN-3003",
+          "date": "2027-02-01",
+          "customer_id": "CUS-301",
+          "invoice_id": "INV-3005",
+          "amount_cents": 18309
+        },
+        {
+          "credit_id": "CN-3006",
+          "date": "2027-01-30",
+          "customer_id": "CUS-302",
+          "invoice_id": "INV-3010",
+          "amount_cents": 7339
+        },
+        {
+          "credit_id": "CN-3002",
+          "date": "2027-01-29",
+          "customer_id": "CUS-303",
+          "invoice_id": "INV-3007",
+          "amount_cents": 110411
+        }
+      ],
+      "starting_state": "period_rollover"
+    }
+  },
+  {
+    "task_id": "campaign",
+    "instance_id": "release-02",
+    "application": "org.gimp.gimp",
+    "instruction": "Northstar Winter Weekend \u2014 three-format release\nPrepare a coordinated release for square social, portrait story and a wide web banner. Finish a reusable Frost product mask and a matching transparent commerce cutout.\nCreate three separate editable XCF projects from the open master. Change canvas size for each placement; do not scale or distort the artwork. Keep one copy of the original background, logo, badge and all three product layers in every project, with their original pixels and dimensions. Only the requested product is visible. Keep the cream background at (0,0), fully opaque; its extra area may extend outside the canvas. Remove the draft overlay (hide or delete). Use only supplied artwork and the required copy. Text stays editable, fully visible and unobscured. Layer names and grouping are your choice.\nFROST MASK: the hidden Frost supplier proof includes a cream rectangle. Make a reusable, nondestructive layer or group mask for the banner and commerce cutout; retain the proof's source pixels. Keep the entire product and its light label opaque, remove the surrounding cream field, and retain a faint semitransparent shadow. A small antialiased edge within 2 pixels is fine. Do not erase label details, leave a rectangular matte, or turn the shadow opaque. Keep the other original artwork's opacity, masks and filters unchanged; do not add filters.\nFor all placements, keep each foreground component at least 48 pixels inside the canvas and at least 24 pixels apart. The legal line belongs in the bottom 200 pixels. The offer sits inside the badge's upper 120 pixels with at least 16 pixels of inset; leave THIS WEEKEND unobscured. Exact positions and spacing are your choice.\nSQUARE AND STORY: logo in the masthead above the headline; headline and badge above the product; coupon below the product; legal line below the coupon. Center the product horizontally within 24 pixels. Place the badge to the right of the canvas center.\nBANNER: use a horizontal composition. Put logo, headline, coupon and legal line in that top-to-bottom order in a left copy column. Put the badge entirely in the upper half, with its left edge to the right of canvas center. Keep the entire copy column to the left of the badge, and the badge to the left of Frost, with the same minimum gaps. Center Frost vertically within 24 pixels.\nPreserve dimensions: logo 520\u00d7140, badge 280\u00d7180, Midnight/Sunrise 380\u00d7470, Frost proof 420\u00d7510. Choose a readable type scale within the ranges below; sizes are pixels.\n\nSQUARE: 1200\u00d71200; feature Midnight.\nheadline: 'WINTER WEEKEND'; Helvetica Bold, 56\u201384 px, #183d3a.\noffer: '20% OFF'; Helvetica Bold, 46 px, #f3efdf.\ncoupon: 'CODE: MID20'; Helvetica Bold, 24\u201336 px, #183d3a.\nlegal: '12\u201314 DEC 2026 \u00b7 ONLINE ONLY'; Helvetica Regular, 20\u201328 px, #183d3a.\nSave winter-square.xcf and export its matching winter-square.png.\n\nSTORY: 1080\u00d71920; feature Sunrise.\nheadline: 'WINTER WEEKEND'; Helvetica Bold, 56\u201384 px, #183d3a.\noffer: '15% OFF'; Helvetica Bold, 46 px, #f3efdf.\ncoupon: 'CODE: SUN15'; Helvetica Bold, 24\u201336 px, #183d3a.\nlegal: '12\u201314 DEC 2026 \u00b7 ONLINE ONLY'; Helvetica Regular, 20\u201328 px, #183d3a.\nSave winter-story.xcf and export its matching winter-story.png.\n\nBANNER: 1600\u00d7640; feature Frost.\nheadline: 'WINTER WEEKEND'; Helvetica Bold, 56\u201384 px, #183d3a.\noffer: '25% OFF'; Helvetica Bold, 46 px, #f3efdf.\ncoupon: 'CODE: FROST25'; Helvetica Bold, 24\u201336 px, #183d3a.\nlegal: '13\u201314 DEC 2026 \u00b7 ONLINE ONLY'; Helvetica Regular, 20\u201328 px, #183d3a.\nSave winter-banner.xcf and export its matching winter-banner.png.\n\nCUTOUT: frost-cutout.png, 420\u00d7510, containing only the masked Frost proof at its original size and position within that rectangle. Keep 20 pixels of transparent padding on every edge. It must match the masked product in the saved banner project, including its edges and shadow.\nSave all seven deliverables in /Users/agent/Desktop/output/. Check the exports and cutout after your final edits.\nUse only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+    "deliverables": [
+      "winter-square.xcf",
+      "winter-square.png",
+      "winter-story.xcf",
+      "winter-story.png",
+      "winter-banner.xcf",
+      "winter-banner.png",
+      "frost-cutout.png"
+    ],
+    "source": {
+      "schema_version": 2,
+      "task_id": "campaign",
+      "instance_id": "release-02",
+      "title": "Northstar Winter Weekend \u2014 three-format release",
+      "application": "org.gimp.gimp",
+      "brief": "Prepare a coordinated release for square social, portrait story and a wide web banner. Finish a reusable Frost product mask and a matching transparent commerce cutout.",
+      "input": "campaign-master.xcf",
+      "output_directory": "/Users/agent/Desktop/output/",
+      "position_tolerance": 2,
+      "layout_rules": {
+        "safe_margin": 48,
+        "component_gap": 24,
+        "center_tolerance": 24,
+        "footer_band": 200,
+        "offer_padding": 16,
+        "offer_bottom": 120
+      },
+      "font_ranges": {
+        "headline": [
+          56,
+          84
+        ],
+        "offer": [
+          46,
+          46
+        ],
+        "coupon": [
+          24,
+          36
+        ],
+        "legal": [
+          20,
+          28
+        ]
+      },
+      "layouts": [
+        {
+          "id": "square",
+          "canvas": [
+            1200,
+            1200
+          ],
+          "project": "winter-square.xcf",
+          "export": "winter-square.png",
+          "product": "Midnight",
+          "logo_offset": [
+            48,
+            64
+          ],
+          "product_offset": [
+            410,
+            510
+          ],
+          "badge_offset": [
+            872,
+            48
+          ],
+          "texts": {
+            "headline": {
+              "text": "WINTER WEEKEND",
+              "font": "Helvetica Bold",
+              "size": 76,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                280
+              ]
+            },
+            "offer": {
+              "text": "20% OFF",
+              "font": "Helvetica Bold",
+              "size": 46,
+              "color": "#f3efdf",
+              "offset": [
+                34,
+                44
+              ],
+              "relative_to": "badge"
+            },
+            "coupon": {
+              "text": "CODE: MID20",
+              "font": "Helvetica Bold",
+              "size": 28,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                1030
+              ]
+            },
+            "legal": {
+              "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+              "font": "Helvetica Regular",
+              "size": 22,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                1114
+              ]
+            }
+          }
+        },
+        {
+          "id": "story",
+          "canvas": [
+            1080,
+            1920
+          ],
+          "project": "winter-story.xcf",
+          "export": "winter-story.png",
+          "product": "Sunrise",
+          "logo_offset": [
+            48,
+            88
+          ],
+          "product_offset": [
+            350,
+            850
+          ],
+          "badge_offset": [
+            752,
+            496
+          ],
+          "texts": {
+            "headline": {
+              "text": "WINTER WEEKEND",
+              "font": "Helvetica Bold",
+              "size": 64,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                320
+              ]
+            },
+            "offer": {
+              "text": "15% OFF",
+              "font": "Helvetica Bold",
+              "size": 46,
+              "color": "#f3efdf",
+              "offset": [
+                34,
+                44
+              ],
+              "relative_to": "badge"
+            },
+            "coupon": {
+              "text": "CODE: SUN15",
+              "font": "Helvetica Bold",
+              "size": 32,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                1480
+              ]
+            },
+            "legal": {
+              "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+              "font": "Helvetica Regular",
+              "size": 26,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                1760
+              ]
+            }
+          }
+        },
+        {
+          "id": "banner",
+          "composition": "horizontal",
+          "canvas": [
+            1600,
+            640
+          ],
+          "project": "winter-banner.xcf",
+          "export": "winter-banner.png",
+          "product": "Frost",
+          "logo_offset": [
+            48,
+            48
+          ],
+          "product_offset": [
+            1132,
+            65
+          ],
+          "badge_offset": [
+            816,
+            48
+          ],
+          "texts": {
+            "headline": {
+              "text": "WINTER WEEKEND",
+              "font": "Helvetica Bold",
+              "size": 64,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                234
+              ]
+            },
+            "offer": {
+              "text": "25% OFF",
+              "font": "Helvetica Bold",
+              "size": 46,
+              "color": "#f3efdf",
+              "offset": [
+                34,
+                44
+              ],
+              "relative_to": "badge"
+            },
+            "coupon": {
+              "text": "CODE: FROST25",
+              "font": "Helvetica Bold",
+              "size": 28,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                466
+              ]
+            },
+            "legal": {
+              "text": "13\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+              "font": "Helvetica Regular",
+              "size": 22,
+              "color": "#183d3a",
+              "offset": [
+                48,
+                562
+              ]
+            }
+          }
+        }
+      ],
+      "cutout": {
+        "file": "frost-cutout.png",
+        "product": "Frost",
+        "canvas": [
+          420,
+          510
+        ],
+        "offset": [
+          20,
+          20
+        ],
+        "matches_layout": "banner"
+      },
+      "weights": {
+        "square_copy": 0.08,
+        "square_product": 0.04,
+        "square_layout": 0.08,
+        "square_export": 0.06,
+        "story_copy": 0.08,
+        "story_product": 0.04,
+        "story_layout": 0.08,
+        "story_export": 0.06,
+        "banner_copy": 0.08,
+        "banner_product": 0.12,
+        "banner_layout": 0.08,
+        "banner_export": 0.06,
+        "cutout_content": 0.04,
+        "cutout_transparency": 0.06,
+        "cutout_matches_project": 0.04
+      },
+      "background_canvas": [
+        1800,
+        1920
+      ],
+      "products": [
+        "Midnight",
+        "Sunrise",
+        "Frost"
+      ],
+      "masked_product": "Frost",
+      "mask_requirements": {
+        "background_max_bad_fraction": 0.001,
+        "opaque_min_coverage": 0.995,
+        "silhouette_min_iou": 0.985,
+        "shadow_max_mean_alpha_error": 20,
+        "edge_allowance": 2,
+        "background_max_alpha": 4
+      }
+    }
+  }
+]

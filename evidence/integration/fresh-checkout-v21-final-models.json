@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-11T03:01:25.866965+00:00",
+  "commit": "f13870dcdd4130f5d5409c4f307050fcceb494a8",
+  "checkout": "new Git clone; no host .local, .cache or .venv copied",
+  "commands": [
+    {
+      "command": [
+        "git",
+        "clone",
+        "--no-hardlinks",
+        "/Users/example/Downloads/macos_agent_workbench",
+        "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21-final-models"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": "uv sync --frozen --all-extras",
+      "exit_code": 0
+    },
+    {
+      "command": "uv run pytest -q",
+      "exit_code": 0
+    },
+    {
+      "command": "uv run ruff check src scripts guest verifier tests examples",
+      "exit_code": 0
+    }
+  ],
+  "tests_passed": 229,
+  "log": "evidence/integration/fresh-checkout-v21-final-models.log",
+  "log_sha256": "24b01a46be2cd5ac96f2a02b16a3b72615116d6113d8712dacc7a403f92218c6",
+  "scope": "Portable repository/dependency/test validation; native image lifecycle and client image-history test recorded separately."
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="470" viewBox="0 0 380 470"><ellipse cx="190" cy="450" rx="175" ry="16" fill="#183d3a" fill-opacity="0.12"/>
+          <path d="M45 12H335L354 427Q190 458 26 427Z" fill="#355766"/>
+          <path d="M45 12L60 45H321L335 12Z" fill="#a4c6d1"/>
+          <path d="M61 57H319" stroke="#a4c6d1" stroke-width="2"/>
+          <rect x="63" y="123" width="254" height="240" rx="3" fill="#f3efdf"/>
+          <path d="M190 147L199 172L224 181L199 190L190 215L181 190L156 181L181 172Z" fill="#355766"/>
+          <text x="190" y="260" text-anchor="middle" font-family="Helvetica" font-weight="bold" font-size="32" fill="#355766">FROST</text>
+          <text x="190" y="294" text-anchor="middle" font-family="Helvetica" font-size="15" fill="#355766">NORTHSTAR COFFEE</text>
+          <text x="190" y="333" text-anchor="middle" font-family="Helvetica" font-size="17" fill="#355766">WHOLE BEAN / 250 g</text></svg>

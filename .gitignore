@@ -1,0 +1,29 @@
+.venv/
+.cache/
+.local/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+episodes/
+*.ipsw
+*.img
+*.pem
+.DS_Store
+evidence.zip
+
+# Full evidence is retained locally and shipped as private release archives.
+# Keep compact results and the actual native files needed by portable tests.
+evidence/**
+!evidence/**/
+!evidence/**/*.json
+!evidence/**/*.md
+!evidence/**/*.txt
+!evidence/**/*.log
+!evidence/integration/claude-restricted-probe.jsonl
+!evidence/history/*.tar.gz
+!evidence/native/numbers-close/pivot-prototype/*.numbers
+!evidence/native/numbers-close/gold/close-01.numbers
+!evidence/native/numbers-close/gold/close-01-package.numbers/**
+!evidence/native/numbers-close/verification-01/gold01/cutoff.numbers
+

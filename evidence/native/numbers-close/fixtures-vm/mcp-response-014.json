@@ -1,0 +1,19 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "Moved the real desktop pointer to (1085.0, 48.0).",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "delivery": {
+      "mode": "not_applicable"
+    },
+    "effect": "unverifiable",
+    "route": "global_input"
+  },
+  "isError": false
+}

@@ -1,0 +1,19 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "Resolved the live native menu path and dispatched its final accessibility action; verify the command's semantic effect from fresh state.",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "delivery": {
+      "mode": "foreground"
+    },
+    "effect": "unverifiable",
+    "route": "accessibility"
+  },
+  "isError": false
+}

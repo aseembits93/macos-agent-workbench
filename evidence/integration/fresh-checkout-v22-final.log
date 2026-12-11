@@ -1,0 +1,149 @@
+Cloning into '/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v22-final'...
+done.
+Updating files:  26% (956/3600)
+Updating files:  27% (972/3600)
+Updating files:  28% (1008/3600)
+Updating files:  29% (1044/3600)
+Updating files:  30% (1080/3600)
+Updating files:  31% (1116/3600)
+Updating files:  32% (1152/3600)
+Updating files:  33% (1188/3600)
+Updating files:  34% (1224/3600)
+Updating files:  35% (1260/3600)
+Updating files:  36% (1296/3600)
+Updating files:  37% (1332/3600)
+Updating files:  38% (1368/3600)
+Updating files:  39% (1404/3600)
+Updating files:  40% (1440/3600)
+Updating files:  41% (1476/3600)
+Updating files:  42% (1512/3600)
+Updating files:  43% (1548/3600)
+Updating files:  44% (1584/3600)
+Updating files:  45% (1620/3600)
+Updating files:  46% (1656/3600)
+Updating files:  47% (1692/3600)
+Updating files:  48% (1728/3600)
+Updating files:  48% (1743/3600)
+Updating files:  49% (1764/3600)
+Updating files:  50% (1800/3600)
+Updating files:  51% (1836/3600)
+Updating files:  52% (1872/3600)
+Updating files:  53% (1908/3600)
+Updating files:  54% (1944/3600)
+Updating files:  55% (1980/3600)
+Updating files:  56% (2016/3600)
+Updating files:  57% (2052/3600)
+Updating files:  58% (2088/3600)
+Updating files:  59% (2124/3600)
+Updating files:  60% (2160/3600)
+Updating files:  61% (2196/3600)
+Updating files:  62% (2232/3600)
+Updating files:  63% (2268/3600)
+Updating files:  63% (2284/3600)
+Updating files:  64% (2304/3600)
+Updating files:  65% (2340/3600)
+Updating files:  66% (2376/3600)
+Updating files:  66% (2386/3600)
+Updating files:  67% (2412/3600)
+Updating files:  68% (2448/3600)
+Updating files:  69% (2484/3600)
+Updating files:  70% (2520/3600)
+Updating files:  71% (2556/3600)
+Updating files:  72% (2592/3600)
+Updating files:  73% (2628/3600)
+Updating files:  74% (2664/3600)
+Updating files:  75% (2700/3600)
+Updating files:  75% (2732/3600)
+Updating files:  76% (2736/3600)
+Updating files:  77% (2772/3600)
+Updating files:  78% (2808/3600)
+Updating files:  79% (2844/3600)
+Updating files:  80% (2880/3600)
+Updating files:  81% (2916/3600)
+Updating files:  82% (2952/3600)
+Updating files:  83% (2988/3600)
+Updating files:  84% (3024/3600)
+Updating files:  85% (3060/3600)
+Updating files:  86% (3096/3600)
+Updating files:  87% (3132/3600)
+Updating files:  88% (3168/3600)
+Updating files:  89% (3204/3600)
+Updating files:  90% (3240/3600)
+Updating files:  91% (3276/3600)
+Updating files:  92% (3312/3600)
+Updating files:  93% (3348/3600)
+Updating files:  94% (3384/3600)
+Updating files:  94% (3416/3600)
+Updating files:  95% (3420/3600)
+Updating files:  96% (3456/3600)
+Updating files:  97% (3492/3600)
+Updating files:  98% (3528/3600)
+Updating files:  99% (3564/3600)
+Updating files: 100% (3600/3600)
+Updating files: 100% (3600/3600), done.
+Using CPython 3.13.7
+Creating virtual environment at: .venv
+   Building macos_agent_workbench-macos @ file:///Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v22-final
+      Built macos_agent_workbench-macos @ file:///Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v22-final
+Prepared 1 package in 1.42s
+Installed 54 packages in 137ms
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + compact-json==1.8.2
+ + cramjam==2.15.0
+ + cryptography==51.0.1
+ + enum-tools==0.13.0
+ + h11==0.16.0
+ + macos_agent_workbench-macos==0.1.0 (from file:///Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v22-final)
+ + httpcore==1.0.9
+ + httpx==0.29.0
+ + httpx-sse==0.4.3
+ + idna==3.21
+ + importlib-resources==7.1.0
+ + iniconfig==2.3.1
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + mcp==1.23.1
+ + numbers-parser==4.23.2
+ + packaging==26.4
+ + pillow==12.0.0
+ + pluggy==1.7.0
+ + protobuf==7.37.0
+ + pycparser==3.12
+ + pydantic==2.12.5
+ + pydantic-core==2.41.5
+ + pydantic-settings==2.16.4
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pytest==9.0.1
+ + pytest-asyncio==1.3.0
+ + python-dateutil==4.0.0
+ + python-dotenv==1.2.4
+ + python-multipart==0.0.34
+ + python-snappy==0.7.3
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rpds-py==2026.9.1
+ + ruff==0.14.8
+ + security==1.3.1
+ + setuptools==84.2.1
+ + sigfig==1.4.1
+ + sse-starlette==3.7.1
+ + starlette==1.10.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.56.0
+ + wcwidth==0.9.6
+........................................................................ [ 30%]
+........................................................................ [ 61%]
+........................................................................ [ 91%]
+...................                                                      [100%]
+235 passed in 13.02s
+All checks passed!

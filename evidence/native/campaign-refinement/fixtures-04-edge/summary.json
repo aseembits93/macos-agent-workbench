@@ -1,0 +1,14 @@
+{
+  "kind": "trusted_native_fixtures_not_agent_attempts",
+  "task": "campaign/release-02",
+  "spec_sha256": "da72601071d1045dfb03860b8c955d2eedd4042079923bad42f88d53e1084c53",
+  "cases": {
+    "softened_mask_1px": {
+      "seconds": 23.50786058299127,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    }
+  },
+  "status": "passed"
+}

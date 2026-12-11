@@ -1,0 +1,19 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "✅ Sent screen-absolute click at desktop-pixel (2304,842) → screen-point (1152,421) (desktop scope; not driver-verified).",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "delivery": {
+      "mode": "not_applicable"
+    },
+    "effect": "unverifiable",
+    "route": "global_input"
+  },
+  "isError": false
+}

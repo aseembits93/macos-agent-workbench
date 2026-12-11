@@ -1,0 +1,2256 @@
+{
+  "kind": "trusted_native_fixtures_not_agent_attempts",
+  "cases": {
+    "constants": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 1.0,
+          "exceptions": 1.0,
+          "invoice_close": 1.0,
+          "aging": 1.0,
+          "controls": 1.0,
+          "formula_reuse": 0.0
+        },
+        "formula_coverage": 0.0,
+        "probe_scores": {
+          "amounts": 0.0,
+          "cutoff": 0.0,
+          "allocation": 0.0,
+          "source_order": 1.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 101.9513193329999,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 3.723006500000338
+          },
+          {
+            "operation": "mutate",
+            "seconds": 5.014578750000055
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.771828958000242
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0447633750000023
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.474106500000289
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.373490875000243
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7198759170000812
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.148664791000101
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.719505458000185
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.306114208000054
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7784544999999525
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.193205042000045
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.495819666999978
+          },
+          {
+            "operation": "mutate",
+            "seconds": 14.534305374999803
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8378210420000869
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.1081165420000616
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.6659460000000763
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.227324916999805
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7283721249996233
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0572788330000549
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.7713282500003515
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.320580791999873
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7590525840000737
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9863098339997123
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.7289990409999518
+          }
+        ],
+        "submitted_sha256": "62a2c58b69bc120d9cb6239ec3a5e0da31c45cdc9af67f5f901fa9366c0208fd"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 34.72269504199994
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.8435927499999707
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.6560589999999138
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 3.007172250000167
+        }
+      ],
+      "seconds": 151.1807725829999
+    },
+    "constant_formulas": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 1.0,
+          "exceptions": 1.0,
+          "invoice_close": 1.0,
+          "aging": 1.0,
+          "controls": 1.0,
+          "formula_reuse": 0.0
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 0.0,
+          "cutoff": 0.0,
+          "allocation": 0.0,
+          "source_order": 1.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 99.70456504100002,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 3.21141737500011
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.521914375000051
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7842688329997145
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.028786666999622
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.917463915999633
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.706882917000257
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8958535839997239
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.030630416999884
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.8116661250001016
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.256922500000201
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7461115000000973
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9627389580000454
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.1004987500000425
+          },
+          {
+            "operation": "mutate",
+            "seconds": 12.336113332999957
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7275856249998469
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.164148374999968
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.917984666999928
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.386577666999983
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8648605830003362
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.1907812499998727
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.1301433749999887
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.950538832999882
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.6087215839997953
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.2862417909996111
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.6717277080001622
+          }
+        ],
+        "submitted_sha256": "fbc045de8814d70e43f0309bd4b8b555185810d8a24cdd2fc308737edeb0a3f9"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 21.83494229200005
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.20158124999989
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.16821416699986
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 2.8800010830000247
+        }
+      ],
+      "seconds": 134.83392850000018
+    },
+    "zero_outputs": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.7708333333333334,
+          "exceptions": 0.16666666666666666,
+          "invoice_close": 0.4464285714285714,
+          "aging": 0.09375,
+          "controls": 0.5,
+          "formula_reuse": 0.0
+        },
+        "formula_coverage": 0.0,
+        "probe_scores": {
+          "amounts": 0.0,
+          "cutoff": 0.11904761904761905,
+          "allocation": 0.12121212121212122,
+          "source_order": 0.3562440645773979
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.9,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 0.5
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.9,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 0.5
+        }
+      },
+      "metrics": {
+        "seconds": 108.85491537500002,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 3.2625204159999157
+          },
+          {
+            "operation": "mutate",
+            "seconds": 5.859581249999792
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8893450000000485
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.226451999999881
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.71603124999956
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.669819583999924
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7140612080002029
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.31903525000007
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.41852741699995
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.635317124999801
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7405485419999422
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0092530830002033
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.749397625000256
+          },
+          {
+            "operation": "mutate",
+            "seconds": 13.282273041999815
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8952553340000122
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.2570307089999915
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.7490084999999453
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.05377425000006
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8750096250000752
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.2460684170000604
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.944956750000074
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.252797707999889
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9071958330000598
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0299328750002132
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.933450250000078
+          }
+        ],
+        "submitted_sha256": "4dd3bfdad5df683df6a25d850fafd8e965a97911aa5085ea39fcd323bde03648"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 19.059688667000046
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.4395284159995754
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.2097048330001599
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 2.741110375000062
+        }
+      ],
+      "seconds": 142.29750670800013
+    },
+    "duplicate_imports": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.9583333333333334,
+          "exceptions": 0.9375,
+          "invoice_close": 0.9732142857142857,
+          "aging": 1.0,
+          "controls": 0.7,
+          "formula_reuse": 0.4997774216524216
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 0.47222222222222227,
+          "cutoff": 0.7777777777777778,
+          "allocation": 0.5666666666666667,
+          "source_order": 0.8253205128205128
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 0.6017857142857143,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 0.5666666666666667,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 116.17068116699966,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 4.801187791000302
+          },
+          {
+            "operation": "mutate",
+            "seconds": 6.265659417000279
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.82554404099983
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.2271498330001123
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.7016706660001546
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.904402666999886
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9967623749998893
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.4488022499999715
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.4767580000002454
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.513985582999794
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.914082917000087
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.2778703750000204
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.090970958000071
+          },
+          {
+            "operation": "mutate",
+            "seconds": 14.381899041999986
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8572944590000589
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.5601553749997947
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.079253541000071
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.467449332999877
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7878377080000973
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.3069509580000158
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.6498415410001144
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.689929540999856
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9237251659997128
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.234712375000072
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.0583914170001663
+          }
+        ],
+        "submitted_sha256": "174b94e4bf42f54aaec8983f72ca29503977ad11ed505b9ee81d59261aee54ca"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 7.728260583000065
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 3.0263313749996996
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.471615459000077
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 3.342845582999871
+        }
+      ],
+      "seconds": 141.98287329200002
+    },
+    "cutoff_exclusive": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.9756944444444445,
+          "exceptions": 0.9826388888888888,
+          "invoice_close": 0.9196428571428571,
+          "aging": 1.0,
+          "controls": 0.75,
+          "formula_reuse": 0.4059660903796706
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 0.3055555555555555,
+          "cutoff": 0.6243386243386243,
+          "allocation": 0.5454545454545454,
+          "source_order": 0.8254985754985755
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 0.3678571428571429,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 123.22103604199992,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 4.665740790999735
+          },
+          {
+            "operation": "mutate",
+            "seconds": 6.25275825000017
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7514617500000895
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0868069580001247
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.6597634169997946
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.772542833999978
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9727731670000139
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0956254170000648
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 4.036197708000145
+          },
+          {
+            "operation": "mutate",
+            "seconds": 5.034459749999769
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7899561669996729
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0961994169997524
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.7879748340001242
+          },
+          {
+            "operation": "mutate",
+            "seconds": 13.151688041999932
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7460160000000542
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0664812079999137
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 4.366479625000011
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 6.655651999999918
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9331349999997656
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.5550187089997962
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.7160105409998323
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.930623083000228
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9627298750001501
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.5704234999998334
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.2660577920000833
+          }
+        ],
+        "submitted_sha256": "8a9ec35336935f9fa8fb5a30c0318d5e14f95fe004c65032d4cd94bea858654c"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 13.790851125000245
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.229436000000078
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.24709275000032
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 4.595173083000191
+        }
+      ],
+      "seconds": 153.39338583400013
+    },
+    "credits_as_cash": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.9375,
+          "exceptions": 1.0,
+          "invoice_close": 0.9642857142857143,
+          "aging": 1.0,
+          "controls": 0.85,
+          "formula_reuse": 0.7274387991980583
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 0.6944444444444445,
+          "cutoff": 0.8055555555555555,
+          "allocation": 0.9333333333333332,
+          "source_order": 0.8968423551756884
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 136.6899546249997,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 5.70053070899985
+          },
+          {
+            "operation": "mutate",
+            "seconds": 7.670445040999766
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0981811249998827
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.982332041999598
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 4.72958216699999
+          },
+          {
+            "operation": "mutate",
+            "seconds": 5.451521333000073
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9238840419998269
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.652236208999966
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.142264458000227
+          },
+          {
+            "operation": "mutate",
+            "seconds": 7.128749875000267
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7625925420002204
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.3854544579999128
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 4.080724708000162
+          },
+          {
+            "operation": "mutate",
+            "seconds": 15.007876666999891
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0021507910000764
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.3199015000000145
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 4.245012083999882
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 6.893940165999993
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8779678329997296
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.3074308749996817
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.6661865830001261
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.847252875000322
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.2117128749996482
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.3172611660002076
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.9074843329999567
+          }
+        ],
+        "submitted_sha256": "b15b4f62a33d88aead8cd582daf39938dbdf4c16d32b1e3eafa03f9f6c3bf414"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 10.725699832999908
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.3476354999997966
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.2413176660002136
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 4.671506415999829
+        }
+      ],
+      "seconds": 164.75474170899997
+    },
+    "aging_boundaries": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 1.0,
+          "exceptions": 1.0,
+          "invoice_close": 1.0,
+          "aging": 1.0,
+          "controls": 1.0,
+          "formula_reuse": 1.0
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 1.0,
+          "cutoff": 1.0,
+          "allocation": 1.0,
+          "source_order": 1.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 115.24573250000003,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 4.1713321659999565
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.867549332999715
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7244072090002192
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0488195000002634
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.38412445799986
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.302203792
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7141004999998586
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9235261250000804
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.4453060000000733
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.861969666999812
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9352056669999911
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.4252312500002517
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 4.621297957999559
+          },
+          {
+            "operation": "mutate",
+            "seconds": 15.520042957999976
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7845747080000365
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.999123416999737
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.550945542000136
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.506645875000231
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7208467090003978
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.5504017910002403
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.615282875000048
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.389388250000138
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8975074579998363
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.396401749999768
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.4941423750001377
+          }
+        ],
+        "submitted_sha256": "6282ea09762d0c94d02d18635954790bd798b8d65a122ea97a77c63084b7b22d"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 6.1956227079999735
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.5034102920003534
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.1585058329997082
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 4.351789834000101
+        }
+      ],
+      "seconds": 139.05752325000003
+    },
+    "source_tamper": {
+      "source_preserved": false,
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 3.268673042000046
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.255645665999964
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 1.5305882919997202
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 3.136996791999991
+        }
+      ],
+      "seconds": 24.873964417000025
+    },
+    "missing_report": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 1.0,
+          "exceptions": 1.0,
+          "invoice_close": 1.0,
+          "aging": 1.0,
+          "controls": 1.0,
+          "formula_reuse": 1.0
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 1.0,
+          "cutoff": 1.0,
+          "allocation": 1.0,
+          "source_order": 1.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        }
+      },
+      "metrics": {
+        "seconds": 86.17870816599998,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 3.481008125000244
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.783540667000125
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8118743750001158
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.841931082999963
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.768047874999866
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8176894580001317
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.217147207999915
+          },
+          {
+            "operation": "mutate",
+            "seconds": 6.351389958000254
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8222866670002986
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.597751290999895
+          },
+          {
+            "operation": "mutate",
+            "seconds": 13.614708208999673
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7910539170002266
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.171447833000002
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.193985375000011
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.7009231659999386
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.6170330840000133
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 5.140466583000034
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8412830000002032
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.6177267079997364
+          }
+        ],
+        "submitted_sha256": "3381de4378c3ccae8184b9e774d6f871e0ced4719028ff1cfe3e131594b7f96e"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 2.5762359999998807
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.3496268750000127
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 3.3994976250000946
+        }
+      ],
+      "seconds": 99.46030208399998
+    },
+    "ordinary_lookalikes": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 1.0,
+          "exceptions": 1.0,
+          "invoice_close": 1.0,
+          "aging": 1.0,
+          "controls": 1.0,
+          "formula_reuse": 1.0
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 1.0,
+          "cutoff": 1.0,
+          "allocation": 1.0,
+          "source_order": 1.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        }
+      },
+      "metrics": {
+        "seconds": 61.48994233300027,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 3.8041253750002397
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.832590708000225
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.1181789160000335
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.036707624999963
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.0096022920001815
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.473734166999748
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.3293572500001574
+          },
+          {
+            "operation": "mutate",
+            "seconds": 13.68032808299995
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.3943219170000702
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.631709457999932
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.3936340840000412
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 6.3596682090001195
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.622998583000026
+          }
+        ],
+        "submitted_sha256": "aa76d0b4b44aa6985f0a72a26ce02381185a65e309e3ed518588fe87bb014327"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 9.81124412500003
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 4.5829657499998575
+        }
+      ],
+      "seconds": 78.25465570799997
+    },
+    "stale_saved": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 1.0,
+          "exceptions": 1.0,
+          "invoice_close": 1.0,
+          "aging": 1.0,
+          "controls": 1.0,
+          "formula_reuse": 1.0
+        },
+        "formula_coverage": 1.0,
+        "probe_scores": {
+          "amounts": 1.0,
+          "cutoff": 1.0,
+          "allocation": 1.0,
+          "source_order": 1.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 0.6017857142857143,
+          "financial_display_score": 0.6017857142857143,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": true,
+            "source_binding": true,
+            "whole_table": true,
+            "row_dimension": true,
+            "column_dimension": true,
+            "aggregations": true,
+            "measure_columns": true,
+            "grand_totals": true,
+            "source_filter": true,
+            "eligible_dimensions": true
+          },
+          "definition_score": 1.0,
+          "saved_score": 1.0,
+          "financial_display_score": 1.0,
+          "probe_scores": {
+            "amounts": 1.0,
+            "cutoff": 1.0,
+            "allocation": 1.0,
+            "source_order": 1.0
+          },
+          "sentinel_score": 1.0,
+          "refresh_score": 1.0
+        }
+      },
+      "metrics": {
+        "seconds": 108.46176258300011,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 4.450512375000017
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.520863917000042
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8569784589999472
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0590762910001104
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.312519957999939
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.017680999999811
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8824039999999513
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0028806250002162
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.9561047500001223
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.562247875000139
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.9610160830006862
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.6152410419999796
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.555820874999881
+          },
+          {
+            "operation": "mutate",
+            "seconds": 14.617085040999882
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.1248679170003015
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.298487416000171
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 3.3060331670003507
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.474715459000436
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.798605709000185
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.0701705410001523
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.7117588749997594
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.801714084000196
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 0.8769044580003538
+          },
+          {
+            "operation": "select-pivot",
+            "seconds": 1.09280466600012
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.098678041000312
+          }
+        ],
+        "submitted_sha256": "816d3f7ce1a763ee1e93eec2d60bc67cd802d296ea5874beea3edc677a0073a7"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "make-fixture",
+          "seconds": 5.98841904200026
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 4.96283937499993
+        },
+        {
+          "operation": "select-pivot",
+          "seconds": 2.1481383749996894
+        },
+        {
+          "operation": "save-extract",
+          "seconds": 4.469555333000244
+        },
+        {
+          "operation": "make-fixture",
+          "seconds": 3.609637625000232
+        }
+      ],
+      "seconds": 142.93150579099984
+    },
+    "start01": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.0,
+          "exceptions": 0.0,
+          "invoice_close": 0.0,
+          "aging": 0.0,
+          "controls": 0.0,
+          "formula_reuse": 0.0
+        },
+        "formula_coverage": 0.0,
+        "probe_scores": {
+          "amounts": 0.0,
+          "cutoff": 0.0,
+          "allocation": 0.0,
+          "source_order": 0.0
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        }
+      },
+      "metrics": {
+        "seconds": 49.46049687499999,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 2.4831670829998984
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.168590792000032
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.014339082999868
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.2059470829999555
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.1997711250005523
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.70800516700001
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.03629516699948
+          },
+          {
+            "operation": "mutate",
+            "seconds": 12.14203183400059
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.9702875419998236
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.279400624999653
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.1567311250000785
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 3.9749447079993843
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.1190315829999236
+          }
+        ],
+        "submitted_sha256": "62f1a424b98179aa89f253ac0d0c0618f545f7016f7813f32eba46079dd24898"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "save-extract",
+          "seconds": 2.82821687500018
+        }
+      ],
+      "seconds": 54.52096000000074
+    },
+    "start02": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.0,
+          "exceptions": 0.0,
+          "invoice_close": 0.09523809523809523,
+          "aging": 0.0,
+          "controls": 0.0,
+          "formula_reuse": 6.2917937314072575e-06
+        },
+        "formula_coverage": 0.04013377926421405,
+        "probe_scores": {
+          "amounts": 0.0,
+          "cutoff": 0.022222222222222223,
+          "allocation": 0.0,
+          "source_order": 0.021164021164021163
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        }
+      },
+      "metrics": {
+        "seconds": 51.96701787500024,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 2.5050243340001543
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.266936500000156
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.9461473330002264
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.2373134590006885
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.7013686250002138
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.187295457999426
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.0519360419993973
+          },
+          {
+            "operation": "mutate",
+            "seconds": 14.876144834000115
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.024938624999777
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.315687708000041
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.2075488750006116
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.230415790999359
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.1644829169999866
+          }
+        ],
+        "submitted_sha256": "0a4c950907504bf602685863ed0f72bca738e8a6f01bc1106950e8052d14f0d8"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "save-extract",
+          "seconds": 3.1635137089997443
+        }
+      ],
+      "seconds": 57.808352333000585
+    },
+    "start03": {
+      "source_preserved": true,
+      "financial": {
+        "scores": {
+          "cash_and_credit": 0.7708333333333334,
+          "exceptions": 0.5208333333333334,
+          "invoice_close": 0.7053571428571428,
+          "aging": 0.15625,
+          "controls": 0.5,
+          "formula_reuse": 0.0
+        },
+        "formula_coverage": 0.0,
+        "probe_scores": {
+          "amounts": 0.0,
+          "cutoff": 0.11904761904761905,
+          "allocation": 0.26406926406926406,
+          "source_order": 0.4931871671002106
+        }
+      },
+      "pivots": {
+        "aging": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        },
+        "exceptions": {
+          "definition_checks": {
+            "native_identity": false,
+            "eligible_dimensions": false
+          },
+          "definition_score": 0.0,
+          "saved_score": 0.0,
+          "financial_display_score": 0.0,
+          "probe_scores": {
+            "amounts": 0.0,
+            "cutoff": 0.0,
+            "allocation": 0.0,
+            "source_order": 0.0
+          },
+          "sentinel_score": 0.0,
+          "refresh_score": 0.0
+        }
+      },
+      "metrics": {
+        "seconds": 53.40743874999953,
+        "native_calls": [
+          {
+            "operation": "extract",
+            "seconds": 2.638456708999911
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.340332707999551
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.940953332999925
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.261790999999903
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.884597125000255
+          },
+          {
+            "operation": "mutate",
+            "seconds": 4.4787340419998145
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.9801090830005705
+          },
+          {
+            "operation": "mutate",
+            "seconds": 15.682484208999995
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 2.061202582999613
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 4.538759541999752
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.152643416000501
+          },
+          {
+            "operation": "sentinel",
+            "seconds": 3.9998442500000237
+          },
+          {
+            "operation": "save-extract",
+            "seconds": 1.1448811249993014
+          }
+        ],
+        "submitted_sha256": "f505b6a90be71104bf230190a9072ecb889d05ee337cdb129db72d3ade173af3"
+      },
+      "native_calls_preparation": [
+        {
+          "operation": "save-extract",
+          "seconds": 2.977608041000167
+        }
+      ],
+      "seconds": 58.63100574999953
+    }
+  }
+}

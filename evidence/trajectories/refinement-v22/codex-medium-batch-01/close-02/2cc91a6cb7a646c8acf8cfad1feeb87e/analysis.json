@@ -1,0 +1,49 @@
+{
+  "episode_id": "2cc91a6cb7a646c8acf8cfad1feeb87e",
+  "result": {
+    "episode_id": "2cc91a6cb7a646c8acf8cfad1feeb87e",
+    "artifact_score": 0.0,
+    "reward": 0.0,
+    "strict_success": false,
+    "interaction_policy": "unverified",
+    "termination_reason": "infrastructure_failure",
+    "grade": {
+      "criteria": [],
+      "valid": false,
+      "preservation": [
+        "Verification unavailable"
+      ]
+    },
+    "actions": 0,
+    "elapsed_seconds": 30.794,
+    "infrastructure_error": "Episode initialization failed: ssh failed (255): Connection timed out during banner exchange\r\nConnection to 192.168.64.207 port 22 timed out\r\n"
+  },
+  "reset_seconds_to_first_observation": null,
+  "metrics": {
+    "reset_seconds": null,
+    "evaluation_seconds": 0.005406416021287441,
+    "interaction_seconds": 30.793603874975815,
+    "actions": 0,
+    "infrastructure_failure": true,
+    "policy_violation": false,
+    "recorded_frames": 0,
+    "storage_bytes": 2459
+  },
+  "audit_chain_valid": true,
+  "action_kinds": {},
+  "stale_action_rejections": 0,
+  "unfinished_input_calls": 0,
+  "completed_input_calls": 0,
+  "native_event_counts": {
+    "keyboard": 0,
+    "mouse": 0
+  },
+  "median_input_seconds": null,
+  "max_input_seconds": null,
+  "identical_consecutive_frames": 0,
+  "max_recording_gap_seconds": 0,
+  "saved_deliverables": [],
+  "saved_artifact_bytes": 0,
+  "total_bytes": 2705,
+  "review_note": "Repeated frames can be waits, slow native updates, or loops. Inspect video and transcript before attributing a cause."
+}

@@ -1,0 +1,6 @@
+[
+  {"task": "receivables-close", "instance": "close-01", "client": "codex", "model": "gpt-6-sol", "effort": "medium"},
+  {"task": "receivables-close", "instance": "close-02", "client": "codex", "model": "gpt-6-sol", "effort": "medium"},
+  {"task": "receivables-close", "instance": "close-03", "client": "claude", "model": "claude-sonnet-5-5", "effort": "medium"},
+  {"task": "campaign", "instance": "release-02", "client": "claude", "model": "claude-sonnet-5-5", "effort": "medium"}
+]

@@ -1,0 +1,858 @@
+{
+  "source": {
+    "schema_version": 1,
+    "instance_id": "close-02",
+    "reporting_date": "2026-12-31",
+    "customers": [
+      {
+        "customer_id": "CUS-202",
+        "name": "Alder Studio"
+      },
+      {
+        "customer_id": "CUS-204",
+        "name": "Juniper Supply"
+      },
+      {
+        "customer_id": "CUS-201",
+        "name": "Alder Studio"
+      },
+      {
+        "customer_id": "CUS-203",
+        "name": "Cedar Books"
+      }
+    ],
+    "invoices": [
+      {
+        "invoice_id": "INV-2003",
+        "customer_id": "CUS-203",
+        "issued": "2026-11-01",
+        "due": "2026-12-01",
+        "amount_cents": 80274
+      },
+      {
+        "invoice_id": "INV-2008",
+        "customer_id": "CUS-204",
+        "issued": "2026-09-01",
+        "due": "2026-10-01",
+        "amount_cents": 117774
+      },
+      {
+        "invoice_id": "INV-2007",
+        "customer_id": "CUS-203",
+        "issued": "2026-09-02",
+        "due": "2026-10-02",
+        "amount_cents": 110274
+      },
+      {
+        "invoice_id": "INV-2011",
+        "customer_id": "CUS-203",
+        "issued": "2026-11-01",
+        "due": "2026-12-01",
+        "amount_cents": 140274
+      },
+      {
+        "invoice_id": "INV-2014",
+        "customer_id": "CUS-202",
+        "issued": "2026-10-27",
+        "due": "2026-11-26",
+        "amount_cents": 162774
+      },
+      {
+        "invoice_id": "INV-2006",
+        "customer_id": "CUS-202",
+        "issued": "2026-10-01",
+        "due": "2026-10-31",
+        "amount_cents": 102774
+      },
+      {
+        "invoice_id": "INV-2001",
+        "customer_id": "CUS-201",
+        "issued": "2026-12-01",
+        "due": "2026-12-31",
+        "amount_cents": 65274
+      },
+      {
+        "invoice_id": "INV-2013",
+        "customer_id": "CUS-201",
+        "issued": "2026-11-16",
+        "due": "2026-12-16",
+        "amount_cents": 155274
+      },
+      {
+        "invoice_id": "INV-2012",
+        "customer_id": "CUS-204",
+        "issued": "2026-09-02",
+        "due": "2026-10-02",
+        "amount_cents": 147774
+      },
+      {
+        "invoice_id": "INV-2005",
+        "customer_id": "CUS-201",
+        "issued": "2026-10-02",
+        "due": "2026-11-01",
+        "amount_cents": 95274
+      },
+      {
+        "invoice_id": "INV-2009",
+        "customer_id": "CUS-201",
+        "issued": "2026-12-06",
+        "due": "2027-01-05",
+        "amount_cents": 125274
+      },
+      {
+        "invoice_id": "INV-2002",
+        "customer_id": "CUS-202",
+        "issued": "2026-11-30",
+        "due": "2026-12-30",
+        "amount_cents": 72774
+      },
+      {
+        "invoice_id": "INV-2004",
+        "customer_id": "CUS-204",
+        "issued": "2026-10-31",
+        "due": "2026-11-30",
+        "amount_cents": 87774
+      },
+      {
+        "invoice_id": "INV-2010",
+        "customer_id": "CUS-202",
+        "issued": "2027-01-01",
+        "due": "2027-01-30",
+        "amount_cents": 132774
+      }
+    ],
+    "payments": [
+      {
+        "source_row_id": "ROW-2006",
+        "event_id": "EV-2006",
+        "date": "2026-12-31",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2005",
+        "amount_cents": 23242
+      },
+      {
+        "source_row_id": "ROW-2007",
+        "event_id": "EV-2007",
+        "date": "2026-12-30",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2009",
+        "amount_cents": 19262
+      },
+      {
+        "source_row_id": "ROW-2014",
+        "event_id": "EV-2001",
+        "date": "2026-12-23",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2001",
+        "amount_cents": 18246
+      },
+      {
+        "source_row_id": "ROW-2011",
+        "event_id": "EV-2011",
+        "date": "2026-12-30",
+        "customer_id": "CUS-204",
+        "invoice_id": "",
+        "amount_cents": 11342
+      },
+      {
+        "source_row_id": "ROW-2012",
+        "event_id": "EV-2001",
+        "date": "2026-12-23",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2001",
+        "amount_cents": 18246
+      },
+      {
+        "source_row_id": "ROW-2010",
+        "event_id": "EV-2010",
+        "date": "2026-12-26",
+        "customer_id": "CUS-204",
+        "invoice_id": "INV-MISSING",
+        "amount_cents": 15322
+      },
+      {
+        "source_row_id": "ROW-2001",
+        "event_id": "EV-2001",
+        "date": "2026-12-23",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2001",
+        "amount_cents": 18246
+      },
+      {
+        "source_row_id": "ROW-2009",
+        "event_id": "EV-2009",
+        "date": "2026-12-27",
+        "customer_id": "CUS-204",
+        "invoice_id": "INV-2011",
+        "amount_cents": 13302
+      },
+      {
+        "source_row_id": "ROW-2002",
+        "event_id": "EV-2002",
+        "date": "2026-12-31",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2001",
+        "amount_cents": 12234
+      },
+      {
+        "source_row_id": "ROW-2003",
+        "event_id": "EV-2003",
+        "date": "2026-12-28",
+        "customer_id": "CUS-202",
+        "invoice_id": "INV-2002",
+        "amount_cents": 72774
+      },
+      {
+        "source_row_id": "ROW-2005",
+        "event_id": "EV-2005",
+        "date": "2027-01-01",
+        "customer_id": "CUS-204",
+        "invoice_id": "INV-2004",
+        "amount_cents": 28222
+      },
+      {
+        "source_row_id": "ROW-2013",
+        "event_id": "EV-2013",
+        "date": "2026-12-25",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2013",
+        "amount_cents": 33362
+      },
+      {
+        "source_row_id": "ROW-2004",
+        "event_id": "EV-2004",
+        "date": "2026-12-29",
+        "customer_id": "CUS-203",
+        "invoice_id": "INV-2003",
+        "amount_cents": 92619
+      },
+      {
+        "source_row_id": "ROW-2008",
+        "event_id": "EV-2008",
+        "date": "2026-12-30",
+        "customer_id": "CUS-202",
+        "invoice_id": "INV-2010",
+        "amount_cents": 17282
+      }
+    ],
+    "credits": [
+      {
+        "credit_id": "CN-2001",
+        "date": "2026-12-31",
+        "customer_id": "CUS-202",
+        "invoice_id": "INV-2006",
+        "amount_cents": 21202
+      },
+      {
+        "credit_id": "CN-2002",
+        "date": "2026-12-29",
+        "customer_id": "CUS-203",
+        "invoice_id": "INV-2007",
+        "amount_cents": 110274
+      },
+      {
+        "credit_id": "CN-2006",
+        "date": "2026-12-30",
+        "customer_id": "CUS-202",
+        "invoice_id": "INV-2010",
+        "amount_cents": 7226
+      },
+      {
+        "credit_id": "CN-2005",
+        "date": "2026-12-30",
+        "customer_id": "CUS-204",
+        "invoice_id": "INV-2009",
+        "amount_cents": 8218
+      },
+      {
+        "credit_id": "CN-2004",
+        "date": "2026-12-30",
+        "customer_id": "CUS-204",
+        "invoice_id": "INV-MISSING",
+        "amount_cents": 9214
+      },
+      {
+        "credit_id": "CN-2003",
+        "date": "2027-01-01",
+        "customer_id": "CUS-201",
+        "invoice_id": "INV-2005",
+        "amount_cents": 18206
+      }
+    ],
+    "starting_state": "unfinished_draft"
+  },
+  "destination": "/Users/example/Downloads/macos_agent_workbench/assets/receivables-close/close-02/month-end.numbers",
+  "gold": false,
+  "brief": [
+    [
+      "Northstar receivables close",
+      "Month-end policy and report definitions"
+    ],
+    [
+      "Reporting date",
+      "2026-12-31"
+    ],
+    [
+      "Work order",
+      "Complete Invoice Close, Exceptions and Controls with reusable formulas. Create two NEW native Numbers pivots. Refresh after final edits and save month-end-close.numbers in Desktop/output."
+    ],
+    [
+      "Starting work",
+      "Some draft invoice formulas ignore cutoff, duplicate imports and credits. Validate and complete them."
+    ],
+    [
+      "Freedom",
+      "Use the supplied output tables and retain their column meanings. Helpers, formulas, row sorting and presentation are your choice. The two report sheets start empty."
+    ],
+    [
+      "Preserve",
+      "Retain every imported value/ID and this reporting date. Source tables: Customers, Invoices, Payment Import, Credit Notes. Helper columns are allowed. Match by IDs; display names can coincide."
+    ],
+    [
+      "Cutoff",
+      "Include invoice issues, receipts and credits dated ON OR BEFORE the reporting date. Future invoices have no current-close balance."
+    ],
+    [
+      "Duplicates first",
+      "Identical Event IDs are one receipt. Smallest Source Row ID is canonical (IDs are zero padded); all other physical copies are DUPLICATE even if future dated. Preserve every copy. No conflicting imports or reversals occur."
+    ],
+    [
+      "Then future",
+      "After duplicate handling, future receipts/credits are FUTURE: all recognized amounts zero, Needs Review 0."
+    ],
+    [
+      "Allocation checks",
+      "For in-period receipts/credits: blank invoice = NO_INVOICE; unknown invoice = UNKNOWN_INVOICE; wrong customer = CUSTOMER_MISMATCH; future invoice = FUTURE_INVOICE. Use that precedence. These require review."
+    ],
+    [
+      "Receipts",
+      "Canonical in-period receipts are recognized cash, including invalid allocations. Valid allocation = APPLIED; otherwise all cash is unapplied. Never spread unapplied money across other invoices."
+    ],
+    [
+      "Credit notes",
+      "Valid in-period credit = CREDIT_APPLIED. Invalid references are excluded from recognized credit and flagged for review. A credit is never cash."
+    ],
+    [
+      "Invoice Close",
+      "One row per Invoice ID. Customer ID is looked up by ID. Included is numeric 1 for eligible invoices, otherwise 0. Applied Cash and Credits come only from valid in-period allocations."
+    ],
+    [
+      "Balances",
+      "Signed Balance = included gross - Credits - Applied Cash (zero for future invoices). Keep negatives. Positive Balance = max(Signed Balance,0). Credit Balance = max(-Signed Balance,0)."
+    ],
+    [
+      "Days and aging",
+      "Days Past Due = reporting date minus due date for INCLUDED invoices; zero for future invoices. Positive balances: Current when days <= 0, then 1\u201330, 31\u201360, 61\u201390, 91+. Other buckets: Settled for zero, Credit for negative, Outside Close for future invoices."
+    ],
+    [
+      "Exceptions keys",
+      "One row per physical receipt/credit record, including valid/future rows. Source Key = P: + Source Row ID or C: + Credit ID. Customer ID is the imported customer's ID."
+    ],
+    [
+      "Reasons",
+      "Exact codes: APPLIED, CREDIT_APPLIED, FUTURE, DUPLICATE, NO_INVOICE, UNKNOWN_INVOICE, CUSTOMER_MISMATCH, FUTURE_INVOICE. Each record has one primary reason."
+    ],
+    [
+      "Review fields",
+      "Needs Review is numeric 1 for DUPLICATE or any invalid allocation, 0 otherwise. Review Amount is the imported amount for review rows, zero otherwise. It measures records needing investigation, not money lost."
+    ],
+    [
+      "Exception amounts",
+      "Recognized Cash counts canonical in-period receipts only. Applied Cash is valid allocation only. Unapplied Cash = Recognized - Applied. Recognized Credit is valid in-period credits only. Other amounts are zero."
+    ],
+    [
+      "Controls",
+      "Fill every supplied component and residual with formulas. Review Count counts physical review rows. Review Amount sums their amounts. Cash Residual = Recognized - Applied - Unapplied."
+    ],
+    [
+      "Other residuals",
+      "Close Residual = Eligible Gross - Credits - Applied Cash - Signed Balance. Aging Residual = Positive Balance - Credit Balance - Signed Balance. All three residuals should be zero; components must also be right."
+    ],
+    [
+      "Customer aging pivot",
+      "On Aging Report create a native pivot from the WHOLE Invoice Close table: Customer ID rows; Aging Bucket columns; SUM Positive Balance. Include only positive balances; show row and column grand totals."
+    ],
+    [
+      "Exception pivot",
+      "On Exception Report create a native pivot from the WHOLE Exceptions table: Reason rows; Customer ID columns; COUNT ALL Source Key AND SUM Review Amount. Include Needs Review > 0; show row and column grand totals for both measures."
+    ],
+    [
+      "Pivot flexibility",
+      "Use native condition filters with equivalent behavior. Keep the Values field in columns. Sorting, titles and styling are free. Empty zero combinations may be omitted. Pasted summaries, ordinary tables, selected fixed ranges, COUNT numeric, average or percentages do not replace the required pivots."
+    ],
+    [
+      "Refresh and reuse",
+      "All output cells except prefilled IDs use formulas. Changing amounts, dates, references or source row ordering must recalculate by ID. Native pivot refresh is separate: refresh both reports after the final edit, then save."
+    ],
+    [
+      "Verification",
+      "Saved values are read BEFORE refresh; a stale saved report loses that credit. On disposable copies the verifier changes inputs, recalculates, and refreshes existing pivots. Separate pivot-only checks append eligible/excluded rows and new categories directly to the derived source tables. The verifier never repairs a pivot."
+    ],
+    [
+      "Units",
+      "USD, positive imported amounts. Required amount/count fields must be numeric. Preserve signed invoice credit balances. Original synthetic benchmark data."
+    ]
+  ],
+  "invoice_columns": [
+    "Invoice ID",
+    "Customer ID",
+    "Included",
+    "Applied Cash",
+    "Credits",
+    "Signed Balance",
+    "Positive Balance",
+    "Credit Balance",
+    "Days Past Due",
+    "Aging Bucket"
+  ],
+  "exception_columns": [
+    "Source Key",
+    "Customer ID",
+    "Reason",
+    "Needs Review",
+    "Review Amount",
+    "Recognized Cash",
+    "Applied Cash",
+    "Unapplied Cash",
+    "Recognized Credit"
+  ],
+  "control_metrics": [
+    "Recognized Cash",
+    "Applied Cash",
+    "Unapplied Cash",
+    "Eligible Gross",
+    "Credits",
+    "Signed Balance",
+    "Positive Balance",
+    "Credit Balance",
+    "Review Count",
+    "Review Amount",
+    "Cash Residual",
+    "Close Residual",
+    "Aging Residual"
+  ],
+  "invoice_keys": [
+    "INV-2001",
+    "INV-2002",
+    "INV-2003",
+    "INV-2004",
+    "INV-2005",
+    "INV-2006",
+    "INV-2007",
+    "INV-2008",
+    "INV-2009",
+    "INV-2010",
+    "INV-2011",
+    "INV-2012",
+    "INV-2013",
+    "INV-2014"
+  ],
+  "source_keys": [
+    "C:CN-2001",
+    "C:CN-2002",
+    "C:CN-2003",
+    "C:CN-2004",
+    "C:CN-2005",
+    "C:CN-2006",
+    "P:ROW-2001",
+    "P:ROW-2002",
+    "P:ROW-2003",
+    "P:ROW-2004",
+    "P:ROW-2005",
+    "P:ROW-2006",
+    "P:ROW-2007",
+    "P:ROW-2008",
+    "P:ROW-2009",
+    "P:ROW-2010",
+    "P:ROW-2011",
+    "P:ROW-2012",
+    "P:ROW-2013",
+    "P:ROW-2014"
+  ],
+  "prior_close": {
+    "Invoice Close": {
+      "INV-2003": {
+        "Customer ID": "CUS-203",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 80274,
+        "Positive Balance": 80274,
+        "Credit Balance": 0,
+        "Days Past Due": -1,
+        "Aging Bucket": "Current"
+      },
+      "INV-2008": {
+        "Customer ID": "CUS-204",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 117774,
+        "Positive Balance": 117774,
+        "Credit Balance": 0,
+        "Days Past Due": 60,
+        "Aging Bucket": "31\u201360"
+      },
+      "INV-2007": {
+        "Customer ID": "CUS-203",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 110274,
+        "Positive Balance": 110274,
+        "Credit Balance": 0,
+        "Days Past Due": 59,
+        "Aging Bucket": "31\u201360"
+      },
+      "INV-2011": {
+        "Customer ID": "CUS-203",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 140274,
+        "Positive Balance": 140274,
+        "Credit Balance": 0,
+        "Days Past Due": -1,
+        "Aging Bucket": "Current"
+      },
+      "INV-2014": {
+        "Customer ID": "CUS-202",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 162774,
+        "Positive Balance": 162774,
+        "Credit Balance": 0,
+        "Days Past Due": 4,
+        "Aging Bucket": "1\u201330"
+      },
+      "INV-2006": {
+        "Customer ID": "CUS-202",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 102774,
+        "Positive Balance": 102774,
+        "Credit Balance": 0,
+        "Days Past Due": 30,
+        "Aging Bucket": "1\u201330"
+      },
+      "INV-2001": {
+        "Customer ID": "CUS-201",
+        "Included": 0,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 0,
+        "Positive Balance": 0,
+        "Credit Balance": 0,
+        "Days Past Due": 0,
+        "Aging Bucket": "Outside Close"
+      },
+      "INV-2013": {
+        "Customer ID": "CUS-201",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 155274,
+        "Positive Balance": 155274,
+        "Credit Balance": 0,
+        "Days Past Due": -16,
+        "Aging Bucket": "Current"
+      },
+      "INV-2012": {
+        "Customer ID": "CUS-204",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 147774,
+        "Positive Balance": 147774,
+        "Credit Balance": 0,
+        "Days Past Due": 59,
+        "Aging Bucket": "31\u201360"
+      },
+      "INV-2005": {
+        "Customer ID": "CUS-201",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 95274,
+        "Positive Balance": 95274,
+        "Credit Balance": 0,
+        "Days Past Due": 29,
+        "Aging Bucket": "1\u201330"
+      },
+      "INV-2009": {
+        "Customer ID": "CUS-201",
+        "Included": 0,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 0,
+        "Positive Balance": 0,
+        "Credit Balance": 0,
+        "Days Past Due": 0,
+        "Aging Bucket": "Outside Close"
+      },
+      "INV-2002": {
+        "Customer ID": "CUS-202",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 72774,
+        "Positive Balance": 72774,
+        "Credit Balance": 0,
+        "Days Past Due": -30,
+        "Aging Bucket": "Current"
+      },
+      "INV-2004": {
+        "Customer ID": "CUS-204",
+        "Included": 1,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 87774,
+        "Positive Balance": 87774,
+        "Credit Balance": 0,
+        "Days Past Due": 0,
+        "Aging Bucket": "Current"
+      },
+      "INV-2010": {
+        "Customer ID": "CUS-202",
+        "Included": 0,
+        "Applied Cash": 0,
+        "Credits": 0,
+        "Signed Balance": 0,
+        "Positive Balance": 0,
+        "Credit Balance": 0,
+        "Days Past Due": 0,
+        "Aging Bucket": "Outside Close"
+      }
+    },
+    "Exceptions": {
+      "P:ROW-2006": {
+        "Customer ID": "CUS-201",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2007": {
+        "Customer ID": "CUS-201",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2014": {
+        "Customer ID": "CUS-201",
+        "Reason": "DUPLICATE",
+        "Needs Review": 1,
+        "Review Amount": 18246,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2011": {
+        "Customer ID": "CUS-204",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2012": {
+        "Customer ID": "CUS-201",
+        "Reason": "DUPLICATE",
+        "Needs Review": 1,
+        "Review Amount": 18246,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2010": {
+        "Customer ID": "CUS-204",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2001": {
+        "Customer ID": "CUS-201",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2009": {
+        "Customer ID": "CUS-204",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2002": {
+        "Customer ID": "CUS-201",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2003": {
+        "Customer ID": "CUS-202",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2005": {
+        "Customer ID": "CUS-204",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2013": {
+        "Customer ID": "CUS-201",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2004": {
+        "Customer ID": "CUS-203",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "P:ROW-2008": {
+        "Customer ID": "CUS-202",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "C:CN-2001": {
+        "Customer ID": "CUS-202",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "C:CN-2002": {
+        "Customer ID": "CUS-203",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "C:CN-2006": {
+        "Customer ID": "CUS-202",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "C:CN-2005": {
+        "Customer ID": "CUS-204",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "C:CN-2004": {
+        "Customer ID": "CUS-204",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      },
+      "C:CN-2003": {
+        "Customer ID": "CUS-201",
+        "Reason": "FUTURE",
+        "Needs Review": 0,
+        "Review Amount": 0,
+        "Recognized Cash": 0,
+        "Applied Cash": 0,
+        "Unapplied Cash": 0,
+        "Recognized Credit": 0
+      }
+    },
+    "Controls": {
+      "Recognized Cash": 0,
+      "Applied Cash": 0,
+      "Unapplied Cash": 0,
+      "Review Amount": 36492,
+      "Credits": 0,
+      "Signed Balance": 1273014,
+      "Positive Balance": 1273014,
+      "Credit Balance": 0,
+      "Eligible Gross": 1273014,
+      "Review Count": 2,
+      "Cash Residual": 0,
+      "Close Residual": 0,
+      "Aging Residual": 0
+    }
+  },
+  "money_columns": [
+    "Applied Cash",
+    "Credits",
+    "Signed Balance",
+    "Positive Balance",
+    "Credit Balance",
+    "Review Amount",
+    "Recognized Cash",
+    "Unapplied Cash",
+    "Recognized Credit"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "preservation": [
+        "Original Background artwork missing, duplicated, resized or changed",
+        "Original Logo artwork missing, duplicated, resized or changed",
+        "Original Midnight artwork missing, duplicated, resized or changed",
+        "Original Sunrise artwork missing, duplicated, resized or changed",
+        "Original Badge artwork missing, duplicated, resized or changed"
+      ],
+      "checks": {}
+    },
+    "story": {
+      "preservation": [
+        "Original Background artwork missing, duplicated, resized or changed",
+        "Original Logo artwork missing, duplicated, resized or changed",
+        "Original Midnight artwork missing, duplicated, resized or changed",
+        "Original Sunrise artwork missing, duplicated, resized or changed",
+        "Original Badge artwork missing, duplicated, resized or changed"
+      ],
+      "checks": {}
+    }
+  },
+  "cutout": {
+    "content": true,
+    "transparency": true
+  }
+}

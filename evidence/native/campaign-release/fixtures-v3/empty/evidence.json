@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "error": "Missing or corrupt editable project"
+    },
+    "story": {
+      "error": "Missing or corrupt editable project"
+    }
+  },
+  "cutout": {
+    "content": false,
+    "transparency": false
+  }
+}

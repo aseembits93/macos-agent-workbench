@@ -1,0 +1,41 @@
+{
+  "task": "campaign/release-01",
+  "kind": "trusted_native_fixtures_not_agent_rollouts",
+  "spec_sha256": "2d75da5b52d8fef2c575b0090df81b875376ac9fd261601d2c8bcf80ba1facaf",
+  "cases": {
+    "wrong_offer": {
+      "score": 0.97,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "offer"
+      }
+    },
+    "wrong_coupon": {
+      "score": 0.97,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "coupon"
+      }
+    },
+    "wrong_variant": {
+      "score": 0.92,
+      "strict_success": false,
+      "failed_checks": {
+        "story_product": "requested_product_visible; other_product_hidden"
+      }
+    },
+    "hidden_legal": {
+      "score": 0.94,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "legal",
+        "story_copy": "legal"
+      }
+    },
+    "misaligned_badge": {
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    }
+  }
+}

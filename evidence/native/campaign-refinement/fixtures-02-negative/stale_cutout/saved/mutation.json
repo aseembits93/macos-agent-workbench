@@ -1,0 +1,8 @@
+{
+  "kind": "stale_cutout",
+  "trusted_fixture": true,
+  "mask_before": "e03156601688265c6b3a65d4dfe030d7518ae9ce64880a4eeac1b99dfdc6479b",
+  "mask_after": "d26e76c970b76828699c6777503d9f7d06887aeedea861b199a3658101957e7d",
+  "source_before": "24bdd618e8e3869191c5711e42b6fe6ee37aa65d319b84c596daf4a15d476aa0",
+  "source_after": "24bdd618e8e3869191c5711e42b6fe6ee37aa65d319b84c596daf4a15d476aa0"
+}

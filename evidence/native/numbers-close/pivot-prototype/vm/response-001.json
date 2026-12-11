@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "error": "InfrastructureError('ssh failed (1): xcode-select: note: No developer tools were found, requesting install.\\nIf developer tools are located at a non-default location on disk, use `sudo xcode-select --switch path/to/Xcode.app` to specify the Xcode that you wish to use for command line developer tools, and cancel the installation dialog.\\nSee `man xcode-select` for more details.\\n')",
+  "seconds": 1.1104707080230583
+}

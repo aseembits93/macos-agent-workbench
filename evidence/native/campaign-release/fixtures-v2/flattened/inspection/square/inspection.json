@@ -1,0 +1,27 @@
+{
+  "canvas": [
+    1200,
+    1200
+  ],
+  "layers": [
+    {
+      "name": "Background",
+      "pixels_sha256": "7dd315ad2e26b240ab255732f49e455914b3ffc737da2c6f7585d9a9876ff81b",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1200,
+        1200
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 1440000,
+      "contribution_pixels": 1440000
+    }
+  ]
+}

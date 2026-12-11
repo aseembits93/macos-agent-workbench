@@ -1,0 +1,107 @@
+{
+  "document": "refresh-probe.numbers",
+  "sheets": [
+    {
+      "name": "Sheet 1",
+      "tables": [
+        {
+          "name": "Table 1",
+          "rows": 6,
+          "columns": 4,
+          "values": [
+            [
+              "Customer",
+              "Bucket",
+              "Balance",
+              "Include"
+            ],
+            [
+              "CUS-A",
+              "Current",
+              175,
+              1
+            ],
+            [
+              "CUS-A",
+              "31-60",
+              250,
+              0
+            ],
+            [
+              "CUS-B",
+              "Current",
+              200,
+              1
+            ],
+            [
+              "CUS-B",
+              "31-60",
+              50,
+              1
+            ],
+            [
+              "CUS-C",
+              "91+",
+              300,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Table 1 Pivot",
+      "tables": [
+        {
+          "name": "Table 1 Pivot",
+          "rows": 6,
+          "columns": 5,
+          "values": [
+            [
+              "Bucket",
+              "31-60",
+              "91’91+",
+              "Current",
+              "Grand Total"
+            ],
+            [
+              "Customer",
+              "Balance (Sum)",
+              null,
+              null,
+              null
+            ],
+            [
+              "CUS-A",
+              250,
+              null,
+              100,
+              350
+            ],
+            [
+              "CUS-B",
+              50,
+              null,
+              200,
+              250
+            ],
+            [
+              "CUS-C",
+              null,
+              300,
+              null,
+              300
+            ],
+            [
+              "Grand Total",
+              300,
+              300,
+              300,
+              900
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

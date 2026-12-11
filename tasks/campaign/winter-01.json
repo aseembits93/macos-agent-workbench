@@ -1,0 +1,16 @@
+{
+  "task_id": "campaign",
+  "instance_id": "winter-01",
+  "application": "org.gimp.gimp",
+  "instruction": "Repair the open Northstar Coffee campaign. Change the editable headline to WINTER WEEKEND and the editable offer to 20% OFF, preserving typography and placement. Show Midnight and hide Sunrise. Remove the visible draft overlay (hiding or deleting it is fine). Position the entire offer badge 48 pixels from both the top and right canvas edges. Preserve the background, logo, product artwork, and 1200\u00d71200 canvas. Save editable winter-release.xcf and export a matching winter-release.png in /Users/agent/Desktop/output/. Use only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+  "deliverables": [
+    "winter-release.xcf",
+    "winter-release.png"
+  ],
+  "source": {
+    "canvas": [
+      1200,
+      1200
+    ]
+  }
+}

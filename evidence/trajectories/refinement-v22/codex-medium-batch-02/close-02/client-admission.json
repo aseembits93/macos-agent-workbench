@@ -1,0 +1,76 @@
+{
+  "allowed": true,
+  "model": "gpt-6-sol",
+  "effort": "medium",
+  "thread_id": "01a26379-1247-7ba2-9120-6eb7a507e86d",
+  "mcp_inventory": {
+    "data": [
+      {
+        "name": "adk-docs",
+        "environmentId": null,
+        "runtimeStatus": "disabled",
+        "pluginId": null,
+        "httpOrigin": null,
+        "serverInfo": null,
+        "serverCapabilities": null,
+        "toolListMeta": null,
+        "tools": {},
+        "toolsError": null,
+        "resources": [],
+        "resourceTemplates": [],
+        "authStatus": "unsupported"
+      },
+      {
+        "name": "computer-use",
+        "environmentId": null,
+        "runtimeStatus": "disabled",
+        "pluginId": null,
+        "httpOrigin": null,
+        "serverInfo": null,
+        "serverCapabilities": null,
+        "toolListMeta": null,
+        "tools": {},
+        "toolsError": null,
+        "resources": [],
+        "resourceTemplates": [],
+        "authStatus": "unsupported"
+      },
+      {
+        "name": "node_repl",
+        "environmentId": null,
+        "runtimeStatus": "disabled",
+        "pluginId": null,
+        "httpOrigin": null,
+        "serverInfo": null,
+        "serverCapabilities": null,
+        "toolListMeta": null,
+        "tools": {},
+        "toolsError": null,
+        "resources": [],
+        "resourceTemplates": [],
+        "authStatus": "unsupported"
+      },
+      {
+        "name": "webmcp",
+        "environmentId": null,
+        "runtimeStatus": "disabled",
+        "pluginId": null,
+        "httpOrigin": null,
+        "serverInfo": null,
+        "serverCapabilities": null,
+        "toolListMeta": null,
+        "tools": {},
+        "toolsError": null,
+        "resources": [],
+        "resourceTemplates": [],
+        "authStatus": "unsupported"
+      }
+    ],
+    "nextCursor": null
+  },
+  "tools": [
+    "finish",
+    "observe",
+    "step"
+  ]
+}

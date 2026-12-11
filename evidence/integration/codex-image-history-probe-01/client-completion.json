@@ -1,0 +1,24 @@
+{
+  "id": "01a26306-c29c-7260-982b-634bcdb7ffb2",
+  "rootTurnId": "01a26306-c29c-7260-982b-634bcdb7ffb2",
+  "items": [
+    {
+      "type": "agentMessage",
+      "moderation": null,
+      "id": "msg_0c74d4049a4d9681016b1b67237d5887d1aa5136801db5e656",
+      "text": "Completed the 110-observation test.",
+      "phase": "final_answer",
+      "memoryCitation": null,
+      "delivery": null,
+      "questions": null,
+      "startedAtMs": 1796957987555,
+      "completedAtMs": 1796957987752
+    }
+  ],
+  "itemsView": "summary",
+  "status": "completed",
+  "error": null,
+  "startedAt": 1796957717,
+  "completedAt": 1796957987,
+  "durationMs": 270601
+}

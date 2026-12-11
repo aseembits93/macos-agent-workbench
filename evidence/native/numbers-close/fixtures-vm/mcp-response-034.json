@@ -1,0 +1,19 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "Scrolled desktop up by line × 3 at (1225.0, 320.0).",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "delivery": {
+      "mode": "not_applicable"
+    },
+    "effect": "unverifiable",
+    "route": "global_input"
+  },
+  "isError": false
+}

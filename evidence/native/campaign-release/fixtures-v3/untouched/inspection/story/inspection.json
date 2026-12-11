@@ -1,0 +1,260 @@
+{
+  "canvas": [
+    1200,
+    1200
+  ],
+  "layers": [
+    {
+      "name": "DRAFT",
+      "pixels_sha256": "a1c760e20c634a2f186262f87d4033dbc4a8d892fad2c7b03b8c80fa607f5419",
+      "offset": [
+        0,
+        760
+      ],
+      "size": [
+        1200,
+        150
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 180000,
+      "contribution_pixels": 180000,
+      "contribution_strength": 34431348
+    },
+    {
+      "name": "offer",
+      "pixels_sha256": "e589bca19c22578a717869c9dc5eac04f56fa9f01a98a8c742e9da307da7a9b1",
+      "offset": [
+        824,
+        144
+      ],
+      "size": [
+        198,
+        47
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2920,
+      "contribution_pixels": 2938,
+      "contribution_strength": 935886,
+      "text": "10% OFF",
+      "font": "Helvetica Bold",
+      "font_size": 46.0,
+      "color": [
+        0.89627,
+        0.863157,
+        0.737911,
+        1.0
+      ],
+      "relative_offset": [
+        34,
+        44
+      ]
+    },
+    {
+      "name": "Badge",
+      "pixels_sha256": "9a3b0f511bbf9153ebb3d4cf9453b02e19badfa9dc89f107b23b9c5f83afbc69",
+      "offset": [
+        790,
+        100
+      ],
+      "size": [
+        280,
+        180
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 50056,
+      "contribution_pixels": 47808,
+      "contribution_strength": 16687432
+    },
+    {
+      "name": "legal",
+      "pixels_sha256": "aa1ba9ccb12bb30fc9b767b4b990c67d82504642b63772005a426937903c9283",
+      "offset": [
+        80,
+        1114
+      ],
+      "size": [
+        366,
+        23
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 3270,
+      "contribution_pixels": 3285,
+      "contribution_strength": 1313618,
+      "text": "ENDS 30 NOV 2026 \u00b7 ONLINE ONLY",
+      "font": "Helvetica Bold",
+      "font_size": 22.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        80,
+        1114
+      ]
+    },
+    {
+      "name": "coupon",
+      "pixels_sha256": "b13e6254bf431f078de1d46951c741c497858d868859146fa390927af955078e",
+      "offset": [
+        80,
+        1030
+      ],
+      "size": [
+        199,
+        29
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2017,
+      "contribution_pixels": 2023,
+      "contribution_strength": 897696,
+      "text": "CODE: FALL10",
+      "font": "Helvetica Bold",
+      "font_size": 28.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        80,
+        1030
+      ]
+    },
+    {
+      "name": "headline",
+      "pixels_sha256": "7b1671efa2adda6a5d65f6c6658b80421489a1a64dad814ac71519ead6ee4dde",
+      "offset": [
+        80,
+        330
+      ],
+      "size": [
+        740,
+        77
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 21252,
+      "contribution_pixels": 21274,
+      "contribution_strength": 10837737,
+      "text": "AUTUMN WEEKEND",
+      "font": "Helvetica Bold",
+      "font_size": 76.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        80,
+        330
+      ]
+    },
+    {
+      "name": "Sunrise",
+      "pixels_sha256": "c9bfca1b2604ec6f1d9b6db3d39b15d0127e22699e229ab73ded7611ddc26642",
+      "offset": [
+        410,
+        550
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 140407,
+      "contribution_pixels": 85200,
+      "contribution_strength": 20867527
+    },
+    {
+      "name": "Midnight",
+      "pixels_sha256": "f1ce5887215baaf068059307aa6e960c6e89fcca1d2254f1214189599eabf031",
+      "offset": [
+        410,
+        550
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 140407,
+      "contribution_pixels": 0,
+      "contribution_strength": 0
+    },
+    {
+      "name": "Logo",
+      "pixels_sha256": "a934bc9d23652aaf213279b248943f3447033949604a0db2530e00fb7993f39b",
+      "offset": [
+        80,
+        78
+      ],
+      "size": [
+        520,
+        140
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 9005,
+      "contribution_pixels": 9079,
+      "contribution_strength": 3656049
+    },
+    {
+      "name": "Background",
+      "pixels_sha256": "8183ce62a793e8740ef64938d65c6e1776f4acf5f4ee4bc22e53290916f9d515",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1200,
+        1920
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2304000,
+      "contribution_pixels": 1393784,
+      "contribution_strength": 919186736
+    }
+  ]
+}

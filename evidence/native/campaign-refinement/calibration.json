@@ -1,0 +1,23 @@
+{
+  "status": "native_calibration_passed",
+  "spec_sha256": "a2b2a4116fd05c9be1858b3f80b78e4016d5fe6176b326b83bb26055abf55782",
+  "earlier_spec_sha256": "50102ab7d115e4918bc49492fb491934455b25e7b19e37656590a211ba198f81",
+  "change_since_fixtures": "Initial metadata cleanup followed by the documented antialias-boundary correction. Final regrade uses the retained native isolated images; old evidence remains unchanged.",
+  "valid_cases": 7,
+  "negative_cases": 20,
+  "fixtures": [
+    "evidence/native/campaign-refinement/fixtures-01/summary.json",
+    "evidence/native/campaign-refinement/fixtures-02-negative/summary.json"
+  ],
+  "genuine_attempt": "pending; fixture results are not agent failures",
+  "final": "evidence/native/campaign-refinement/calibration-final-02/summary.json",
+  "edge_regression": {
+    "initial_false_rejection": "evidence/native/campaign-refinement/fixtures-03-edge/summary.json",
+    "native_fixed_case": "evidence/native/campaign-refinement/fixtures-04-edge/summary.json",
+    "fix": "Measure opaque detail in the interior beyond the permitted 2-pixel boundary; permit alpha tails up to4/255. All26retained native cases pass expected outcomes."
+  },
+  "padding_regression": {
+    "case": "evidence/native/campaign-refinement/fixtures-05-padding/summary.json",
+    "rule": "All20paddingpixelsremainfullytransparent; image-comparison noise tolerance cannot excuse an opaque border mark."
+  }
+}

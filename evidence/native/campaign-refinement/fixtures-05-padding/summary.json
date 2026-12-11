@@ -1,0 +1,16 @@
+{
+  "kind": "trusted_native_fixtures_not_agent_attempts",
+  "task": "campaign/release-02",
+  "spec_sha256": "da72601071d1045dfb03860b8c955d2eedd4042079923bad42f88d53e1084c53",
+  "cases": {
+    "padding_mark": {
+      "seconds": 18.95863270800328,
+      "score": 0.94,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    }
+  },
+  "status": "passed"
+}

@@ -1,0 +1,5 @@
+{
+  "reason": "Numbers canonicalizes <= to Unicode \u2264. Aging boundary mutation using ASCII did nothing; cutoff invoice predicate was also not changed. Normalize native operators and assert an aging formula edit before saving.",
+  "retained_original": "close-calibration-02/aging_boundaries",
+  "rerun": "close-calibration-03: cutoff_exclusive, aging_boundaries"
+}

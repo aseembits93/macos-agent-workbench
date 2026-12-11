@@ -1,0 +1,481 @@
+{
+  "client": "codex",
+  "version": "codex-cli 0.175.0",
+  "requested_model": "gpt-6-sol",
+  "requested_effort": "medium",
+  "catalog_tool_overrides": {
+    "tool_mode": "direct",
+    "shell_type": "disabled",
+    "apply_patch_tool_type": null,
+    "experimental_supported_tools": [],
+    "supports_search_tool": false,
+    "multi_agent_version": null,
+    "node_repl_disabled": true
+  },
+  "source_catalog_sha256": "84f3028bccf1176f45d0e55acc2fac69a118d3bed4b1dae9cc98665e7fae6adf",
+  "restricted_catalog_sha256": "580b6ea13da6befac833831c16efeede3725b404862fada9616522c564dd64a2",
+  "scoped_config": {
+    "model_catalog_json": "/var/folders/gt/6989l91x4ls_47vdhp33t7sm0000gn/T/hm-codex-8r9j3umm/catalog.json",
+    "model_reasoning_effort": "medium",
+    "model_auto_compact_token_limit": 40000,
+    "features.compaction_image_budget": true,
+    "mcp_servers": {
+      "node_repl": {
+        "enabled": false
+      },
+      "computer-use": {
+        "enabled": false
+      },
+      "webmcp": {
+        "enabled": false
+      },
+      "adk-docs": {
+        "enabled": false
+      }
+    },
+    "plugins": {
+      "documents@openai-primary-runtime": {
+        "enabled": false
+      },
+      "pdf@openai-primary-runtime": {
+        "enabled": false
+      },
+      "spreadsheets@openai-primary-runtime": {
+        "enabled": false
+      },
+      "presentations@openai-primary-runtime": {
+        "enabled": false
+      },
+      "template-creator@openai-primary-runtime": {
+        "enabled": false
+      },
+      "superpowers@openai-curated": {
+        "enabled": false
+      },
+      "visualize@openai-bundled": {
+        "enabled": false
+      },
+      "chrome@openai-bundled": {
+        "enabled": false
+      },
+      "computer-use@openai-bundled": {
+        "enabled": false
+      },
+      "browser@openai-bundled": {
+        "enabled": false
+      },
+      "codex-app-tools@openai-bundled": {
+        "enabled": false
+      },
+      "unified-computer-use@openai-bundled": {
+        "enabled": false
+      },
+      "_default": {
+        "enabled": false
+      }
+    },
+    "hooks": {},
+    "notify": [],
+    "web_search": "disabled",
+    "project_doc_max_bytes": 0,
+    "developer_instructions": "",
+    "tools.update_plan.enabled": false,
+    "tools.experimental_request_user_input.enabled": false,
+    "memories.generate_memories": false,
+    "memories.use_memories": false,
+    "skills.bundled.enabled": false,
+    "skills.include_instructions": false,
+    "include_environment_context": false,
+    "include_environment_context_time": false,
+    "include_permissions_instructions": false,
+    "include_apps_instructions": false,
+    "include_collaboration_mode_instructions": false,
+    "features.apps": false,
+    "features.plugins": false,
+    "features.hooks": false,
+    "features.memories": false,
+    "features.shell_tool": false,
+    "features.view_image": false,
+    "features.multi_agent": false,
+    "features.multi_agent_v2": false,
+    "features.computer_use": false,
+    "features.browser_use": false,
+    "features.browser_use_external": false,
+    "features.image_generation": false,
+    "features.goals": false,
+    "features.sleep_tool": false,
+    "features.code_mode": false,
+    "features.code_mode_only": false,
+    "features.code_mode_host": false,
+    "features.tool_suggest": false,
+    "features.workspace_dependencies": false
+  },
+  "tools": [
+    {
+      "type": "function",
+      "name": "observe",
+      "description": "Observe the current desktop pixels and task instruction.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "deferLoading": false
+    },
+    {
+      "type": "function",
+      "name": "step",
+      "description": "Perform one mouse/keyboard action using the latest observation_id.",
+      "inputSchema": {
+        "type": "object",
+        "$defs": {
+          "Click": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "x": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "X",
+                "type": "integer"
+              },
+              "y": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "Y",
+                "type": "integer"
+              },
+              "kind": {
+                "enum": [
+                  "click",
+                  "double_click"
+                ],
+                "title": "Kind",
+                "type": "string"
+              },
+              "button": {
+                "default": "left",
+                "enum": [
+                  "left",
+                  "right"
+                ],
+                "title": "Button",
+                "type": "string"
+              }
+            },
+            "required": [
+              "observation_id",
+              "x",
+              "y",
+              "kind"
+            ],
+            "title": "Click",
+            "type": "object"
+          },
+          "Drag": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "x": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "X",
+                "type": "integer"
+              },
+              "y": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "Y",
+                "type": "integer"
+              },
+              "kind": {
+                "const": "drag",
+                "title": "Kind",
+                "type": "string"
+              },
+              "to_x": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "To X",
+                "type": "integer"
+              },
+              "to_y": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "To Y",
+                "type": "integer"
+              },
+              "duration_ms": {
+                "default": 500,
+                "maximum": 2000,
+                "minimum": 100,
+                "title": "Duration Ms",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "observation_id",
+              "x",
+              "y",
+              "kind",
+              "to_x",
+              "to_y"
+            ],
+            "title": "Drag",
+            "type": "object"
+          },
+          "Key": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "kind": {
+                "const": "key",
+                "title": "Kind",
+                "type": "string"
+              },
+              "keys": {
+                "description": "Lowercase modifiers cmd, shift, option, ctrl precede one key. Keys: a-z, 0-9, +-=,./[]\\`, return, escape, tab, space, backspace, delete, left, right, up, down, home, end, pageup, pagedown. Example: [cmd, s].",
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 4,
+                "minItems": 1,
+                "title": "Keys",
+                "type": "array"
+              }
+            },
+            "required": [
+              "observation_id",
+              "kind",
+              "keys"
+            ],
+            "title": "Key",
+            "type": "object"
+          },
+          "Move": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "x": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "X",
+                "type": "integer"
+              },
+              "y": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "Y",
+                "type": "integer"
+              },
+              "kind": {
+                "const": "move",
+                "title": "Kind",
+                "type": "string"
+              }
+            },
+            "required": [
+              "observation_id",
+              "x",
+              "y",
+              "kind"
+            ],
+            "title": "Move",
+            "type": "object"
+          },
+          "Scroll": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "x": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "X",
+                "type": "integer"
+              },
+              "y": {
+                "maximum": 16383,
+                "minimum": 0,
+                "title": "Y",
+                "type": "integer"
+              },
+              "kind": {
+                "const": "scroll",
+                "title": "Kind",
+                "type": "string"
+              },
+              "direction": {
+                "enum": [
+                  "up",
+                  "down",
+                  "left",
+                  "right"
+                ],
+                "title": "Direction",
+                "type": "string"
+              },
+              "amount": {
+                "default": 3,
+                "maximum": 20,
+                "minimum": 1,
+                "title": "Amount",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "observation_id",
+              "x",
+              "y",
+              "kind",
+              "direction"
+            ],
+            "title": "Scroll",
+            "type": "object"
+          },
+          "TypeText": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "kind": {
+                "const": "type",
+                "title": "Kind",
+                "type": "string"
+              },
+              "text": {
+                "description": "Printable text only. Use separate key actions for tabs, returns, and other control keys.",
+                "maxLength": 512,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f\\x7f-\\x9f]+$",
+                "title": "Text",
+                "type": "string"
+              }
+            },
+            "required": [
+              "observation_id",
+              "kind",
+              "text"
+            ],
+            "title": "TypeText",
+            "type": "object"
+          },
+          "Wait": {
+            "additionalProperties": false,
+            "properties": {
+              "observation_id": {
+                "maxLength": 80,
+                "minLength": 1,
+                "title": "Observation Id",
+                "type": "string"
+              },
+              "kind": {
+                "const": "wait",
+                "title": "Kind",
+                "type": "string"
+              },
+              "seconds": {
+                "maximum": 5.0,
+                "minimum": 0.1,
+                "title": "Seconds",
+                "type": "number"
+              }
+            },
+            "required": [
+              "observation_id",
+              "kind",
+              "seconds"
+            ],
+            "title": "Wait",
+            "type": "object"
+          }
+        },
+        "properties": {
+          "action": {
+            "discriminator": {
+              "mapping": {
+                "click": "#/$defs/Click",
+                "double_click": "#/$defs/Click",
+                "drag": "#/$defs/Drag",
+                "key": "#/$defs/Key",
+                "move": "#/$defs/Move",
+                "scroll": "#/$defs/Scroll",
+                "type": "#/$defs/TypeText",
+                "wait": "#/$defs/Wait"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/Click"
+              },
+              {
+                "$ref": "#/$defs/Move"
+              },
+              {
+                "$ref": "#/$defs/Drag"
+              },
+              {
+                "$ref": "#/$defs/Scroll"
+              },
+              {
+                "$ref": "#/$defs/TypeText"
+              },
+              {
+                "$ref": "#/$defs/Key"
+              },
+              {
+                "$ref": "#/$defs/Wait"
+              }
+            ]
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "additionalProperties": false
+      },
+      "deferLoading": false
+    },
+    {
+      "type": "function",
+      "name": "finish",
+      "description": "End interaction and grade saved deliverables. Does not save work.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "deferLoading": false
+    }
+  ],
+  "system_prompt": "You solve native desktop work orders through screenshots and mouse/keyboard actions. Use only the episode tools. Never type or run scripts. Observe first. The episode allows at most 250 actions and 60 minutes. Save progress early and save all requested files. Always call finish before your final answer, even if work is incomplete or an error prevents progress."
+}

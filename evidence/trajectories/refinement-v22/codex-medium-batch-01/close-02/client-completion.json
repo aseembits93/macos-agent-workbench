@@ -1,0 +1,24 @@
+{
+  "id": "01a26374-0a3c-7110-84f9-61e7792cdb3c",
+  "rootTurnId": "01a26374-0a3c-7110-84f9-61e7792cdb3c",
+  "items": [
+    {
+      "type": "agentMessage",
+      "moderation": null,
+      "id": "msg_0ee50f70001c8f6a016b1b822fce7887d1a8b420328a940826",
+      "text": "I couldn\u2019t access the desktop to read or complete the work order because the session failed to initialize. Please retry.",
+      "phase": "final_answer",
+      "memoryCitation": null,
+      "delivery": null,
+      "questions": null,
+      "startedAtMs": 1796964911904,
+      "completedAtMs": 1796964912136
+    }
+  ],
+  "itemsView": "summary",
+  "status": "completed",
+  "error": null,
+  "startedAt": 1796964878,
+  "completedAt": 1796964912,
+  "durationMs": 33222
+}

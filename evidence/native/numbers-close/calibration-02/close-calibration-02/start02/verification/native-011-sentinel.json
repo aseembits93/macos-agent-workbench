@@ -1,0 +1,28 @@
+{
+  "path": "/Users/agent/close-calibration-02/start02/verification/sentinel-exceptions.numbers",
+  "table": "Exceptions",
+  "rows": [
+    {
+      "Source Key": "P:PROBE-REVIEW",
+      "Customer ID": "PROBE-CUSTOMER",
+      "Reason": "CUSTOMER_MISMATCH",
+      "Needs Review": 1,
+      "Review Amount": 123.45,
+      "Recognized Cash": 123.45,
+      "Applied Cash": 0,
+      "Unapplied Cash": 123.45,
+      "Recognized Credit": 0
+    },
+    {
+      "Source Key": "P:PROBE-EXCLUDED",
+      "Customer ID": "PROBE-EXCLUDED",
+      "Reason": "APPLIED",
+      "Needs Review": 0,
+      "Review Amount": 0,
+      "Recognized Cash": 987.65,
+      "Applied Cash": 987.65,
+      "Unapplied Cash": 0,
+      "Recognized Credit": 0
+    }
+  ]
+}

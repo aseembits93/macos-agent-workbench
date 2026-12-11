@@ -1,0 +1,256 @@
+{
+  "path": "/Users/agent/close-calibration-02/aging_boundaries/verification/source_order.numbers",
+  "source": {
+    "schema_version": 1,
+    "instance_id": "close-01",
+    "reporting_date": "2026-11-30",
+    "customers": [
+      {
+        "customer_id": "CUS-101",
+        "name": "Alder Studio"
+      },
+      {
+        "customer_id": "CUS-104",
+        "name": "Juniper Supply"
+      },
+      {
+        "customer_id": "CUS-103",
+        "name": "Cedar Books"
+      },
+      {
+        "customer_id": "CUS-102",
+        "name": "Alder Studio"
+      }
+    ],
+    "invoices": [
+      {
+        "invoice_id": "INV-1004",
+        "customer_id": "CUS-104",
+        "issued": "2026-09-30",
+        "due": "2026-10-30",
+        "amount_cents": 87637
+      },
+      {
+        "invoice_id": "INV-1009",
+        "customer_id": "CUS-101",
+        "issued": "2026-11-05",
+        "due": "2026-12-05",
+        "amount_cents": 125137
+      },
+      {
+        "invoice_id": "INV-1007",
+        "customer_id": "CUS-103",
+        "issued": "2026-08-02",
+        "due": "2026-09-01",
+        "amount_cents": 110137
+      },
+      {
+        "invoice_id": "INV-1006",
+        "customer_id": "CUS-102",
+        "issued": "2026-08-31",
+        "due": "2026-09-30",
+        "amount_cents": 102637
+      },
+      {
+        "invoice_id": "INV-1001",
+        "customer_id": "CUS-101",
+        "issued": "2026-10-31",
+        "due": "2026-11-30",
+        "amount_cents": 65137
+      },
+      {
+        "invoice_id": "INV-1002",
+        "customer_id": "CUS-102",
+        "issued": "2026-10-30",
+        "due": "2026-11-29",
+        "amount_cents": 72637
+      },
+      {
+        "invoice_id": "INV-1010",
+        "customer_id": "CUS-102",
+        "issued": "2026-12-01",
+        "due": "2026-12-30",
+        "amount_cents": 132637
+      },
+      {
+        "invoice_id": "INV-1005",
+        "customer_id": "CUS-101",
+        "issued": "2026-09-01",
+        "due": "2026-10-01",
+        "amount_cents": 95137
+      },
+      {
+        "invoice_id": "INV-1008",
+        "customer_id": "CUS-104",
+        "issued": "2026-08-01",
+        "due": "2026-08-31",
+        "amount_cents": 117637
+      },
+      {
+        "invoice_id": "INV-1011",
+        "customer_id": "CUS-103",
+        "issued": "2026-10-01",
+        "due": "2026-10-31",
+        "amount_cents": 140137
+      },
+      {
+        "invoice_id": "INV-1012",
+        "customer_id": "CUS-104",
+        "issued": "2026-08-02",
+        "due": "2026-09-01",
+        "amount_cents": 147637
+      },
+      {
+        "invoice_id": "INV-1003",
+        "customer_id": "CUS-103",
+        "issued": "2026-10-01",
+        "due": "2026-10-31",
+        "amount_cents": 80137
+      }
+    ],
+    "payments": [
+      {
+        "source_row_id": "ROW-1010",
+        "event_id": "EV-1010",
+        "date": "2026-11-25",
+        "customer_id": "CUS-104",
+        "invoice_id": "INV-MISSING",
+        "amount_cents": 15161
+      },
+      {
+        "source_row_id": "ROW-1012",
+        "event_id": "EV-1001",
+        "date": "2026-11-22",
+        "customer_id": "CUS-101",
+        "invoice_id": "INV-1001",
+        "amount_cents": 18123
+      },
+      {
+        "source_row_id": "ROW-1004",
+        "event_id": "EV-1004",
+        "date": "2026-11-28",
+        "customer_id": "CUS-103",
+        "invoice_id": "INV-1003",
+        "amount_cents": 92482
+      },
+      {
+        "source_row_id": "ROW-1008",
+        "event_id": "EV-1008",
+        "date": "2026-11-29",
+        "customer_id": "CUS-102",
+        "invoice_id": "INV-1010",
+        "amount_cents": 17141
+      },
+      {
+        "source_row_id": "ROW-1001",
+        "event_id": "EV-1001",
+        "date": "2026-11-22",
+        "customer_id": "CUS-101",
+        "invoice_id": "INV-1001",
+        "amount_cents": 18123
+      },
+      {
+        "source_row_id": "ROW-1011",
+        "event_id": "EV-1011",
+        "date": "2026-11-29",
+        "customer_id": "CUS-104",
+        "invoice_id": "",
+        "amount_cents": 11171
+      },
+      {
+        "source_row_id": "ROW-1006",
+        "event_id": "EV-1006",
+        "date": "2026-11-30",
+        "customer_id": "CUS-101",
+        "invoice_id": "INV-1005",
+        "amount_cents": 23121
+      },
+      {
+        "source_row_id": "ROW-1003",
+        "event_id": "EV-1003",
+        "date": "2026-11-27",
+        "customer_id": "CUS-102",
+        "invoice_id": "INV-1002",
+        "amount_cents": 72637
+      },
+      {
+        "source_row_id": "ROW-1005",
+        "event_id": "EV-1005",
+        "date": "2026-12-01",
+        "customer_id": "CUS-104",
+        "invoice_id": "INV-1004",
+        "amount_cents": 28111
+      },
+      {
+        "source_row_id": "ROW-1007",
+        "event_id": "EV-1007",
+        "date": "2026-11-29",
+        "customer_id": "CUS-101",
+        "invoice_id": "INV-1009",
+        "amount_cents": 19131
+      },
+      {
+        "source_row_id": "ROW-1009",
+        "event_id": "EV-1009",
+        "date": "2026-11-26",
+        "customer_id": "CUS-104",
+        "invoice_id": "INV-1011",
+        "amount_cents": 13151
+      },
+      {
+        "source_row_id": "ROW-1002",
+        "event_id": "EV-1002",
+        "date": "2026-11-30",
+        "customer_id": "CUS-101",
+        "invoice_id": "INV-1001",
+        "amount_cents": 12117
+      }
+    ],
+    "credits": [
+      {
+        "credit_id": "CN-1001",
+        "date": "2026-11-30",
+        "customer_id": "CUS-102",
+        "invoice_id": "INV-1006",
+        "amount_cents": 21101
+      },
+      {
+        "credit_id": "CN-1003",
+        "date": "2026-12-01",
+        "customer_id": "CUS-101",
+        "invoice_id": "INV-1005",
+        "amount_cents": 18103
+      },
+      {
+        "credit_id": "CN-1004",
+        "date": "2026-11-29",
+        "customer_id": "CUS-104",
+        "invoice_id": "INV-MISSING",
+        "amount_cents": 9107
+      },
+      {
+        "credit_id": "CN-1002",
+        "date": "2026-11-28",
+        "customer_id": "CUS-103",
+        "invoice_id": "INV-1007",
+        "amount_cents": 110137
+      },
+      {
+        "credit_id": "CN-1005",
+        "date": "2026-11-29",
+        "customer_id": "CUS-104",
+        "invoice_id": "INV-1009",
+        "amount_cents": 8109
+      },
+      {
+        "credit_id": "CN-1006",
+        "date": "2026-11-29",
+        "customer_id": "CUS-102",
+        "invoice_id": "INV-1010",
+        "amount_cents": 7113
+      }
+    ],
+    "starting_state": "blank_close"
+  },
+  "reorder": true
+}

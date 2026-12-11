@@ -1,0 +1,69 @@
+{
+  "criteria": [
+    {
+      "name": "square_copy",
+      "weight": 0.12,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "square_product",
+      "weight": 0.08,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "square_layout",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "square_export",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "story_copy",
+      "weight": 0.12,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "story_product",
+      "weight": 0.08,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "story_layout",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "story_export",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Missing or corrupt editable project"
+    },
+    {
+      "name": "cutout_content",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Cutout content check failed"
+    },
+    {
+      "name": "cutout_transparency",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Cutout transparency check failed"
+    }
+  ],
+  "valid": true,
+  "preservation": [
+    "square: Missing or corrupt editable project",
+    "story: Missing or corrupt editable project"
+  ]
+}

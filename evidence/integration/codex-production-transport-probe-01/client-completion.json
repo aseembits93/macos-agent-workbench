@@ -1,0 +1,24 @@
+{
+  "id": "01a262ef-0774-74d0-9597-84c7ce34d34d",
+  "rootTurnId": "01a262ef-0774-74d0-9597-84c7ce34d34d",
+  "items": [
+    {
+      "type": "agentMessage",
+      "moderation": null,
+      "id": "msg_0f1c36ab5329bbb1016b1b60098adc87d1aa2845ac85663b9e",
+      "text": "Available tools: `functions.observe`, `functions.step`, and `functions.finish`. The image background is dark blue.",
+      "phase": "final_answer",
+      "memoryCitation": null,
+      "delivery": null,
+      "questions": null,
+      "startedAtMs": 1796956169645,
+      "completedAtMs": 1796956169883
+    }
+  ],
+  "itemsView": "summary",
+  "status": "completed",
+  "error": null,
+  "startedAt": 1796956161,
+  "completedAt": 1796956169,
+  "durationMs": 7982
+}

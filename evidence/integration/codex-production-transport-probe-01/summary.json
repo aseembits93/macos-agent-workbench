@@ -1,0 +1,100 @@
+{
+  "kind": "transport_probe_not_agent_rollout",
+  "status": "passed",
+  "calls": [
+    {
+      "name": "observe",
+      "arguments": {}
+    },
+    {
+      "name": "step",
+      "arguments": {
+        "action": {
+          "kind": "wait",
+          "observation_id": "probe",
+          "seconds": 0.1
+        }
+      }
+    },
+    {
+      "name": "finish",
+      "arguments": {}
+    }
+  ],
+  "admission": {
+    "allowed": true,
+    "model": "gpt-6-sol",
+    "effort": "medium",
+    "thread_id": "01a262ef-0711-7740-a91e-77b35aa82b62",
+    "mcp_inventory": {
+      "data": [
+        {
+          "name": "adk-docs",
+          "environmentId": null,
+          "runtimeStatus": "disabled",
+          "pluginId": null,
+          "httpOrigin": null,
+          "serverInfo": null,
+          "serverCapabilities": null,
+          "toolListMeta": null,
+          "tools": {},
+          "toolsError": null,
+          "resources": [],
+          "resourceTemplates": [],
+          "authStatus": "unsupported"
+        },
+        {
+          "name": "computer-use",
+          "environmentId": null,
+          "runtimeStatus": "disabled",
+          "pluginId": null,
+          "httpOrigin": null,
+          "serverInfo": null,
+          "serverCapabilities": null,
+          "toolListMeta": null,
+          "tools": {},
+          "toolsError": null,
+          "resources": [],
+          "resourceTemplates": [],
+          "authStatus": "unsupported"
+        },
+        {
+          "name": "node_repl",
+          "environmentId": null,
+          "runtimeStatus": "disabled",
+          "pluginId": null,
+          "httpOrigin": null,
+          "serverInfo": null,
+          "serverCapabilities": null,
+          "toolListMeta": null,
+          "tools": {},
+          "toolsError": null,
+          "resources": [],
+          "resourceTemplates": [],
+          "authStatus": "unsupported"
+        },
+        {
+          "name": "webmcp",
+          "environmentId": null,
+          "runtimeStatus": "disabled",
+          "pluginId": null,
+          "httpOrigin": null,
+          "serverInfo": null,
+          "serverCapabilities": null,
+          "toolListMeta": null,
+          "tools": {},
+          "toolsError": null,
+          "resources": [],
+          "resourceTemplates": [],
+          "authStatus": "unsupported"
+        }
+      ],
+      "nextCursor": null
+    },
+    "tools": [
+      "finish",
+      "observe",
+      "step"
+    ]
+  }
+}

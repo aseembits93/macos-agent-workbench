@@ -1,0 +1,173 @@
+{
+  "canvas": [
+    1200,
+    1200
+  ],
+  "layers": [
+    {
+      "name": "DRAFT",
+      "pixels_sha256": "a1c760e20c634a2f186262f87d4033dbc4a8d892fad2c7b03b8c80fa607f5419",
+      "offset": [
+        0,
+        760
+      ],
+      "size": [
+        1200,
+        150
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "contribution_pixels": 0
+    },
+    {
+      "name": "Offer",
+      "pixels_sha256": "618bf394e7ec4d684b55eea08254d3aba972b233587679b216ad98361228de7f",
+      "offset": [
+        906,
+        92
+      ],
+      "size": [
+        198,
+        47
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 3125,
+      "text": "20% OFF",
+      "font": "Helvetica Bold",
+      "font_size": 46.0,
+      "color": [
+        0.89627,
+        0.863157,
+        0.737911,
+        1.0
+      ],
+      "relative_offset": [
+        34,
+        44
+      ]
+    },
+    {
+      "name": "Badge background",
+      "pixels_sha256": "9a3b0f511bbf9153ebb3d4cf9453b02e19badfa9dc89f107b23b9c5f83afbc69",
+      "offset": [
+        872,
+        48
+      ],
+      "size": [
+        280,
+        180
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 47679
+    },
+    {
+      "name": "Headline",
+      "pixels_sha256": "7b1671efa2adda6a5d65f6c6658b80421489a1a64dad814ac71519ead6ee4dde",
+      "offset": [
+        80,
+        330
+      ],
+      "size": [
+        740,
+        77
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 21274,
+      "text": "AUTUMN WEEKEND",
+      "font": "Helvetica Bold",
+      "font_size": 76.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        80,
+        330
+      ]
+    },
+    {
+      "name": "Sunrise",
+      "pixels_sha256": "c9bfca1b2604ec6f1d9b6db3d39b15d0127e22699e229ab73ded7611ddc26642",
+      "offset": [
+        410,
+        550
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "contribution_pixels": 0
+    },
+    {
+      "name": "Midnight",
+      "pixels_sha256": "f1ce5887215baaf068059307aa6e960c6e89fcca1d2254f1214189599eabf031",
+      "offset": [
+        410,
+        550
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 87069
+    },
+    {
+      "name": "Northstar logo",
+      "pixels_sha256": "a934bc9d23652aaf213279b248943f3447033949604a0db2530e00fb7993f39b",
+      "offset": [
+        80,
+        78
+      ],
+      "size": [
+        520,
+        140
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 9079
+    },
+    {
+      "name": "Background",
+      "pixels_sha256": "68258c1e960e0e2319a4568e8acea7691683fb0698c9bb99d3db3f638ce29f11",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1200,
+        1200
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 1382671
+    }
+  ],
+  "protected_regions_match": true,
+  "regions_match": {
+    "headline": false,
+    "offer": true,
+    "variant": true
+  },
+  "draft_absent": true,
+  "badge_bbox": [
+    872,
+    48,
+    1152,
+    228
+  ],
+  "badge_content_matches": true,
+  "export_size": [
+    1200,
+    1200
+  ],
+  "export_matches": true
+}

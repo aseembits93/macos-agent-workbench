@@ -1,0 +1,44 @@
+{
+  "kind": "trusted_native_fixtures_not_agent_attempts",
+  "task": "campaign/release-02",
+  "spec_sha256": "7370896bf159bff839b6720177fe5a267eeb5ea57c980be29b6ca5a81c9582c2",
+  "cases": {
+    "gold": {
+      "seconds": 19.597729667002568,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "group_mask": {
+      "seconds": 22.62099666701397,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "softened_mask": {
+      "seconds": 22.161685125000076,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "alternative_layout": {
+      "seconds": 25.821865458012326,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "renamed": {
+      "seconds": 22.89196125001763,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    },
+    "reorganized": {
+      "seconds": 24.538079958001617,
+      "score": 1.0,
+      "strict_success": true,
+      "failed_checks": {}
+    }
+  },
+  "status": "passed"
+}

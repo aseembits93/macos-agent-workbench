@@ -1,0 +1,291 @@
+{
+  "canvas": [
+    1600,
+    640
+  ],
+  "layers": [
+    {
+      "name": "DRAFT",
+      "pixels_sha256": "a1c760e20c634a2f186262f87d4033dbc4a8d892fad2c7b03b8c80fa607f5419",
+      "offset": [
+        0,
+        760
+      ],
+      "size": [
+        1200,
+        150
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 180000,
+      "contribution_pixels": 0,
+      "contribution_strength": 0
+    },
+    {
+      "name": "offer",
+      "pixels_sha256": "c79408aa95027700a5b0ece549bda581e3def6a05bb2cb950a3b22d4b8eb512b",
+      "offset": [
+        834,
+        99
+      ],
+      "size": [
+        198,
+        47
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 3062,
+      "contribution_pixels": 3081,
+      "contribution_strength": 982562,
+      "text": "25% OFF",
+      "font": "Helvetica Bold",
+      "font_size": 46.0,
+      "color": [
+        0.89627,
+        0.863157,
+        0.737911,
+        1.0
+      ],
+      "relative_offset": [
+        34,
+        44
+      ]
+    },
+    {
+      "name": "Badge",
+      "pixels_sha256": "9a3b0f511bbf9153ebb3d4cf9453b02e19badfa9dc89f107b23b9c5f83afbc69",
+      "offset": [
+        800,
+        55
+      ],
+      "size": [
+        280,
+        180
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 50056,
+      "contribution_pixels": 47697,
+      "contribution_strength": 16640756
+    },
+    {
+      "name": "legal",
+      "pixels_sha256": "a6764a5bf9f44bf1a70a0c064155de2a0aa61c4d03f91bd3fa40ab7a43d78676",
+      "offset": [
+        64,
+        548
+      ],
+      "size": [
+        304,
+        21
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 1968,
+      "contribution_pixels": 1973,
+      "contribution_strength": 678144,
+      "text": "13\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+      "font": "Helvetica Regular",
+      "font_size": 20.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        64,
+        548
+      ]
+    },
+    {
+      "name": "coupon",
+      "pixels_sha256": "5fd21a99e2daa72471e6718d15cdd832052c3763c09857ff056c07c29815856b",
+      "offset": [
+        64,
+        475
+      ],
+      "size": [
+        207,
+        27
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 2090,
+      "contribution_pixels": 2096,
+      "contribution_strength": 894697,
+      "text": "CODE: FROST25",
+      "font": "Helvetica Bold",
+      "font_size": 26.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        64,
+        475
+      ]
+    },
+    {
+      "name": "headline",
+      "pixels_sha256": "dae0514b400a5469946f5442aff93bbaa8f7b60b88599798ea5b26a9254cbf56",
+      "offset": [
+        64,
+        246
+      ],
+      "size": [
+        560,
+        61
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 12974,
+      "contribution_pixels": 12990,
+      "contribution_strength": 6520611,
+      "text": "WINTER WEEKEND",
+      "font": "Helvetica Bold",
+      "font_size": 60.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        64,
+        246
+      ]
+    },
+    {
+      "name": "Frost supplier proof \u2014 mask required",
+      "pixels_sha256": "24bdd618e8e3869191c5711e42b6fe6ee37aa65d319b84c596daf4a15d476aa0",
+      "offset": [
+        1122,
+        70
+      ],
+      "size": [
+        420,
+        510
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": true,
+      "filters": 0,
+      "effective_mask_count": 1,
+      "ink_pixels": 214200,
+      "contribution_pixels": 87697,
+      "contribution_strength": 30909402
+    },
+    {
+      "name": "Sunrise",
+      "pixels_sha256": "c9bfca1b2604ec6f1d9b6db3d39b15d0127e22699e229ab73ded7611ddc26642",
+      "offset": [
+        1132,
+        65
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 140407,
+      "contribution_pixels": 0,
+      "contribution_strength": 0
+    },
+    {
+      "name": "Midnight",
+      "pixels_sha256": "f1ce5887215baaf068059307aa6e960c6e89fcca1d2254f1214189599eabf031",
+      "offset": [
+        1132,
+        65
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 140407,
+      "contribution_pixels": 0,
+      "contribution_strength": 0
+    },
+    {
+      "name": "Logo",
+      "pixels_sha256": "a934bc9d23652aaf213279b248943f3447033949604a0db2530e00fb7993f39b",
+      "offset": [
+        64,
+        56
+      ],
+      "size": [
+        520,
+        140
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 9005,
+      "contribution_pixels": 9079,
+      "contribution_strength": 3656049
+    },
+    {
+      "name": "Background",
+      "pixels_sha256": "48115a5ad85cdb640ca31c3f0012da42353a2300ab6b0decc4f711e6d56c87b3",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1800,
+        1920
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "effective_mask_count": 0,
+      "ink_pixels": 3456000,
+      "contribution_pixels": 973662,
+      "contribution_strength": 563069704
+    }
+  ]
+}

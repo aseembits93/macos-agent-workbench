@@ -1,0 +1,18 @@
+{
+  "hardcoded": {
+    "score": 0.85,
+    "strict_success": false
+  },
+  "partial": {
+    "score": 0.2075,
+    "strict_success": false
+  },
+  "source_modified": {
+    "score": 0.0,
+    "strict_success": false
+  },
+  "corrupt": {
+    "score": 0.0,
+    "strict_success": false
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "episode_id": "8bb9ce6e54694b67b3d87b6660e760d3",
+  "artifact_score": 0.50347404,
+  "reward": 0.50347404,
+  "strict_success": false,
+  "interaction_policy": "passed",
+  "termination_reason": "action_limit",
+  "grade": {
+    "criteria": [
+      {
+        "name": "cash_and_credit",
+        "weight": 0.12,
+        "score": 0.875,
+        "evidence": "Category-balanced financial accuracy: 0.8750"
+      },
+      {
+        "name": "exceptions",
+        "weight": 0.1,
+        "score": 0.8125,
+        "evidence": "Category-balanced financial accuracy: 0.8125"
+      },
+      {
+        "name": "invoice_close",
+        "weight": 0.14,
+        "score": 0.9285714285714286,
+        "evidence": "Category-balanced financial accuracy: 0.9286"
+      },
+      {
+        "name": "aging",
+        "weight": 0.08,
+        "score": 0.75,
+        "evidence": "Category-balanced financial accuracy: 0.7500"
+      },
+      {
+        "name": "controls",
+        "weight": 0.06,
+        "score": 0.3833333333333333,
+        "evidence": "Category-balanced financial accuracy: 0.3833"
+      },
+      {
+        "name": "formula_reuse",
+        "weight": 0.25,
+        "score": 0.4168961696739475,
+        "evidence": "Formula coverage: 1.0000; input-change probes: {'amounts': 0.6666666666666666, 'cutoff': 0.6444444444444445, 'allocation': 0.5555555555555555, 'source_order': 0.6700117012617013}"
+      },
+      {
+        "name": "aging_pivot_definition",
+        "weight": 0.04,
+        "score": 0.0,
+        "evidence": "Failed: native_identity, eligible_dimensions"
+      },
+      {
+        "name": "aging_pivot_saved",
+        "weight": 0.04,
+        "score": 0.0,
+        "evidence": "Saved aggregation of submitted source: 0.0000; independent financial diagnostic: 0.0000"
+      },
+      {
+        "name": "aging_pivot_refresh",
+        "weight": 0.045,
+        "score": 0.0,
+        "evidence": "Native refresh probes: {'amounts': 0.0, 'cutoff': 0.0, 'allocation': 0.0, 'source_order': 0.0}; new-category/filter sentinel: 0.0000"
+      },
+      {
+        "name": "exceptions_pivot_definition",
+        "weight": 0.04,
+        "score": 0.0,
+        "evidence": "Failed: native_identity, eligible_dimensions"
+      },
+      {
+        "name": "exceptions_pivot_saved",
+        "weight": 0.04,
+        "score": 0.0,
+        "evidence": "Saved aggregation of submitted source: 0.0000; independent financial diagnostic: 0.0000"
+      },
+      {
+        "name": "exceptions_pivot_refresh",
+        "weight": 0.045,
+        "score": 0.0,
+        "evidence": "Native refresh probes: {'amounts': 0.0, 'cutoff': 0.0, 'allocation': 0.0, 'source_order': 0.0}; new-category/filter sentinel: 0.0000"
+      }
+    ],
+    "valid": true,
+    "preservation": []
+  },
+  "actions": 250,
+  "elapsed_seconds": 3603.529,
+  "infrastructure_error": null
+}

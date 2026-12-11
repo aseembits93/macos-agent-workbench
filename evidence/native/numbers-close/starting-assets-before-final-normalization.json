@@ -1,0 +1,44 @@
+{
+  "close-01": {
+    "sha256": "8f5a605ff2e99097d2d149ab59e67096973be6144fed1525f2b97ec79a632e86",
+    "native_pivots": 0,
+    "table_names": [
+      "Brief",
+      "Customers",
+      "Invoices",
+      "Payment Import",
+      "Credit Notes",
+      "Invoice Close",
+      "Exceptions",
+      "Controls"
+    ]
+  },
+  "close-02": {
+    "sha256": "9128bfc360ffb8ea24ae3b8e6ef67358beafbb3c56406a4677483d047e463409",
+    "native_pivots": 0,
+    "table_names": [
+      "Brief",
+      "Customers",
+      "Invoices",
+      "Payment Import",
+      "Credit Notes",
+      "Invoice Close",
+      "Exceptions",
+      "Controls"
+    ]
+  },
+  "close-03": {
+    "sha256": "fdfdb283476aab49df195e84d0f0f2ca4ed46b20660454aa792171d0e535c74d",
+    "native_pivots": 0,
+    "table_names": [
+      "Brief",
+      "Customers",
+      "Invoices",
+      "Payment Import",
+      "Credit Notes",
+      "Invoice Close",
+      "Exceptions",
+      "Controls"
+    ]
+  }
+}

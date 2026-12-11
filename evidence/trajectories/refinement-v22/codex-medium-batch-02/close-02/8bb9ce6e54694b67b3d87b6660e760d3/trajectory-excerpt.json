@@ -1,0 +1,427 @@
+{
+  "kind": "selected_original_actions_and_frame_hashes",
+  "actions": [
+    {
+      "action_number": 62,
+      "action": {
+        "kind": "type",
+        "observation_id": "da07551c900a49fdae40b9a62c03ddf2",
+        "text": "=IF(AND(LEFT(A2,2)=\"P:\",COUNTIFS('Payment Import'::B,M2,'Payment Import'::A,\"<\"&RIGHT(A2,LEN(A2)-2))>0),\"DUPLICATE\",IF(K2>Brief::B2,\"FUTURE\",IF(J2=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::A,J2)=0,\"UNKNOWN_INVOICE\",IF(B2<>VLOOKUP(J2,Invoices::A:C,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J2,Invoices::A:C,3,FALSE)>Brief::B2,\"FUTURE_INVOICE\",IF(LEFT(A2,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))"
+      },
+      "event": "action_started",
+      "hash": "7567d5efeea6a5b3654fa1572e8df020326fdebc0111661e8b024254f7e5843d",
+      "monotonic_ns": 273447526172750,
+      "previous": "5d99ae7beaf22281006cfaf6edf09d81e10fdc4a676697cda36e9ef0265b6722",
+      "queue_seconds": 0.8988581249723211,
+      "sequence": 530
+    },
+    {
+      "action_number": 85,
+      "action": {
+        "keys": [
+          "cmd",
+          "d"
+        ],
+        "kind": "key",
+        "observation_id": "ae06ac3f37334fdaa9267dd4348581de"
+      },
+      "event": "action_started",
+      "hash": "d54fdcf14ff5ed7e5e7c9e26bbaafe03440f3cdb280b6ba8df56627465f0e2ee",
+      "monotonic_ns": 273767093311291,
+      "previous": "206fe37e80c9263516bc0097340888b176d62a74ffc09c5b112175466ee5ee6d",
+      "queue_seconds": 0.022715041995979846,
+      "sequence": 725
+    },
+    {
+      "action_number": 86,
+      "action": {
+        "keys": [
+          "cmd",
+          "z"
+        ],
+        "kind": "key",
+        "observation_id": "164d585b0f0e448e80683dba279d1d82"
+      },
+      "event": "action_started",
+      "hash": "4dbe237f111a0add94bd95dd5f65f7cbc2dbbbcd679fccdc972ad7ecefec6f26",
+      "monotonic_ns": 273777016890333,
+      "previous": "00fbab377ca52d182dbb14acaac29689eb0c26da45152c004301c92fcdc61566",
+      "queue_seconds": 0.00283595803193748,
+      "sequence": 732
+    },
+    {
+      "action_number": 133,
+      "action": {
+        "keys": [
+          "cmd",
+          "c"
+        ],
+        "kind": "key",
+        "observation_id": "c7097682a3c9431e90a05842544809a7"
+      },
+      "event": "action_started",
+      "hash": "3a0042e16ebc2af50aa9853fb37fad52ce33c2ca3ccbf22be752d5417aa410eb",
+      "monotonic_ns": 274382006221750,
+      "previous": "a85c1db434f7125a1032c0885ec4c44327717f2347b554808a47ebf777e896b8",
+      "queue_seconds": 0.9042379999882542,
+      "sequence": 1110
+    },
+    {
+      "action_number": 134,
+      "action": {
+        "button": "left",
+        "kind": "click",
+        "observation_id": "a6c8b913ba8243faa8f803e104f50ec6",
+        "x": 236,
+        "y": 217
+      },
+      "event": "action_started",
+      "hash": "e85450f75be430a0570391b9d1e0b6a88a14613461df02693545200bc5677ea1",
+      "monotonic_ns": 274394141888250,
+      "previous": "dbc4d823911e69c8aeeaee900eb38d634caacd1026cc82de303d293b32177437",
+      "queue_seconds": 1.906755791977048,
+      "sequence": 1118
+    },
+    {
+      "action_number": 135,
+      "action": {
+        "keys": [
+          "cmd",
+          "shift",
+          "down"
+        ],
+        "kind": "key",
+        "observation_id": "5076a9bcf3024dde97a4a2e9b12b4e0f"
+      },
+      "event": "action_started",
+      "hash": "59771d4819148b496c4f50f485fd50ebbb98846b3169a56bf96accc8d9c2e587",
+      "monotonic_ns": 274408639604333,
+      "previous": "6f3b33d072cc3dec0a886a8b5934f8e0b0fd270d1ef3edb232496a35271f1b9f",
+      "queue_seconds": 1.3025415419833735,
+      "sequence": 1126
+    },
+    {
+      "action_number": 136,
+      "action": {
+        "keys": [
+          "cmd",
+          "shift",
+          "right"
+        ],
+        "kind": "key",
+        "observation_id": "a7eea5377f484da4a92b907dcadaa380"
+      },
+      "event": "action_started",
+      "hash": "1282ccef79bb0b9abab6911b9da59d722892951bb70d53ce1ac3cd03236e6b8c",
+      "monotonic_ns": 274421298341250,
+      "previous": "16aaa0f2401723bc15e41828e21941d908686d548888b5429b822243ee7c0e07",
+      "queue_seconds": 1.0620551249594428,
+      "sequence": 1134
+    },
+    {
+      "action_number": 137,
+      "action": {
+        "keys": [
+          "cmd",
+          "v"
+        ],
+        "kind": "key",
+        "observation_id": "b2bf5059c4db45f5934329968919b792"
+      },
+      "event": "action_started",
+      "hash": "9ccbef9b38c2f54e78c4cffa67c387619d9a0310b142a7138955d427cc4d13fe",
+      "monotonic_ns": 274433303164250,
+      "previous": "2bd690c5c7a87e7c3681ba4d4d5aafcbf03f74eb9dc82a28830d89d45b2e5f24",
+      "queue_seconds": 1.2787620410090312,
+      "sequence": 1142
+    },
+    {
+      "action_number": 138,
+      "action": {
+        "keys": [
+          "cmd",
+          "s"
+        ],
+        "kind": "key",
+        "observation_id": "aefb171f03ec45fc85d13a49dea090be"
+      },
+      "event": "action_started",
+      "hash": "3605b4f1b08503140fff3a4f8788f121684d16c962a1ea8277fe3046e65cd0c4",
+      "monotonic_ns": 274447518364875,
+      "previous": "08e43b2a78e07842e62a54f8c351caba6f0503aa9b32e5efd127740067cb6a85",
+      "queue_seconds": 1.0510478330543265,
+      "sequence": 1150
+    },
+    {
+      "action_number": 164,
+      "action": {
+        "kind": "type",
+        "observation_id": "525201747c6a4834bc1a0b1c07381f0d",
+        "text": "=SUMIF(Exceptions::J,A2,Exceptions::G)"
+      },
+      "event": "action_started",
+      "hash": "4df19d4b1d0c834ae74f351d6a05ace7c808237576b480b0f6839f2bf74ac108",
+      "monotonic_ns": 274828172989458,
+      "previous": "eaede182019f9df0066f67225ef5931536d66cc587e6768fcf8ff397c6916b13",
+      "queue_seconds": 0.7848179590073414,
+      "sequence": 1372
+    },
+    {
+      "action_number": 168,
+      "action": {
+        "keys": [
+          "cmd",
+          "c"
+        ],
+        "kind": "key",
+        "observation_id": "52fb43559855487b846e206cc1fd36f2"
+      },
+      "event": "action_started",
+      "hash": "837573c431796d7de8916a4bc3a2201c8a42c5746dc69f83a9ac2d344588e1d6",
+      "monotonic_ns": 274873194984416,
+      "previous": "cb2ad515360674d49c8e72234d6277be2178e52db435d9c227e8827500d66345",
+      "queue_seconds": 0.1628904579556547,
+      "sequence": 1401
+    },
+    {
+      "action_number": 169,
+      "action": {
+        "button": "left",
+        "kind": "click",
+        "observation_id": "878aa0a1d69940888e47fdd755fe3e3d",
+        "x": 285,
+        "y": 246
+      },
+      "event": "action_started",
+      "hash": "f7525b9d737543a13bf6c2a2b28c791a171024d1784bb8551037019f5e37277e",
+      "monotonic_ns": 274885208781291,
+      "previous": "4dec01f8144c2a7c64e28a4dbac3ee860ba6415241de550fc830fb3aa4bf54df",
+      "queue_seconds": 1.7049949580105022,
+      "sequence": 1409
+    },
+    {
+      "action_number": 170,
+      "action": {
+        "keys": [
+          "cmd",
+          "shift",
+          "down"
+        ],
+        "kind": "key",
+        "observation_id": "3d5d1b8d6c7d4972b9b5e69646219301"
+      },
+      "event": "action_started",
+      "hash": "264890714c4fb763c4a61e3c180440faa9e8506bb4c1dfdbc4d4008041dad654",
+      "monotonic_ns": 274898503997666,
+      "previous": "34a2e55a605be251924e7c300015db8cad0c457c6017073ae61f848f8aede0a9",
+      "queue_seconds": 1.937523250002414,
+      "sequence": 1417
+    },
+    {
+      "action_number": 171,
+      "action": {
+        "keys": [
+          "cmd",
+          "shift",
+          "right"
+        ],
+        "kind": "key",
+        "observation_id": "dca5c74b0698416286515b24f749ba0b"
+      },
+      "event": "action_started",
+      "hash": "e578b279de08b7e0d305f7b32948ebb8e04008f17607341e523e018882b424af",
+      "monotonic_ns": 274910703647208,
+      "previous": "05fcd7b2008de985d4b629fb71230fc883d6bf2bda0d00cc8222d7bb22de1b7a",
+      "queue_seconds": 1.8059634580276906,
+      "sequence": 1425
+    },
+    {
+      "action_number": 172,
+      "action": {
+        "keys": [
+          "cmd",
+          "v"
+        ],
+        "kind": "key",
+        "observation_id": "8cd5afec2fce48528f62e0d4f90af4eb"
+      },
+      "event": "action_started",
+      "hash": "218280137d9294756c0c6b7301bd538d4ac2163dbca917ccc343456afa8aee59",
+      "monotonic_ns": 274921608108458,
+      "previous": "b07b73a474a03cdcb5fb8f23a8b2194266fc22f635c760fd5ec32418a363391e",
+      "queue_seconds": 0.09750495804473758,
+      "sequence": 1432
+    },
+    {
+      "action_number": 173,
+      "action": {
+        "keys": [
+          "cmd",
+          "s"
+        ],
+        "kind": "key",
+        "observation_id": "8f24b1bfaf09413cb7d5e3c417ed9ac9"
+      },
+      "event": "action_started",
+      "hash": "7780d8c1c847c0a90cd75756475f1c67dd241cffa3d9a14c82e8cedd02fba8ea",
+      "monotonic_ns": 274933844270375,
+      "previous": "922f762cf36491a0a88f4a6a20a17a47371dd3e907bbb8fc2f98ddf0fe5123aa",
+      "queue_seconds": 0.8835807500290684,
+      "sequence": 1440
+    },
+    {
+      "action_number": 218,
+      "action": {
+        "kind": "type",
+        "observation_id": "aa87e0573bd1432a990b468cdc24f4ff",
+        "text": "=IF(AND(LEFT(A2,2)=\"P:\",COUNTIFS('Payment Import'::Event ID,M2,'Payment Import'::Source Row ID,\"<\"&RIGHT(A2,LEN(A2)-2))>0),\"DUPLICATE\",IF(K2>Brief::B7,\"FUTURE\",IF(J2=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::Invoice ID,J2)=0,\"UNKNOWN_INVOICE\",IF(B2<>VLOOKUP(J2,Invoices::Invoice ID:Issued,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J2,Invoices::Invoice ID:Issued,3,FALSE)>Brief::B7,\"FUTURE_INVOICE\",IF(LEFT(A2,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))"
+      },
+      "event": "action_started",
+      "hash": "79a98e9dcc938217f55e7cac9949b54040964a2979aff3a09ccf3dc1ce6d802c",
+      "monotonic_ns": 275593133809666,
+      "previous": "897d58cdc82258f6b61de884af8e17deca1d98dad64d630a29a67378a7f2682a",
+      "queue_seconds": 1.0141977079911157,
+      "sequence": 1820
+    },
+    {
+      "action_number": 226,
+      "action": {
+        "kind": "type",
+        "observation_id": "dacba17102724f16b13e7f5c8290b18d",
+        "text": "=IF(AND(LEFT(A2,2)=\"P:\",COUNTIFS('Payment Import'::Event ID,M2,'Payment Import'::Source Row ID,\"<\"&RIGHT(A2,LEN(A2)-2))>0),\"DUPLICATE\",IF(K2>DATE(2026,12,31),\"FUTURE\",IF(J2=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::Invoice ID,J2)=0,\"UNKNOWN_INVOICE\",IF(B2<>VLOOKUP(J2,Invoices::Invoice ID:Issued,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J2,Invoices::Invoice ID:Issued,3,FALSE)>DATE(2026,12,31),\"FUTURE_INVOICE\",IF(LEFT(A2,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))"
+      },
+      "event": "action_started",
+      "hash": "416c6b9c42b09bd1f21cb7ed821a6aa97e90a2dd95eb2da08583f041b25d53b7",
+      "monotonic_ns": 275735643476916,
+      "previous": "e5036647f2bb1e97b55a98a655928f2e030f3b4ef71047fd9dd82cf54fc47182",
+      "queue_seconds": 0.017385584011208266,
+      "sequence": 1885
+    },
+    {
+      "action_number": 231,
+      "action": {
+        "kind": "type",
+        "observation_id": "63226285c8af4178995f1421aaca32c3",
+        "text": "=IF(AND(LEFT(A2,2)=\"P:\",COUNTIFS('Payment Import'::Event ID,M2,'Payment Import'::Source Row ID,\"<\"&RIGHT(A2,LEN(A2)-2))>0),\"DUPLICATE\",IF(K2>=DATE(2027,1,1),\"FUTURE\",IF(J2=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::Invoice ID,J2)=0,\"UNKNOWN_INVOICE\",IF(B2<>VLOOKUP(J2,Invoices::Invoice ID:Issued,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J2,Invoices::Invoice ID:Issued,3,FALSE)>=DATE(2027,1,1),\"FUTURE_INVOICE\",IF(LEFT(A2,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))"
+      },
+      "event": "action_started",
+      "hash": "e0a18fe8eef2b8142b4029ec4bb10e4de10db9d321eb4869e7a96cf652064c6a",
+      "monotonic_ns": 275821810251291,
+      "previous": "9d4f598ff53002e432e43a46820198824346fed649c9dd4e45d15c03263e158f",
+      "queue_seconds": 1.434275042032823,
+      "sequence": 1924
+    },
+    {
+      "action_number": 234,
+      "action": {
+        "keys": [
+          "return"
+        ],
+        "kind": "key",
+        "observation_id": "97154d5c8a2b4de7a2621dd54da4d92c"
+      },
+      "event": "action_started",
+      "hash": "38f0d314c34253a2ad69f5b14ab4b8d58736bf537efc0f2b3991819abad04db5",
+      "monotonic_ns": 275880540064458,
+      "previous": "056d8c3e4e9819d7bd4afad51cd2f9227e4707499f75357cc921576773e52e13",
+      "queue_seconds": 1.6372154999990016,
+      "sequence": 1948
+    },
+    {
+      "action_number": 237,
+      "action": {
+        "keys": [
+          "cmd",
+          "d"
+        ],
+        "kind": "key",
+        "observation_id": "5187cf68c7c2430f9f65f72c2c0093e3"
+      },
+      "event": "action_started",
+      "hash": "8d530767975d4a46da7840d4f20a09e86b0c05e8095ad18284dfc8d1fe00b5a1",
+      "monotonic_ns": 275919254439500,
+      "previous": "d60d48497f6c0d2d5f25d933bc25b9e6dabd00b37ff0c0e13909b60c9a1020d3",
+      "queue_seconds": 2.007056750007905,
+      "sequence": 1970
+    },
+    {
+      "action_number": 240,
+      "action": {
+        "keys": [
+          "cmd",
+          "z"
+        ],
+        "kind": "key",
+        "observation_id": "9ba94be2b7614805ae6bbe675bfe8004"
+      },
+      "event": "action_started",
+      "hash": "a4dd44b207a7328a04d7bb443dfaa6f7ad5065245aa8c4ac9b720fe5dab841cb",
+      "monotonic_ns": 275972828144375,
+      "previous": "69bef72fdf70d74210d998874efc33bf2f23e19d4e16c41cd4808cb2f539e0d9",
+      "queue_seconds": 0.9227377499919385,
+      "sequence": 1998
+    },
+    {
+      "action_number": 249,
+      "action": {
+        "kind": "type",
+        "observation_id": "210786ef435042498558ff50e2817240",
+        "text": "=SUMIF(Invoices::Issued,\"<\"&DATE(2027,1,1),Invoices::Amount)"
+      },
+      "event": "action_started",
+      "hash": "8e6044d1fa4e6b53b6c104432dbc8295c2d870e73218f42396698a7274478743",
+      "monotonic_ns": 276098060599125,
+      "previous": "6ae2ec93e97dee307679322fa4ac136433ada94542e93fab184d5b7c1b8e9840",
+      "queue_seconds": 1.7146126250154339,
+      "sequence": 2069
+    },
+    {
+      "action_number": 250,
+      "action": {
+        "keys": [
+          "return"
+        ],
+        "kind": "key",
+        "observation_id": "f3e60498692b4401bc816b15751ecb89"
+      },
+      "event": "action_started",
+      "hash": "50934b7ec64f25e44b96915ac14f248a3e4a689d1a4afdffee422ac6a238bfcf",
+      "monotonic_ns": 276112654545625,
+      "previous": "9cc7b3661a40efab63e591b3bc903d702a2a30ee5cdaecc74ec07ca4c709089e",
+      "queue_seconds": 0.7208547919872217,
+      "sequence": 2076
+    }
+  ],
+  "frames": [
+    {
+      "frame": 485,
+      "path": "evidence/trajectories/refinement-v22/codex-medium-batch-02/close-02/8bb9ce6e54694b67b3d87b6660e760d3/frames/000485.png",
+      "sha256": "8829c0f28a3804de85e3afe9a1e55a71056cee0a62b3849b2a68079847f01d27"
+    },
+    {
+      "frame": 553,
+      "path": "evidence/trajectories/refinement-v22/codex-medium-batch-02/close-02/8bb9ce6e54694b67b3d87b6660e760d3/frames/000553.png",
+      "sha256": "a943243d7b1d7dfbe64c2ddb01f383d71e7a2ca1eb5c2833ecabd78fa72d2b0a"
+    },
+    {
+      "frame": 716,
+      "path": "evidence/trajectories/refinement-v22/codex-medium-batch-02/close-02/8bb9ce6e54694b67b3d87b6660e760d3/frames/000716.png",
+      "sha256": "ee6a05089b3a8ab143e1d1612faa7b3319542aa1bb41aa9ae827731003ea0e43"
+    },
+    {
+      "frame": 1133,
+      "path": "evidence/trajectories/refinement-v22/codex-medium-batch-02/close-02/8bb9ce6e54694b67b3d87b6660e760d3/frames/001133.png",
+      "sha256": "f82bf10b5ed9d40ff47fb6d96811fe5731052ed9de6185bb25e14ea11dc4c616"
+    },
+    {
+      "frame": 1207,
+      "path": "evidence/trajectories/refinement-v22/codex-medium-batch-02/close-02/8bb9ce6e54694b67b3d87b6660e760d3/frames/001207.png",
+      "sha256": "104da38c094b8a43f0500cebefae62fd74297f40a64e64b53bcb15c3a4f58847"
+    },
+    {
+      "frame": 1253,
+      "path": "evidence/trajectories/refinement-v22/codex-medium-batch-02/close-02/8bb9ce6e54694b67b3d87b6660e760d3/frames/001253.png",
+      "sha256": "b5e5d0548ef32b57f515a51399b4e71e99d6e9224ba5dcd480a773a805de21f6"
+    }
+  ]
+}

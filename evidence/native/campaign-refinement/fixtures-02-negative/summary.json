@@ -1,0 +1,203 @@
+{
+  "kind": "trusted_native_fixtures_not_agent_attempts",
+  "task": "campaign/release-02",
+  "spec_sha256": "7370896bf159bff839b6720177fe5a267eeb5ea57c980be29b6ca5a81c9582c2",
+  "cases": {
+    "unmasked_proof": {
+      "seconds": 27.177113582991296,
+      "score": 0.87142857,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "mask_structure; mask_background; mask_edges; mask_shadow",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "disabled_mask": {
+      "seconds": 25.21494345899555,
+      "score": 0.88857143,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "mask_background; mask_edges; mask_shadow",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "destructive_cutout": {
+      "seconds": 21.7920792500081,
+      "score": 0.62,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_copy": "Original Frost artwork missing, duplicated, resized or changed",
+        "banner_product": "Original Frost artwork missing, duplicated, resized or changed",
+        "banner_layout": "Original Frost artwork missing, duplicated, resized or changed",
+        "banner_export": "Original Frost artwork missing, duplicated, resized or changed",
+        "cutout_matches_project": "Cutout matches_project check failed"
+      }
+    },
+    "opaque_shadow": {
+      "seconds": 21.62509562500054,
+      "score": 0.92285714,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "mask_shadow",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "clipped_shadow": {
+      "seconds": 22.487965124979382,
+      "score": 0.88857143,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "requested_product_visible; mask_edges; mask_shadow",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "lost_light_label": {
+      "seconds": 22.593903583998326,
+      "score": 0.86571429,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "mask_detail; mask_edges",
+        "cutout_content": "Cutout content check failed",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "cream_halo": {
+      "seconds": 24.074355624994496,
+      "score": 0.90571429,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "mask_background; mask_edges",
+        "cutout_transparency": "Cutout transparency check failed"
+      }
+    },
+    "wrong_banner_layout": {
+      "seconds": 24.89326479198644,
+      "score": 0.94285714,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_product": "requested_product_visible",
+        "banner_layout": "centered_product; badge_upper_right; safe_margins; component_spacing; hierarchy"
+      }
+    },
+    "wrong_banner_promotion": {
+      "seconds": 22.644342625018908,
+      "score": 0.94,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_copy": "offer; coupon; legal"
+      }
+    },
+    "stale_cutout": {
+      "seconds": 23.397040209005354,
+      "score": 0.96,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_matches_project": "Cutout matches_project check failed"
+      }
+    },
+    "stale_export": {
+      "seconds": 17.931578083022032,
+      "score": 0.94,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_export": "matches_saved_project"
+      }
+    },
+    "missing_banner": {
+      "seconds": 13.686700041987933,
+      "score": 0.62,
+      "strict_success": false,
+      "failed_checks": {
+        "banner_copy": "Missing or corrupt editable project",
+        "banner_product": "Missing or corrupt editable project",
+        "banner_layout": "Missing or corrupt editable project",
+        "banner_export": "Missing or corrupt editable project",
+        "cutout_matches_project": "Cutout matches_project check failed"
+      }
+    },
+    "opaque_cutout": {
+      "seconds": 21.418046375009,
+      "score": 0.9,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_transparency": "Cutout transparency check failed",
+        "cutout_matches_project": "Cutout matches_project check failed"
+      }
+    },
+    "wrong_cutout": {
+      "seconds": 21.75096908400883,
+      "score": 0.92,
+      "strict_success": false,
+      "failed_checks": {
+        "cutout_content": "Cutout content check failed",
+        "cutout_matches_project": "Cutout matches_project check failed"
+      }
+    },
+    "wrong_offer": {
+      "seconds": 28.13211429200601,
+      "score": 0.98,
+      "strict_success": false,
+      "failed_checks": {
+        "story_copy": "offer"
+      }
+    },
+    "wrong_variant": {
+      "seconds": 32.47780320799211,
+      "score": 0.96,
+      "strict_success": false,
+      "failed_checks": {
+        "story_product": "requested_product_visible; other_product_hidden"
+      }
+    },
+    "hidden_legal": {
+      "seconds": 27.416268374974607,
+      "score": 0.94,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "legal",
+        "story_copy": "legal",
+        "banner_copy": "legal"
+      }
+    },
+    "flattened": {
+      "seconds": 17.9414972079976,
+      "score": 0.1,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "square_product": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "square_layout": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "square_export": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_copy": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_product": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_layout": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "story_export": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "banner_copy": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "banner_product": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "banner_layout": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "banner_export": "Original Background artwork missing, duplicated, resized or changed; Original Logo artwork missing, duplicated, resized or changed; Original Midnight artwork missing, duplicated, resized or changed; Original Sunrise artwork missing, duplicated, resized or changed; Original Frost artwork missing, duplicated, resized or changed; Original Badge artwork missing, duplicated, resized or changed",
+        "cutout_matches_project": "Cutout matches_project check failed"
+      }
+    },
+    "changed_logo": {
+      "seconds": 25.656577332993038,
+      "score": 0.14,
+      "strict_success": false,
+      "failed_checks": {
+        "square_copy": "Original Logo artwork missing, duplicated, resized or changed",
+        "square_product": "Original Logo artwork missing, duplicated, resized or changed",
+        "square_layout": "Original Logo artwork missing, duplicated, resized or changed",
+        "square_export": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_copy": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_product": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_layout": "Original Logo artwork missing, duplicated, resized or changed",
+        "story_export": "Original Logo artwork missing, duplicated, resized or changed",
+        "banner_copy": "Original Logo artwork missing, duplicated, resized or changed",
+        "banner_product": "Original Logo artwork missing, duplicated, resized or changed",
+        "banner_layout": "Original Logo artwork missing, duplicated, resized or changed",
+        "banner_export": "Original Logo artwork missing, duplicated, resized or changed"
+      }
+    }
+  },
+  "status": "passed"
+}

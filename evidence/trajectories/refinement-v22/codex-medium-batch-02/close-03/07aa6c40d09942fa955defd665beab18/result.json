@@ -1,0 +1,18 @@
+{
+  "episode_id": "07aa6c40d09942fa955defd665beab18",
+  "artifact_score": 0.0,
+  "reward": 0.0,
+  "strict_success": false,
+  "interaction_policy": "unverified",
+  "termination_reason": "infrastructure_failure",
+  "grade": {
+    "criteria": [],
+    "valid": false,
+    "preservation": [
+      "Verification unavailable"
+    ]
+  },
+  "actions": 0,
+  "elapsed_seconds": 11.936,
+  "infrastructure_error": "Episode initialization failed: "
+}

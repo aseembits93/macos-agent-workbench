@@ -1,0 +1,10 @@
+GIMP is started as MacOS application
+INFO: argument 'palette' (value "Default") of procedure 'script-fu-set-cmap' ignored because resources of type GimpPalette are not loaded.
+INFO: argument 'gradient' (value "Incandescent") of procedure 'script-fu-lava' ignored because resources of type GimpGradient are not loaded.
+INFO: argument 'gradient' (value "Coffee") of procedure 'script-fu-coffee-stain' ignored because resources of type GimpGradient are not loaded.
+GIMP-Message: Welcome to GIMP 3.2.8!
+
+GIMP-Error: Calling error for procedure 'gimp-drawable-append-filter':
+drawable_append_filter_invoker: only drawables of type GimpLayer can have non-destructive effects.
+
+batch command executed successfully

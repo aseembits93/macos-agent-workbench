@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "preservation": [],
+      "checks": {
+        "copy": {
+          "headline": false,
+          "offer": false,
+          "coupon": false,
+          "legal": false
+        },
+        "product": {
+          "requested_product_visible": false,
+          "other_product_hidden": false
+        },
+        "layout": {
+          "canvas": true,
+          "clean_composite": false,
+          "draft_removed": false,
+          "centered_product": true,
+          "badge_upper_right": true,
+          "safe_margins": false,
+          "component_spacing": false,
+          "hierarchy": false,
+          "legal_footer": false,
+          "offer_inside_badge": false
+        },
+        "export": {
+          "matches_saved_project": true
+        }
+      }
+    },
+    "story": {
+      "preservation": [],
+      "checks": {
+        "copy": {
+          "headline": false,
+          "offer": false,
+          "coupon": false,
+          "legal": false
+        },
+        "product": {
+          "requested_product_visible": false,
+          "other_product_hidden": true
+        },
+        "layout": {
+          "canvas": false,
+          "clean_composite": false,
+          "draft_removed": false,
+          "centered_product": false,
+          "badge_upper_right": true,
+          "safe_margins": false,
+          "component_spacing": false,
+          "hierarchy": false,
+          "legal_footer": false,
+          "offer_inside_badge": false
+        },
+        "export": {
+          "matches_saved_project": false
+        }
+      }
+    }
+  },
+  "cutout": {
+    "content": false,
+    "transparency": false
+  }
+}

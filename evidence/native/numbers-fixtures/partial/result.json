@@ -1,0 +1,36 @@
+{
+  "criteria": [
+    {
+      "name": "paid",
+      "weight": 0.2,
+      "score": 1.0,
+      "evidence": "Correct cell fraction 1.000"
+    },
+    {
+      "name": "outstanding",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Correct cell fraction 0.000"
+    },
+    {
+      "name": "overdue",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Correct cell fraction 0.000"
+    },
+    {
+      "name": "customers",
+      "weight": 0.25,
+      "score": 0.0,
+      "evidence": "Correct cell fraction 0.000"
+    },
+    {
+      "name": "formulas",
+      "weight": 0.15,
+      "score": 0.05000000000000001,
+      "evidence": "Formula coverage 0.200; disposable probe scores [0.25, 0.25, 0.25]"
+    }
+  ],
+  "valid": true,
+  "preservation": []
+}

@@ -1,0 +1,55 @@
+{
+  "version": "0.23.2",
+  "tag": "cua-driver-rs-v0.23.2",
+  "commit": "e88e9d899ac5effaeae38619527ebaa46b26ce72",
+  "files": [
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/type_text.rs",
+      "sha256": "195faa110c2d69257bf9d759fd729d3bcaa6f5bc1819fbdd9ea8ade716803668"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/click.rs",
+      "sha256": "347f0abbb1af704fefe992f2a19b65f0837d5f22ddfa72cdc9a0d017b329a8a9"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/hotkey.rs",
+      "sha256": "3dc32fc0e1d01c70a7f4083fc1daae47c9040814f7625e7ca6a406172cc4e1ee"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/press_key.rs",
+      "sha256": "1ae61b45abcbe12185d4d23fde06e015b7c71b16991554aa19ec804701cc9cc7"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/scroll.rs",
+      "sha256": "2cba6bcc69b947baa33b0b905e69d21fe737d7971fd94d5b601b50b9251a3f6a"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/drag.rs",
+      "sha256": "3f65ed593d883560a0079e027aa397858e905089f2003fd3bf16ccc35752d6f7"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/move_cursor.rs",
+      "sha256": "1bc331100fba2d08d44a89176492930ca5e322bcc42bdafead61815d939c50ab"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/tools/get_desktop_state.rs",
+      "sha256": "3ab1f1da30ffe05f9e020c569ffd135193416d717f0e0eca480318e4ae142127"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/cua-driver-core/src/action_record.rs",
+      "sha256": "16e7130c37f879bda181e62f8ba82b0274de4a96c4d848cbaefdad38b79da622"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/cua-driver/src/cli.rs",
+      "sha256": "dfd90f56eb546a8816029170f37f53ffcc873f672d20a4a2f7b783e1fdd4ee8c"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/input/mouse.rs",
+      "sha256": "b6aa612238ada05ce60aafaf169222b9de77a158c9781201c2642eadbaa55233"
+    },
+    {
+      "path": "libs/cua-driver/rust/crates/platform-macos/src/input/keyboard.rs",
+      "sha256": "77de9f1600ade692c9c923c8bfb24e7cb59581a345188f113cb93705138ab493"
+    }
+  ]
+}

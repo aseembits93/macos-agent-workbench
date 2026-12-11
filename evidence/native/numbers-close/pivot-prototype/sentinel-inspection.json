@@ -1,0 +1,966 @@
+{
+  "path": "evidence/native/numbers-close/pivot-prototype/refresh-probe.numbers",
+  "sha256": "f513b4654a086a7fccffdef525435a07ba64e1fca649bb04850ecc5cce91e901",
+  "sheets": [
+    {
+      "name": "Sheet 1",
+      "tables": [
+        {
+          "name": "Table 1",
+          "id": 904595,
+          "is_pivot": false,
+          "values": [
+            [
+              "Customer",
+              "Bucket",
+              "Balance",
+              "Include"
+            ],
+            [
+              "CUS-A",
+              "Current",
+              175.0,
+              1.0
+            ],
+            [
+              "CUS-A",
+              "31-60",
+              250.0,
+              0.0
+            ],
+            [
+              "CUS-B",
+              "Current",
+              200.0,
+              1.0
+            ],
+            [
+              "CUS-B",
+              "31-60",
+              50.0,
+              1.0
+            ],
+            [
+              "CUS-C",
+              "91+",
+              300.0,
+              1.0
+            ],
+            [
+              "CUS-SENTINEL",
+              "NEW",
+              777.0,
+              1.0
+            ]
+          ],
+          "table_model": {
+            "table_id": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+            "table_style": {
+              "identifier": "905007"
+            },
+            "base_data_store": {
+              "rowHeaders": {
+                "bucketHashFunction": 1,
+                "buckets": [
+                  {
+                    "identifier": "904914"
+                  }
+                ]
+              },
+              "columnHeaders": {
+                "identifier": "904958"
+              },
+              "tiles": {
+                "tiles": [
+                  {
+                    "tileid": 0,
+                    "tile": {
+                      "identifier": "904545"
+                    }
+                  }
+                ],
+                "tile_size": 256
+              },
+              "stringTable": {
+                "identifier": "904549"
+              },
+              "styleTable": {
+                "identifier": "904535"
+              },
+              "formula_table": {
+                "identifier": "904557"
+              },
+              "nextRowStripID": 1,
+              "nextColumnStripID": 0,
+              "rowTileTree": {
+                "nodes": [
+                  {
+                    "key": 0,
+                    "value": 0
+                  }
+                ]
+              },
+              "columnTileTree": {},
+              "format_table_pre_bnc": {
+                "identifier": "905074"
+              },
+              "formulaErrorTable": {
+                "identifier": "904538"
+              },
+              "storage_version_pre_bnc": 4,
+              "multipleChoiceListFormatTable": {
+                "identifier": "905373"
+              },
+              "rich_text_table": {
+                "identifier": "904550"
+              },
+              "conditionalstyletable": {
+                "identifier": "904542"
+              },
+              "commentStorageTable": {
+                "identifier": "904548"
+              },
+              "importWarningSetTable": {
+                "identifier": "904537"
+              },
+              "control_cell_spec_table": {
+                "identifier": "904553"
+              },
+              "format_table": {
+                "identifier": "904536"
+              }
+            },
+            "number_of_rows": 7,
+            "number_of_columns": 4,
+            "table_name": "Table 1",
+            "number_of_header_rows": 1,
+            "number_of_header_columns": 1,
+            "header_rows_frozen": true,
+            "header_columns_frozen": true,
+            "default_row_height": 19.929931640625,
+            "default_column_width": 98.0,
+            "body_cell_style": {
+              "identifier": "904075"
+            },
+            "header_row_style": {
+              "identifier": "904076"
+            },
+            "header_column_style": {
+              "identifier": "904077"
+            },
+            "footer_row_style": {
+              "identifier": "904078"
+            },
+            "table_name_enabled": true,
+            "body_text_style": {
+              "identifier": "903892"
+            },
+            "header_row_text_style": {
+              "identifier": "903891"
+            },
+            "header_column_text_style": {
+              "identifier": "903891"
+            },
+            "footer_row_text_style": {
+              "identifier": "903891"
+            },
+            "repeating_header_rows_enabled": true,
+            "table_name_style": {
+              "identifier": "904094"
+            },
+            "style_apply_clears_all": false,
+            "repeating_header_columns_enabled": true,
+            "table_name_height": 0.0,
+            "hidden_state_formula_owner_for_columns": {
+              "identifier": "904696"
+            },
+            "hidden_state_formula_owner_for_rows": {
+              "identifier": "904872"
+            },
+            "table_name_shape_style": {
+              "identifier": "904095"
+            },
+            "row_filter_set_pre_pivot": {
+              "identifier": "904588"
+            },
+            "conditional_style_formula_owner_id": {
+              "uuid_w0": 3347362667,
+              "uuid_w1": 2420866974,
+              "uuid_w2": 2064053665,
+              "uuid_w3": 1783255681
+            },
+            "sort_order": {
+              "type": "entire_table"
+            },
+            "sort_rule_reference_tracker": {
+              "reference_tracker": {
+                "identifier": "904725"
+              }
+            },
+            "base_column_row_uids": {
+              "identifier": "904603"
+            },
+            "merge_owner": {
+              "owner_id": {
+                "uuid_w0": 3347362669,
+                "uuid_w1": 2420866974,
+                "uuid_w2": 2064053665,
+                "uuid_w3": 1783255681
+              },
+              "formula_store": {
+                "next_formula_index": 0
+              }
+            },
+            "table_style_preset": {
+              "identifier": "904099"
+            },
+            "stroke_sidecar": {
+              "identifier": "904672"
+            },
+            "category_level_1_style": {
+              "identifier": "904079"
+            },
+            "category_level_2_style": {
+              "identifier": "904080"
+            },
+            "category_level_3_style": {
+              "identifier": "904081"
+            },
+            "category_level_4_style": {
+              "identifier": "904082"
+            },
+            "category_level_5_style": {
+              "identifier": "904083"
+            },
+            "category_level_1_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_2_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_3_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_4_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_5_text_style": {
+              "identifier": "903891"
+            },
+            "hidden_states_owner": {
+              "owner_uid": {
+                "lower": "10397544484643844972",
+                "upper": "7659024832365262241"
+              },
+              "hidden_states": [
+                {
+                  "hidden_states_uid": {
+                    "lower": "10397544484643844972",
+                    "upper": "7659024832365262241"
+                  },
+                  "column_hidden_state_extent": {
+                    "hidden_state_extent_uid": {
+                      "lower": "10397544484643844979",
+                      "upper": "7659024832365262241"
+                    },
+                    "row_or_column_direction": "ColumnDirection",
+                    "needs_to_update_filter_set_for_import": false,
+                    "filter_set": {
+                      "identifier": "904671"
+                    }
+                  },
+                  "row_hidden_state_extent": {
+                    "hidden_state_extent_uid": {
+                      "lower": "10397544484643844972",
+                      "upper": "7659024832365262241"
+                    },
+                    "row_or_column_direction": "RowDirection",
+                    "needs_to_update_filter_set_for_import": false,
+                    "filter_set": {
+                      "identifier": "904982"
+                    }
+                  }
+                }
+              ]
+            },
+            "label_level_1_style": {
+              "identifier": "904084"
+            },
+            "label_level_2_style": {
+              "identifier": "904085"
+            },
+            "label_level_3_style": {
+              "identifier": "904086"
+            },
+            "label_level_4_style": {
+              "identifier": "904087"
+            },
+            "label_level_5_style": {
+              "identifier": "904088"
+            },
+            "label_level_1_text_style": {
+              "identifier": "904089"
+            },
+            "label_level_2_text_style": {
+              "identifier": "904090"
+            },
+            "label_level_3_text_style": {
+              "identifier": "904091"
+            },
+            "label_level_4_text_style": {
+              "identifier": "904092"
+            },
+            "label_level_5_text_style": {
+              "identifier": "904093"
+            },
+            "category_owner_deprecated": {
+              "owner_uid": {
+                "lower": "0",
+                "upper": "0"
+              },
+              "group_by": [
+                {
+                  "group_by_uid": {
+                    "lower": "10397544484643844976",
+                    "upper": "7659024832365262241"
+                  },
+                  "group_node_root": {
+                    "group_uid": {
+                      "lower": "1",
+                      "upper": "0"
+                    },
+                    "format_manager": {}
+                  },
+                  "is_enabled": false,
+                  "indirect_agg_type_change_formula": {
+                    "column": 0,
+                    "row": 0
+                  },
+                  "grouping_columns_formula": {
+                    "column": 1,
+                    "row": 0
+                  },
+                  "aggs_in_group_root_formula": {
+                    "column": 3,
+                    "row": 0
+                  },
+                  "grouping_column_headers_formula": {
+                    "column": 2,
+                    "row": 0
+                  },
+                  "column_order_changed_formula": {
+                    "column": 4,
+                    "row": 0
+                  },
+                  "row_order_changed_formula": {
+                    "column": 5,
+                    "row": 0
+                  },
+                  "row_order_changed_ignoring_recalc_formula": {
+                    "column": 6,
+                    "row": 0
+                  },
+                  "owner_index": 8,
+                  "hidden_states_changed_formula": {
+                    "column": 7,
+                    "row": 0
+                  }
+                }
+              ]
+            },
+            "pencil_annotation_owner": {
+              "owner_id": {
+                "uuid_w0": 3347362674,
+                "uuid_w1": 2420866974,
+                "uuid_w2": 2064053665,
+                "uuid_w3": 1783255681
+              },
+              "formula_store": {
+                "next_formula_index": 0
+              }
+            },
+            "haunted_owner": {
+              "owner_uid": {
+                "lower": "10397544484643845003",
+                "upper": "7659024832365262241"
+              }
+            },
+            "category_owner": {
+              "identifier": "904814"
+            },
+            "pivot_body_summary_row_style": {
+              "identifier": "904096"
+            },
+            "pivot_body_summary_column_style": {
+              "identifier": "904097"
+            },
+            "pivot_header_column_summary_style": {
+              "identifier": "904098"
+            },
+            "spill_owner": {
+              "owner_uid": {
+                "lower": "10397544484643844980",
+                "upper": "7659024832365262241"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Table 1 Pivot",
+      "tables": [
+        {
+          "name": "Table 1 Pivot",
+          "id": 907629,
+          "is_pivot": true,
+          "values": [
+            [
+              "Bucket",
+              "Current",
+              null,
+              "31-60",
+              null,
+              "91+",
+              null,
+              "NEW",
+              null
+            ],
+            [
+              "Customer",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)"
+            ],
+            [
+              "CUS-A",
+              1.0,
+              175.0,
+              1.0,
+              250.0,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "CUS-B",
+              1.0,
+              200.0,
+              1.0,
+              50.0,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "CUS-C",
+              null,
+              null,
+              null,
+              null,
+              1.0,
+              300.0,
+              null,
+              null
+            ],
+            [
+              "CUS-SENTINEL",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              1.0,
+              777.0
+            ]
+          ],
+          "table_model": {
+            "table_id": "1887B5F0-098E-4059-BCFB-26C4FA93DA5A",
+            "table_style": {
+              "identifier": "905007"
+            },
+            "base_data_store": {
+              "rowHeaders": {
+                "bucketHashFunction": 1,
+                "buckets": [
+                  {
+                    "identifier": "907716"
+                  }
+                ]
+              },
+              "columnHeaders": {
+                "identifier": "907715"
+              },
+              "tiles": {
+                "tiles": [
+                  {
+                    "tileid": 0,
+                    "tile": {
+                      "identifier": "910709"
+                    }
+                  }
+                ],
+                "tile_size": 256
+              },
+              "stringTable": {
+                "identifier": "910710"
+              },
+              "styleTable": {
+                "identifier": "910711"
+              },
+              "formula_table": {
+                "identifier": "910714"
+              },
+              "nextRowStripID": 1,
+              "nextColumnStripID": 0,
+              "rowTileTree": {
+                "nodes": [
+                  {
+                    "key": 0,
+                    "value": 0
+                  }
+                ]
+              },
+              "columnTileTree": {},
+              "format_table_pre_bnc": {
+                "identifier": "910720"
+              },
+              "formulaErrorTable": {
+                "identifier": "910716"
+              },
+              "storage_version_pre_bnc": 4,
+              "multipleChoiceListFormatTable": {
+                "identifier": "910783"
+              },
+              "rich_text_table": {
+                "identifier": "910717"
+              },
+              "conditionalstyletable": {
+                "identifier": "910712"
+              },
+              "commentStorageTable": {
+                "identifier": "910718"
+              },
+              "importWarningSetTable": {
+                "identifier": "910719"
+              },
+              "control_cell_spec_table": {
+                "identifier": "910715"
+              },
+              "format_table": {
+                "identifier": "910713"
+              }
+            },
+            "number_of_rows": 6,
+            "number_of_columns": 9,
+            "table_name": "Table 1 Pivot",
+            "number_of_header_rows": 2,
+            "number_of_header_columns": 1,
+            "header_columns_frozen": false,
+            "default_row_height": 19.929931640625,
+            "default_column_width": 80.0,
+            "body_cell_style": {
+              "identifier": "904075"
+            },
+            "header_row_style": {
+              "identifier": "904076"
+            },
+            "header_column_style": {
+              "identifier": "904077"
+            },
+            "footer_row_style": {
+              "identifier": "904078"
+            },
+            "table_name_enabled": true,
+            "body_text_style": {
+              "identifier": "903892"
+            },
+            "header_row_text_style": {
+              "identifier": "903891"
+            },
+            "header_column_text_style": {
+              "identifier": "903891"
+            },
+            "footer_row_text_style": {
+              "identifier": "903891"
+            },
+            "table_name_style": {
+              "identifier": "904094"
+            },
+            "style_apply_clears_all": false,
+            "table_name_height": 0.0,
+            "hidden_state_formula_owner_for_columns": {
+              "identifier": "907725"
+            },
+            "hidden_state_formula_owner_for_rows": {
+              "identifier": "907726"
+            },
+            "table_name_shape_style": {
+              "identifier": "904095"
+            },
+            "conditional_style_formula_owner_id": {
+              "uuid_w0": 4038428443,
+              "uuid_w1": 1497402889,
+              "uuid_w2": 3290889148,
+              "uuid_w3": 1524274170
+            },
+            "sort_order": {
+              "type": "entire_table"
+            },
+            "sort_rule_reference_tracker": {
+              "reference_tracker": {
+                "identifier": "907718"
+              }
+            },
+            "base_column_row_uids": {
+              "identifier": "907719"
+            },
+            "merge_owner": {
+              "owner_id": {
+                "uuid_w0": 4038428445,
+                "uuid_w1": 1497402889,
+                "uuid_w2": 3290889148,
+                "uuid_w3": 1524274170
+              },
+              "formula_store": {
+                "next_formula_index": 0
+              }
+            },
+            "table_style_preset": {
+              "identifier": "904099"
+            },
+            "stroke_sidecar": {
+              "identifier": "907720"
+            },
+            "category_level_1_style": {
+              "identifier": "904079"
+            },
+            "category_level_2_style": {
+              "identifier": "904080"
+            },
+            "category_level_3_style": {
+              "identifier": "904081"
+            },
+            "category_level_4_style": {
+              "identifier": "904082"
+            },
+            "category_level_5_style": {
+              "identifier": "904083"
+            },
+            "category_level_1_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_2_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_3_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_4_text_style": {
+              "identifier": "903891"
+            },
+            "category_level_5_text_style": {
+              "identifier": "903891"
+            },
+            "hidden_states_owner": {
+              "owner_uid": {
+                "lower": "6431296441229346588",
+                "upper": "6546707713578433468"
+              },
+              "hidden_states": [
+                {
+                  "hidden_states_uid": {
+                    "lower": "6431296441229346588",
+                    "upper": "6546707713578433468"
+                  },
+                  "column_hidden_state_extent": {
+                    "hidden_state_extent_uid": {
+                      "lower": "6431296441229346595",
+                      "upper": "6546707713578433468"
+                    },
+                    "row_or_column_direction": "ColumnDirection",
+                    "needs_to_update_filter_set_for_import": false,
+                    "filter_set": {
+                      "identifier": "907723"
+                    }
+                  },
+                  "row_hidden_state_extent": {
+                    "hidden_state_extent_uid": {
+                      "lower": "6431296441229346588",
+                      "upper": "6546707713578433468"
+                    },
+                    "row_or_column_direction": "RowDirection",
+                    "needs_to_update_filter_set_for_import": false,
+                    "filter_set": {
+                      "identifier": "907724"
+                    }
+                  }
+                }
+              ]
+            },
+            "label_level_1_style": {
+              "identifier": "904084"
+            },
+            "label_level_2_style": {
+              "identifier": "904085"
+            },
+            "label_level_3_style": {
+              "identifier": "904086"
+            },
+            "label_level_4_style": {
+              "identifier": "904087"
+            },
+            "label_level_5_style": {
+              "identifier": "904088"
+            },
+            "label_level_1_text_style": {
+              "identifier": "904089"
+            },
+            "label_level_2_text_style": {
+              "identifier": "904090"
+            },
+            "label_level_3_text_style": {
+              "identifier": "904091"
+            },
+            "label_level_4_text_style": {
+              "identifier": "904092"
+            },
+            "label_level_5_text_style": {
+              "identifier": "904093"
+            },
+            "category_owner_deprecated": {
+              "owner_uid": {
+                "lower": "0",
+                "upper": "0"
+              },
+              "group_by": [
+                {
+                  "group_by_uid": {
+                    "lower": "6431296441229346592",
+                    "upper": "6546707713578433468"
+                  },
+                  "group_node_root": {
+                    "group_uid": {
+                      "lower": "1",
+                      "upper": "0"
+                    },
+                    "format_manager": {}
+                  },
+                  "is_enabled": false,
+                  "indirect_agg_type_change_formula": {
+                    "column": 0,
+                    "row": 0
+                  },
+                  "grouping_columns_formula": {
+                    "column": 1,
+                    "row": 0
+                  },
+                  "aggs_in_group_root_formula": {
+                    "column": 3,
+                    "row": 0
+                  },
+                  "grouping_column_headers_formula": {
+                    "column": 2,
+                    "row": 0
+                  },
+                  "column_order_changed_formula": {
+                    "column": 4,
+                    "row": 0
+                  },
+                  "row_order_changed_formula": {
+                    "column": 5,
+                    "row": 0
+                  },
+                  "row_order_changed_ignoring_recalc_formula": {
+                    "column": 6,
+                    "row": 0
+                  },
+                  "owner_index": 8,
+                  "hidden_states_changed_formula": {
+                    "column": 7,
+                    "row": 0
+                  }
+                }
+              ]
+            },
+            "pencil_annotation_owner": {
+              "owner_id": {
+                "uuid_w0": 4038428450,
+                "uuid_w1": 1497402889,
+                "uuid_w2": 3290889148,
+                "uuid_w3": 1524274170
+              },
+              "formula_store": {
+                "next_formula_index": 0
+              }
+            },
+            "haunted_owner": {
+              "owner_uid": {
+                "lower": "6431296441229346619",
+                "upper": "6546707713578433468"
+              }
+            },
+            "pivot_owner": {
+              "identifier": "907722"
+            },
+            "category_owner": {
+              "identifier": "907721"
+            },
+            "pivot_body_summary_row_style": {
+              "identifier": "904096"
+            },
+            "pivot_body_summary_column_style": {
+              "identifier": "904097"
+            },
+            "pivot_header_column_summary_style": {
+              "identifier": "904098"
+            },
+            "spill_owner": {
+              "owner_uid": {
+                "lower": "6431296441229346596",
+                "upper": "6546707713578433468"
+              }
+            }
+          },
+          "pivot_owner": {
+            "pivot_owner_uid": {
+              "lower": "6431296441229346601",
+              "upper": "6546707713578433468"
+            },
+            "grouping_columns_for_rows": {
+              "group_column": [
+                {
+                  "column_uid": {
+                    "lower": "2183487730579131083",
+                    "upper": "2363377849460053700"
+                  },
+                  "grouping_type": 0,
+                  "grouping_column_uid": {
+                    "lower": "8740117667488628914",
+                    "upper": "8810460936481150627"
+                  }
+                }
+              ]
+            },
+            "grouping_columns_for_columns": {
+              "group_column": [
+                {
+                  "column_uid": {
+                    "lower": "6719848427115008738",
+                    "upper": "16566391804491244060"
+                  },
+                  "grouping_type": 0,
+                  "grouping_column_uid": {
+                    "lower": "4558334062938539118",
+                    "upper": "3690667592779162243"
+                  }
+                }
+              ]
+            },
+            "aggregate_columns": {
+              "aggregates": [
+                {
+                  "column_uid": {
+                    "lower": "2183487730579131083",
+                    "upper": "2363377849460053700"
+                  },
+                  "level": 0,
+                  "agg_type": 1,
+                  "show_as_type": 0,
+                  "column_aggregate_uid": {
+                    "lower": "2541315741145402039",
+                    "upper": "7182291911167067019"
+                  }
+                },
+                {
+                  "column_uid": {
+                    "lower": "14929685249658474775",
+                    "upper": "16001854425425807158"
+                  },
+                  "level": 0,
+                  "agg_type": 2,
+                  "show_as_type": 0,
+                  "column_aggregate_uid": {
+                    "lower": "17027856291298209887",
+                    "upper": "11663944634106814105"
+                  }
+                }
+              ]
+            },
+            "flattening_dimension": 1,
+            "is_empty_pivot": false,
+            "source_table_uid": {
+              "lower": "10397544484643844968",
+              "upper": "7659024832365262241"
+            },
+            "refresh_timestamp": 818629052.893686,
+            "grpg_col_options_map": {
+              "identifier": "910785"
+            },
+            "hide_grand_total_rows": false,
+            "source_table_name": "Table 1",
+            "hide_grand_total_columns": false,
+            "formula_store": {
+              "next_formula_index": 0,
+              "formulas": [
+                {
+                  "formula_index": 0,
+                  "formula": {
+                    "AST_node_array": {
+                      "AST_node": [
+                        {
+                          "AST_node_type": "CELL_REFERENCE_NODE",
+                          "AST_column": {
+                            "column": 0,
+                            "absolute": true
+                          },
+                          "AST_row": {
+                            "row": 0,
+                            "absolute": true
+                          },
+                          "AST_cross_table_reference_extra_info": {
+                            "table_id": {
+                              "uuid_w0": 3347362664,
+                              "uuid_w1": 2420866974,
+                              "uuid_w2": 2064053665,
+                              "uuid_w3": 1783255681
+                            }
+                          }
+                        },
+                        {
+                          "AST_node_type": "FUNCTION_NODE",
+                          "AST_function_node_index": 168,
+                          "AST_function_node_numArgs": 1
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "refresh_uid": {
+              "lower": "9962325331612643850",
+              "upper": "15166494751198567347"
+            },
+            "row_column_rule_change_uid": {
+              "lower": "11047156664425034041",
+              "upper": "6338598844478115987"
+            },
+            "aggregate_rule_change_uid": {
+              "lower": "6146397864754425454",
+              "upper": "15887499752623978151"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "episode_id": "8bb9ce6e54694b67b3d87b6660e760d3",
+  "result": {
+    "episode_id": "8bb9ce6e54694b67b3d87b6660e760d3",
+    "artifact_score": 0.50347404,
+    "reward": 0.50347404,
+    "strict_success": false,
+    "interaction_policy": "passed",
+    "termination_reason": "action_limit",
+    "grade": {
+      "criteria": [
+        {
+          "name": "cash_and_credit",
+          "weight": 0.12,
+          "score": 0.875,
+          "evidence": "Category-balanced financial accuracy: 0.8750"
+        },
+        {
+          "name": "exceptions",
+          "weight": 0.1,
+          "score": 0.8125,
+          "evidence": "Category-balanced financial accuracy: 0.8125"
+        },
+        {
+          "name": "invoice_close",
+          "weight": 0.14,
+          "score": 0.9285714285714286,
+          "evidence": "Category-balanced financial accuracy: 0.9286"
+        },
+        {
+          "name": "aging",
+          "weight": 0.08,
+          "score": 0.75,
+          "evidence": "Category-balanced financial accuracy: 0.7500"
+        },
+        {
+          "name": "controls",
+          "weight": 0.06,
+          "score": 0.3833333333333333,
+          "evidence": "Category-balanced financial accuracy: 0.3833"
+        },
+        {
+          "name": "formula_reuse",
+          "weight": 0.25,
+          "score": 0.4168961696739475,
+          "evidence": "Formula coverage: 1.0000; input-change probes: {'amounts': 0.6666666666666666, 'cutoff': 0.6444444444444445, 'allocation': 0.5555555555555555, 'source_order': 0.6700117012617013}"
+        },
+        {
+          "name": "aging_pivot_definition",
+          "weight": 0.04,
+          "score": 0.0,
+          "evidence": "Failed: native_identity, eligible_dimensions"
+        },
+        {
+          "name": "aging_pivot_saved",
+          "weight": 0.04,
+          "score": 0.0,
+          "evidence": "Saved aggregation of submitted source: 0.0000; independent financial diagnostic: 0.0000"
+        },
+        {
+          "name": "aging_pivot_refresh",
+          "weight": 0.045,
+          "score": 0.0,
+          "evidence": "Native refresh probes: {'amounts': 0.0, 'cutoff': 0.0, 'allocation': 0.0, 'source_order': 0.0}; new-category/filter sentinel: 0.0000"
+        },
+        {
+          "name": "exceptions_pivot_definition",
+          "weight": 0.04,
+          "score": 0.0,
+          "evidence": "Failed: native_identity, eligible_dimensions"
+        },
+        {
+          "name": "exceptions_pivot_saved",
+          "weight": 0.04,
+          "score": 0.0,
+          "evidence": "Saved aggregation of submitted source: 0.0000; independent financial diagnostic: 0.0000"
+        },
+        {
+          "name": "exceptions_pivot_refresh",
+          "weight": 0.045,
+          "score": 0.0,
+          "evidence": "Native refresh probes: {'amounts': 0.0, 'cutoff': 0.0, 'allocation': 0.0, 'source_order': 0.0}; new-category/filter sentinel: 0.0000"
+        }
+      ],
+      "valid": true,
+      "preservation": []
+    },
+    "actions": 250,
+    "elapsed_seconds": 3603.529,
+    "infrastructure_error": null
+  },
+  "reset_seconds_to_first_observation": 94.830829917,
+  "metrics": {
+    "reset_seconds": 90.80625833402155,
+    "evaluation_seconds": 177.95834449998802,
+    "interaction_seconds": 3603.5288253339822,
+    "actions": 250,
+    "infrastructure_failure": false,
+    "policy_violation": false,
+    "recorded_frames": 1324,
+    "storage_bytes": 1222854136
+  },
+  "audit_chain_valid": true,
+  "action_kinds": {
+    "click": 89,
+    "scroll": 10,
+    "key": 78,
+    "type": 42,
+    "wait": 11,
+    "drag": 7,
+    "move": 10,
+    "double_click": 3
+  },
+  "stale_action_rejections": 0,
+  "unfinished_input_calls": 0,
+  "completed_input_calls": 239,
+  "native_event_counts": {
+    "keyboard": 7076,
+    "mouse": 499
+  },
+  "median_input_seconds": 2.27990745799616,
+  "max_input_seconds": 17.932206958997995,
+  "identical_consecutive_frames": 12,
+  "max_recording_gap_seconds": 20.813380790990777,
+  "saved_deliverables": [
+    "month-end-close.numbers"
+  ],
+  "saved_artifact_bytes": 305667,
+  "total_bytes": 1222854405,
+  "review_note": "Repeated frames can be waits, slow native updates, or loops. Inspect video and transcript before attributing a cause."
+}

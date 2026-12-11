@@ -1,0 +1,235 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "Found 12 window(s).",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "current_space_id": 1,
+    "windows": [
+      {
+        "app_name": "Numbers",
+        "bounds": {
+          "height": 0.0,
+          "width": 0.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 1088,
+        "space_ids": null,
+        "title": "Colors",
+        "window_id": 40,
+        "z_index": 22
+      },
+      {
+        "app_name": "Numbers",
+        "bounds": {
+          "height": 768.0,
+          "width": 1024.0,
+          "x": 208.0,
+          "y": 81.0
+        },
+        "current_space_id": 1,
+        "is_on_screen": true,
+        "layer": 0,
+        "on_current_space": true,
+        "pid": 1088,
+        "space_ids": [
+          1
+        ],
+        "title": "",
+        "window_id": 39,
+        "z_index": 21
+      },
+      {
+        "app_name": "Numbers",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 1088,
+        "space_ids": null,
+        "title": "",
+        "window_id": 38,
+        "z_index": 20
+      },
+      {
+        "app_name": "Numbers",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 1088,
+        "space_ids": null,
+        "title": "",
+        "window_id": 37,
+        "z_index": 19
+      },
+      {
+        "app_name": "Numbers",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 1088,
+        "space_ids": null,
+        "title": "",
+        "window_id": 36,
+        "z_index": 18
+      },
+      {
+        "app_name": "Numbers",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 1088,
+        "space_ids": null,
+        "title": "",
+        "window_id": 35,
+        "z_index": 17
+      },
+      {
+        "app_name": "CursorUIViewService",
+        "bounds": {
+          "height": 64.0,
+          "width": 64.0,
+          "x": 0.0,
+          "y": 400.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 631,
+        "space_ids": null,
+        "title": "",
+        "window_id": 30,
+        "z_index": 12
+      },
+      {
+        "app_name": "Finder",
+        "bounds": {
+          "height": 64.0,
+          "width": 64.0,
+          "x": 0.0,
+          "y": 400.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 519,
+        "space_ids": null,
+        "title": "",
+        "window_id": 23,
+        "z_index": 9
+      },
+      {
+        "app_name": "Finder",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 519,
+        "space_ids": null,
+        "title": "",
+        "window_id": 20,
+        "z_index": 7
+      },
+      {
+        "app_name": "Finder",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 519,
+        "space_ids": null,
+        "title": "",
+        "window_id": 19,
+        "z_index": 6
+      },
+      {
+        "app_name": "Finder",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 519,
+        "space_ids": null,
+        "title": "",
+        "window_id": 18,
+        "z_index": 5
+      },
+      {
+        "app_name": "Finder",
+        "bounds": {
+          "height": 30.0,
+          "width": 1440.0,
+          "x": 0.0,
+          "y": 0.0
+        },
+        "current_space_id": null,
+        "is_on_screen": false,
+        "layer": 0,
+        "on_current_space": null,
+        "pid": 519,
+        "space_ids": null,
+        "title": "",
+        "window_id": 17,
+        "z_index": 4
+      }
+    ]
+  },
+  "isError": false
+}

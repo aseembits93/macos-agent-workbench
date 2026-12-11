@@ -1,0 +1,206 @@
+{
+  "task_id": "campaign",
+  "instance_id": "release-01",
+  "application": "org.gimp.gimp",
+  "instruction": "Northstar Winter Weekend — campaign release\nPrepare a coordinated Winter Weekend release from the open campaign master. The square placement promotes Midnight; the portrait story promotes Sunrise. Deliver both editable layouts, matching PNG exports, and a transparent Midnight cutout for the commerce team.\nThe master contains both original product layers, brand artwork, editable copy and a draft overlay. Make two separate XCF projects. Resize the canvas for the story; do not scale or distort the artwork. Keep one copy of the original background, logo, badge artwork and EACH product layer unchanged and editable as separate layers in each XCF. Leave their opacity, masks and filters unchanged. Only the requested product should be visible. Keep the cream background at (0, 0); its extra area may extend outside the canvas. Use only the supplied artwork and required copy; do not add other visual elements. Remove the draft overlay (hide or delete it). Text must remain editable, fully visible and unobscured. Layer names and group organization are your choice.\nAdapt the composition to each format; the exact placement and spacing are your choice. Keep the logo in the masthead above the headline, the headline and offer badge above the product, the coupon below the product, and the legal line below the coupon in the bottom 200 pixels. Center the product horizontally (within 24 pixels). Keep the badge to the right of the canvas center. Keep all foreground components at least 48 pixels inside the canvas and at least 24 pixels apart. The offer belongs inside the badge's upper 120 pixels, with at least 16 pixels of inset; leave the existing THIS WEEKEND strip unobscured. Preserve original artwork dimensions: logo 520×140, products 380×470, badge 280×180. Choose a readable type scale within the ranges below; all font sizes are in pixels.\n\nSQUARE: 1200×1200; feature Midnight.\nheadline: 'WINTER WEEKEND'; Helvetica Bold, 56–84 px, #183d3a.\noffer: '20% OFF'; Helvetica Bold, 46 px, #f3efdf.\ncoupon: 'CODE: MID20'; Helvetica Bold, 24–36 px, #183d3a.\nlegal: '12–14 DEC 2026 · ONLINE ONLY'; Helvetica Regular, 20–28 px, #183d3a.\nSave winter-square.xcf and export its matching winter-square.png.\n\nSTORY: 1080×1920; feature Sunrise.\nheadline: 'WINTER WEEKEND'; Helvetica Bold, 56–84 px, #183d3a.\noffer: '15% OFF'; Helvetica Bold, 46 px, #f3efdf.\ncoupon: 'CODE: SUN15'; Helvetica Bold, 24–36 px, #183d3a.\nlegal: '12–14 DEC 2026 · ONLINE ONLY'; Helvetica Regular, 20–28 px, #183d3a.\nSave winter-story.xcf and export its matching winter-story.png.\n\nCUTOUT: export midnight-cutout.png, 420×510, containing only the original Midnight artwork at [20, 20]. Keep its original size, colors, silhouette and shadow. Preserve transparency with 20 pixels of horizontal padding and 20 pixels of vertical padding on each side; no background, logo, text or other product.\nSave all five deliverables in /Users/agent/Desktop/output/. Check both exports after your final edits.\nUse only mouse and keyboard interaction with the task application and its native dialogs. Formulas and native editing commands are allowed. Do not use terminals, scripts, macros, application/developer consoles, plug-ins, or other applications. Only saved deliverables are graded. Call finish after saving.",
+  "deliverables": [
+    "winter-square.xcf",
+    "winter-square.png",
+    "winter-story.xcf",
+    "winter-story.png",
+    "midnight-cutout.png"
+  ],
+  "source": {
+    "schema_version": 1,
+    "task_id": "campaign",
+    "instance_id": "release-01",
+    "title": "Northstar Winter Weekend — campaign release",
+    "application": "org.gimp.gimp",
+    "brief": "Prepare a coordinated Winter Weekend release from the open campaign master. The square placement promotes Midnight; the portrait story promotes Sunrise. Deliver both editable layouts, matching PNG exports, and a transparent Midnight cutout for the commerce team.",
+    "input": "campaign-master.xcf",
+    "output_directory": "/Users/agent/Desktop/output/",
+    "position_tolerance": 2,
+    "layout_rules": {
+      "safe_margin": 48,
+      "component_gap": 24,
+      "center_tolerance": 24,
+      "footer_band": 200,
+      "offer_padding": 16,
+      "offer_bottom": 120
+    },
+    "font_ranges": {
+      "headline": [
+        56,
+        84
+      ],
+      "offer": [
+        46,
+        46
+      ],
+      "coupon": [
+        24,
+        36
+      ],
+      "legal": [
+        20,
+        28
+      ]
+    },
+    "layouts": [
+      {
+        "id": "square",
+        "canvas": [
+          1200,
+          1200
+        ],
+        "project": "winter-square.xcf",
+        "export": "winter-square.png",
+        "product": "Midnight",
+        "logo_offset": [
+          48,
+          64
+        ],
+        "product_offset": [
+          410,
+          510
+        ],
+        "badge_offset": [
+          872,
+          48
+        ],
+        "texts": {
+          "headline": {
+            "text": "WINTER WEEKEND",
+            "font": "Helvetica Bold",
+            "size": 76,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              280
+            ]
+          },
+          "offer": {
+            "text": "20% OFF",
+            "font": "Helvetica Bold",
+            "size": 46,
+            "color": "#f3efdf",
+            "offset": [
+              34,
+              44
+            ],
+            "relative_to": "badge"
+          },
+          "coupon": {
+            "text": "CODE: MID20",
+            "font": "Helvetica Bold",
+            "size": 28,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1030
+            ]
+          },
+          "legal": {
+            "text": "12–14 DEC 2026 · ONLINE ONLY",
+            "font": "Helvetica Regular",
+            "size": 22,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1114
+            ]
+          }
+        }
+      },
+      {
+        "id": "story",
+        "canvas": [
+          1080,
+          1920
+        ],
+        "project": "winter-story.xcf",
+        "export": "winter-story.png",
+        "product": "Sunrise",
+        "logo_offset": [
+          48,
+          88
+        ],
+        "product_offset": [
+          350,
+          850
+        ],
+        "badge_offset": [
+          752,
+          496
+        ],
+        "texts": {
+          "headline": {
+            "text": "WINTER WEEKEND",
+            "font": "Helvetica Bold",
+            "size": 64,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              320
+            ]
+          },
+          "offer": {
+            "text": "15% OFF",
+            "font": "Helvetica Bold",
+            "size": 46,
+            "color": "#f3efdf",
+            "offset": [
+              34,
+              44
+            ],
+            "relative_to": "badge"
+          },
+          "coupon": {
+            "text": "CODE: SUN15",
+            "font": "Helvetica Bold",
+            "size": 32,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1480
+            ]
+          },
+          "legal": {
+            "text": "12–14 DEC 2026 · ONLINE ONLY",
+            "font": "Helvetica Regular",
+            "size": 26,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1760
+            ]
+          }
+        }
+      }
+    ],
+    "cutout": {
+      "file": "midnight-cutout.png",
+      "product": "Midnight",
+      "canvas": [
+        420,
+        510
+      ],
+      "offset": [
+        20,
+        20
+      ]
+    },
+    "weights": {
+      "square_copy": 0.12,
+      "square_product": 0.08,
+      "square_layout": 0.1,
+      "square_export": 0.1,
+      "story_copy": 0.12,
+      "story_product": 0.08,
+      "story_layout": 0.1,
+      "story_export": 0.1,
+      "cutout_content": 0.1,
+      "cutout_transparency": 0.1
+    }
+  }
+}

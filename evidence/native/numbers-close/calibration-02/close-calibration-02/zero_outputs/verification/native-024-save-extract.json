@@ -1,0 +1,8 @@
+{
+  "path": "/Users/agent/close-calibration-02/zero_outputs/verification/sentinel-exceptions.numbers",
+  "destination": "/Users/agent/close-calibration-02/zero_outputs/verification/sentinel-exceptions-cells.json",
+  "only_sheets": [
+    "Aging Report",
+    "Exception Report"
+  ]
+}

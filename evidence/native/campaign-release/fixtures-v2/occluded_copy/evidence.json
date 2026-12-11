@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "preservation": [
+        "Original logo clipped or obscured"
+      ],
+      "checks": {}
+    },
+    "story": {
+      "preservation": [
+        "Original logo clipped or obscured"
+      ],
+      "checks": {}
+    }
+  },
+  "cutout": {
+    "content": true,
+    "transparency": true
+  }
+}

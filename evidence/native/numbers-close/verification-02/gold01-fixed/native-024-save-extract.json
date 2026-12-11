@@ -1,0 +1,8 @@
+{
+  "path": "/Users/agent/close-validation/gold01-fixed/sentinel-exceptions.numbers",
+  "destination": "/Users/agent/close-validation/gold01-fixed/sentinel-exceptions-cells.json",
+  "only_sheets": [
+    "Aging Report",
+    "Exception Report"
+  ]
+}

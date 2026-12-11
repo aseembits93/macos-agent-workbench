@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "parser_version": "4.23.2",
+  "sha256": "b816a99f842e2ba4d0f0e528776c75b24af2f46f49e5c544a847e2319b56c3f7",
+  "tables": [
+    {
+      "sheet": "Sheet 1",
+      "name": "Table 1",
+      "table_uuid": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Customer",
+          "Bucket",
+          "Balance",
+          "Include"
+        ],
+        [
+          "CUS-A",
+          "Current",
+          175.0,
+          1.0
+        ],
+        [
+          "CUS-A",
+          "31-60",
+          250.0,
+          0.0
+        ],
+        [
+          "CUS-B",
+          "Current",
+          200.0,
+          1.0
+        ],
+        [
+          "CUS-B",
+          "31-60",
+          50.0,
+          1.0
+        ],
+        [
+          "CUS-C",
+          "91+",
+          300.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sheet": "Table 1 Pivot",
+      "name": "Table 1 Pivot",
+      "table_uuid": "1887B5F0-098E-4059-BCFB-26C4FA93DA5A",
+      "native_pivot_flag": true,
+      "has_pivot_owner": true,
+      "header_rows": 2,
+      "cached_values": [
+        [
+          "Bucket",
+          "Current",
+          null,
+          "31-60",
+          null,
+          "91+",
+          null
+        ],
+        [
+          "Customer",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)"
+        ],
+        [
+          "CUS-A",
+          1.0,
+          175.0,
+          1.0,
+          250.0,
+          null,
+          null
+        ],
+        [
+          "CUS-B",
+          1.0,
+          200.0,
+          1.0,
+          50.0,
+          null,
+          null
+        ],
+        [
+          "CUS-C",
+          null,
+          null,
+          null,
+          null,
+          1.0,
+          300.0
+        ]
+      ],
+      "pivot_owner_raw": {
+        "pivot_owner_uid": {
+          "lower": "6431296441229346601",
+          "upper": "6546707713578433468"
+        },
+        "grouping_columns_for_rows": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "2183487730579131083",
+                "upper": "2363377849460053700"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "8740117667488628914",
+                "upper": "8810460936481150627"
+              }
+            }
+          ]
+        },
+        "grouping_columns_for_columns": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "6719848427115008738",
+                "upper": "16566391804491244060"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "4558334062938539118",
+                "upper": "3690667592779162243"
+              }
+            }
+          ]
+        },
+        "aggregate_columns": {
+          "aggregates": [
+            {
+              "column_uid": {
+                "lower": "2183487730579131083",
+                "upper": "2363377849460053700"
+              },
+              "level": 0,
+              "agg_type": 1,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "2541315741145402039",
+                "upper": "7182291911167067019"
+              }
+            },
+            {
+              "column_uid": {
+                "lower": "14929685249658474775",
+                "upper": "16001854425425807158"
+              },
+              "level": 0,
+              "agg_type": 2,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "17027856291298209887",
+                "upper": "11663944634106814105"
+              }
+            }
+          ]
+        },
+        "flattening_dimension": 1,
+        "is_empty_pivot": false,
+        "source_table_uid": {
+          "lower": "10397544484643844968",
+          "upper": "7659024832365262241"
+        },
+        "refresh_timestamp": 818628611.223005,
+        "grpg_col_options_map": {
+          "identifier": "910061"
+        },
+        "hide_grand_total_rows": false,
+        "source_table_name": "Table 1",
+        "hide_grand_total_columns": false,
+        "formula_store": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "refresh_uid": {
+          "lower": "10469091243575712211",
+          "upper": "9668772763139672719"
+        },
+        "row_column_rule_change_uid": {
+          "lower": "10828940852772721054",
+          "upper": "1312822810397795982"
+        },
+        "aggregate_rule_change_uid": {
+          "lower": "10469268894965374027",
+          "upper": "11332717883763957394"
+        }
+      },
+      "source_resolved": true,
+      "source": {
+        "sheet": "Sheet 1",
+        "name": "Table 1",
+        "table_uuid": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+        "reference_formulas": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      "rows": [
+        {
+          "source_column": {
+            "index": 0,
+            "headers": [
+              "Customer"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "8740117667488628914",
+              "upper": "8810460936481150627"
+            }
+          }
+        }
+      ],
+      "columns": [
+        {
+          "source_column": {
+            "index": 1,
+            "headers": [
+              "Bucket"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "6719848427115008738",
+              "upper": "16566391804491244060"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "4558334062938539118",
+              "upper": "3690667592779162243"
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "source_column": {
+            "index": 0,
+            "headers": [
+              "Customer"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            "level": 0,
+            "agg_type": 1,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "2541315741145402039",
+              "upper": "7182291911167067019"
+            }
+          },
+          "aggregation": "count_all",
+          "show_as_type": 0
+        },
+        {
+          "source_column": {
+            "index": 2,
+            "headers": [
+              "Balance"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "14929685249658474775",
+              "upper": "16001854425425807158"
+            },
+            "level": 0,
+            "agg_type": 2,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "17027856291298209887",
+              "upper": "11663944634106814105"
+            }
+          },
+          "aggregation": "sum",
+          "show_as_type": 0
+        }
+      ],
+      "grand_totals": {
+        "rows": true,
+        "columns": true
+      },
+      "filter_archives": {
+        "source.row_filter_set_pre_pivot": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

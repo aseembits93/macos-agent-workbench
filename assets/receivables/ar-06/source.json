@@ -1,0 +1,248 @@
+{
+  "source": {
+    "reporting_date": "2026-06-30",
+    "invoices": [
+      {
+        "invoice_id": "NS-6014",
+        "customer": "Cedar Books",
+        "issued": "2026-05-23",
+        "due": "2026-06-22",
+        "amount_cents": 54900
+      },
+      {
+        "invoice_id": "NS-6006",
+        "customer": "Juniper Supply",
+        "issued": "2026-05-23",
+        "due": "2026-06-22",
+        "amount_cents": 66600
+      },
+      {
+        "invoice_id": "NS-6008",
+        "customer": "Cedar Books",
+        "issued": "2026-06-12",
+        "due": "2026-07-12",
+        "amount_cents": 58800
+      },
+      {
+        "invoice_id": "NS-6002",
+        "customer": "Cedar Books",
+        "issued": "2026-05-23",
+        "due": "2026-06-22",
+        "amount_cents": 17600
+      },
+      {
+        "invoice_id": "NS-6007",
+        "customer": "Alder Studio",
+        "issued": "2026-05-31",
+        "due": "2026-06-30",
+        "amount_cents": 67500
+      },
+      {
+        "invoice_id": "NS-6016",
+        "customer": "Alder Studio",
+        "issued": "2026-06-12",
+        "due": "2026-07-12",
+        "amount_cents": 45700
+      },
+      {
+        "invoice_id": "NS-6011",
+        "customer": "Cedar Books",
+        "issued": "2026-05-31",
+        "due": "2026-06-30",
+        "amount_cents": 45500
+      },
+      {
+        "invoice_id": "NS-6013",
+        "customer": "Alder Studio",
+        "issued": "2026-05-03",
+        "due": "2026-06-02",
+        "amount_cents": 67600
+      },
+      {
+        "invoice_id": "NS-6012",
+        "customer": "Juniper Supply",
+        "issued": "2026-06-12",
+        "due": "2026-07-12",
+        "amount_cents": 52800
+      },
+      {
+        "invoice_id": "NS-6005",
+        "customer": "Cedar Books",
+        "issued": "2026-05-03",
+        "due": "2026-06-02",
+        "amount_cents": 28600
+      },
+      {
+        "invoice_id": "NS-6001",
+        "customer": "Alder Studio",
+        "issued": "2026-05-03",
+        "due": "2026-06-02",
+        "amount_cents": 51500
+      },
+      {
+        "invoice_id": "NS-6009",
+        "customer": "Juniper Supply",
+        "issued": "2026-05-03",
+        "due": "2026-06-02",
+        "amount_cents": 38900
+      },
+      {
+        "invoice_id": "NS-6003",
+        "customer": "Juniper Supply",
+        "issued": "2026-05-31",
+        "due": "2026-06-30",
+        "amount_cents": 55100
+      },
+      {
+        "invoice_id": "NS-6010",
+        "customer": "Alder Studio",
+        "issued": "2026-05-23",
+        "due": "2026-06-22",
+        "amount_cents": 38500
+      },
+      {
+        "invoice_id": "NS-6004",
+        "customer": "Alder Studio",
+        "issued": "2026-06-12",
+        "due": "2026-07-12",
+        "amount_cents": 15600
+      },
+      {
+        "invoice_id": "NS-6015",
+        "customer": "Juniper Supply",
+        "issued": "2026-05-31",
+        "due": "2026-06-30",
+        "amount_cents": 47100
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "PAY-6014-1",
+        "invoice_id": "NS-6014",
+        "date": "2026-06-27",
+        "amount_cents": 54900
+      },
+      {
+        "payment_id": "PAY-6010-1",
+        "invoice_id": "NS-6010",
+        "date": "2026-06-27",
+        "amount_cents": 38500
+      },
+      {
+        "payment_id": "PAY-6006-1",
+        "invoice_id": "NS-6006",
+        "date": "2026-06-27",
+        "amount_cents": 66600
+      },
+      {
+        "payment_id": "PAY-6011-1",
+        "invoice_id": "NS-6011",
+        "date": "2026-06-18",
+        "amount_cents": 11375
+      },
+      {
+        "payment_id": "PAY-6004-1",
+        "invoice_id": "NS-6004",
+        "date": "2026-07-09",
+        "amount_cents": 7800
+      },
+      {
+        "payment_id": "PAY-6015-3",
+        "invoice_id": "NS-6015",
+        "date": "2026-07-05",
+        "amount_cents": 11775
+      },
+      {
+        "payment_id": "PAY-6007-2",
+        "invoice_id": "NS-6007",
+        "date": "2026-06-30",
+        "amount_cents": 16875
+      },
+      {
+        "payment_id": "PAY-6012-1",
+        "invoice_id": "NS-6012",
+        "date": "2026-07-09",
+        "amount_cents": 26400
+      },
+      {
+        "payment_id": "PAY-6007-3",
+        "invoice_id": "NS-6007",
+        "date": "2026-07-05",
+        "amount_cents": 16875
+      },
+      {
+        "payment_id": "PAY-6007-1",
+        "invoice_id": "NS-6007",
+        "date": "2026-06-18",
+        "amount_cents": 16875
+      },
+      {
+        "payment_id": "PAY-6016-1",
+        "invoice_id": "NS-6016",
+        "date": "2026-07-09",
+        "amount_cents": 22850
+      },
+      {
+        "payment_id": "PAY-6011-2",
+        "invoice_id": "NS-6011",
+        "date": "2026-06-30",
+        "amount_cents": 11375
+      },
+      {
+        "payment_id": "PAY-6015-1",
+        "invoice_id": "NS-6015",
+        "date": "2026-06-18",
+        "amount_cents": 11775
+      },
+      {
+        "payment_id": "PAY-6003-1",
+        "invoice_id": "NS-6003",
+        "date": "2026-06-18",
+        "amount_cents": 13775
+      },
+      {
+        "payment_id": "PAY-6011-3",
+        "invoice_id": "NS-6011",
+        "date": "2026-07-05",
+        "amount_cents": 11375
+      },
+      {
+        "payment_id": "PAY-6002-1",
+        "invoice_id": "NS-6002",
+        "date": "2026-06-27",
+        "amount_cents": 17600
+      },
+      {
+        "payment_id": "PAY-6003-3",
+        "invoice_id": "NS-6003",
+        "date": "2026-07-05",
+        "amount_cents": 13775
+      },
+      {
+        "payment_id": "PAY-6015-2",
+        "invoice_id": "NS-6015",
+        "date": "2026-06-30",
+        "amount_cents": 11775
+      },
+      {
+        "payment_id": "PAY-6003-2",
+        "invoice_id": "NS-6003",
+        "date": "2026-06-30",
+        "amount_cents": 13775
+      },
+      {
+        "payment_id": "PAY-6008-1",
+        "invoice_id": "NS-6008",
+        "date": "2026-07-09",
+        "amount_cents": 29400
+      }
+    ],
+    "customers": [
+      "Alder Studio",
+      "Cedar Books",
+      "Juniper Supply"
+    ]
+  },
+  "gold": false,
+  "destination": "/Users/example/Downloads/macos_agent_workbench/assets/receivables/ar-06/receivables.numbers"
+}

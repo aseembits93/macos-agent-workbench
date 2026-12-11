@@ -1,0 +1,14 @@
+{
+  "lume": "/ABSOLUTE/PATH/macos_agent_workbench/.local/bin/lume",
+  "storage": "/ABSOLUTE/PATH/macos_agent_workbench/.local/vms",
+  "golden": "macos_agent_workbench-golden",
+  "verifier": "macos_agent_workbench-verifier",
+  "ssh_key": "/ABSOLUTE/PATH/macos_agent_workbench/.local/management_ed25519",
+  "known_hosts": "/ABSOLUTE/PATH/macos_agent_workbench/.local/known_hosts",
+  "ssh_user": "lume",
+  "guest_python": "/Library/AgentWorkbench/venv/bin/python3",
+  "assets": "/ABSOLUTE/PATH/macos_agent_workbench/assets",
+  "repository": "/ABSOLUTE/PATH/macos_agent_workbench",
+  "certification": "/ABSOLUTE/PATH/macos_agent_workbench/evidence/vm/boundary-certification.json",
+  "boot_timeout": 240
+}

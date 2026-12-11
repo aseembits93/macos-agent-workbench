@@ -1,0 +1,35 @@
+{
+  "status": "feasibility_demonstrated_in_one_disposable_verifier",
+  "native_app": "Numbers 16",
+  "parser": "numbers-parser 4.23.2 (read only)",
+  "fixtures": {
+    "baseline-original.numbers": "fd71abf174e755aaff6d9eef0995ae427612fba03abe52c73a4c80fc4bad0923",
+    "stale-saved.numbers": "628097b418b1184342e900ad767123e2d589746bfcc6f36a54f36b886af17e20",
+    "refreshed-saved.numbers": "89786460956efaaf983130f1af9046d7b973cf52e5b930291d532bbc1d247654",
+    "multi-saved.numbers": "b816a99f842e2ba4d0f0e528776c75b24af2f46f49e5c544a847e2319b56c3f7",
+    "sentinel-refreshed.numbers": "f513b4654a086a7fccffdef525435a07ba64e1fca649bb04850ecc5cce91e901",
+    "filtered-saved.numbers": "c2c1f9bc48251be44c850579898434f43da93d2abbc9ecf3bd6e0dc874154d41",
+    "filtered-refreshed.numbers": "62bdcd9386f19f17c6e64e85a7a52cc3bb790e3aa977e865300f0982f8277ff8",
+    "selected-range.numbers": "37c2a09a7db2451d484990712213d76049482ebe5ce00ae044bc4b1da181b7d5",
+    "ordinary-lookalike.numbers": "2e66473ae238377b656de5fe8d718276e88f03ee77e064c8eda53dc7e69b9508"
+  },
+  "observations": {
+    "baseline_total": 900,
+    "stale_total_after_save_reopen": 900,
+    "native_refreshed_total": 975,
+    "filter_include_positive_total": 725,
+    "filter_with_changed_eligibility_and_new_category_after_refresh": 1777,
+    "reopened_total": 1777,
+    "selected_range_total": 650,
+    "count_all_aggregation": 1,
+    "sum_aggregation": 2,
+    "native_positive_predicate": 57
+  },
+  "limitations": [
+    "Filter rule predicate and full raw reference are captured, but filter-column coordinate normalization is not yet implemented. Behavioral probes must establish eligibility.",
+    "One-shot and long-lived control calls both exhibited transient popover dismissals. Short native input sequences succeeded; root cause is unproven. No production runtime change was made.",
+    "Prototype has not yet been certified across reboot and fresh clones with the final task assets."
+  ],
+  "control": "SSH requests to existing signed CuaDriver app daemon; JXA used for trusted source edits, selections, save and cell reads",
+  "new_task_registered": false
+}

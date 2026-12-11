@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-12-11T00:30:04.481751+00:00",
+  "commit": "459b86e796a97bd698d062f19f1b1bee15a9b2e2",
+  "checkout": "new Git clone; no host .local, .cache or .venv copied",
+  "commands": [
+    "uv sync --frozen --all-extras",
+    "uv run pytest -q",
+    "uv run ruff check src scripts guest verifier tests examples"
+  ],
+  "tests_passed": 217,
+  "log": "evidence/integration/fresh-checkout-v21-serial.log",
+  "log_sha256": "5dcc21fd33ae1fc9cb8cdcdf137b3f7c40518cedb3a71a386dd2fa4b6dbb1368",
+  "scope": "Portable repository/dependency/test validation; native image lifecycle recorded separately."
+}

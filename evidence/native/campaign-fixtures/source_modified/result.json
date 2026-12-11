@@ -1,0 +1,44 @@
+{
+  "criteria": [
+    {
+      "name": "headline",
+      "weight": 0.15,
+      "score": 0.0,
+      "evidence": "Protected artwork missing, duplicated, or changed"
+    },
+    {
+      "name": "offer",
+      "weight": 0.15,
+      "score": 0.0,
+      "evidence": "Protected artwork missing, duplicated, or changed"
+    },
+    {
+      "name": "variant",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Protected artwork missing, duplicated, or changed"
+    },
+    {
+      "name": "draft",
+      "weight": 0.1,
+      "score": 0.0,
+      "evidence": "Protected artwork missing, duplicated, or changed"
+    },
+    {
+      "name": "badge",
+      "weight": 0.15,
+      "score": 0.0,
+      "evidence": "Protected artwork missing, duplicated, or changed"
+    },
+    {
+      "name": "export",
+      "weight": 0.25,
+      "score": 0.0,
+      "evidence": "Protected artwork missing, duplicated, or changed"
+    }
+  ],
+  "valid": false,
+  "preservation": [
+    "Protected artwork missing, duplicated, or changed"
+  ]
+}

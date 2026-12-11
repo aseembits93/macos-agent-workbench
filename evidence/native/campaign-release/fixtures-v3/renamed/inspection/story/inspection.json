@@ -1,0 +1,260 @@
+{
+  "canvas": [
+    1080,
+    1920
+  ],
+  "layers": [
+    {
+      "name": "Designer layer 0",
+      "pixels_sha256": "a1c760e20c634a2f186262f87d4033dbc4a8d892fad2c7b03b8c80fa607f5419",
+      "offset": [
+        0,
+        760
+      ],
+      "size": [
+        1200,
+        150
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 180000,
+      "contribution_pixels": 0,
+      "contribution_strength": 0
+    },
+    {
+      "name": "Designer layer 2",
+      "pixels_sha256": "4aab1c602c7bb106da276ce548fb093da9623a4c5dc72be22acb54a24b8d7b06",
+      "offset": [
+        786,
+        540
+      ],
+      "size": [
+        198,
+        47
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2877,
+      "contribution_pixels": 2894,
+      "contribution_strength": 922059,
+      "text": "15% OFF",
+      "font": "Helvetica Bold",
+      "font_size": 46.0,
+      "color": [
+        0.89627,
+        0.863157,
+        0.737911,
+        1.0
+      ],
+      "relative_offset": [
+        34,
+        44
+      ]
+    },
+    {
+      "name": "Designer layer 3",
+      "pixels_sha256": "9a3b0f511bbf9153ebb3d4cf9453b02e19badfa9dc89f107b23b9c5f83afbc69",
+      "offset": [
+        752,
+        496
+      ],
+      "size": [
+        280,
+        180
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 50056,
+      "contribution_pixels": 47826,
+      "contribution_strength": 16701259
+    },
+    {
+      "name": "Designer layer 4",
+      "pixels_sha256": "c7934125f598c5c0809641d5e2f4401af53adee46a133ed1e6b2d1686926baf5",
+      "offset": [
+        48,
+        1760
+      ],
+      "size": [
+        390,
+        27
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2885,
+      "contribution_pixels": 2892,
+      "contribution_strength": 1049716,
+      "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+      "font": "Helvetica Regular",
+      "font_size": 26.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        48,
+        1760
+      ]
+    },
+    {
+      "name": "Designer layer 5",
+      "pixels_sha256": "2d1fe5c764bfdf0d41c4e784da6bc400a1a316b765e8593ea92e59ab398ab7b9",
+      "offset": [
+        48,
+        1480
+      ],
+      "size": [
+        215,
+        33
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2609,
+      "contribution_pixels": 2617,
+      "contribution_strength": 1140810,
+      "text": "CODE: SUN15",
+      "font": "Helvetica Bold",
+      "font_size": 32.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        48,
+        1480
+      ]
+    },
+    {
+      "name": "Designer layer 6",
+      "pixels_sha256": "79fe443f46771974ae5ff4e6059f85ad26fbda3fc607a5a61c2a7097b8960fa2",
+      "offset": [
+        48,
+        320
+      ],
+      "size": [
+        597,
+        65
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 14398,
+      "contribution_pixels": 14416,
+      "contribution_strength": 7339176,
+      "text": "WINTER WEEKEND",
+      "font": "Helvetica Bold",
+      "font_size": 64.0,
+      "color": [
+        0.009134,
+        0.046665,
+        0.042311,
+        1.0
+      ],
+      "relative_offset": [
+        48,
+        320
+      ]
+    },
+    {
+      "name": "Designer layer 7",
+      "pixels_sha256": "c9bfca1b2604ec6f1d9b6db3d39b15d0127e22699e229ab73ded7611ddc26642",
+      "offset": [
+        350,
+        850
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 140407,
+      "contribution_pixels": 86768,
+      "contribution_strength": 25014596
+    },
+    {
+      "name": "Designer layer 8",
+      "pixels_sha256": "f1ce5887215baaf068059307aa6e960c6e89fcca1d2254f1214189599eabf031",
+      "offset": [
+        350,
+        850
+      ],
+      "size": [
+        380,
+        470
+      ],
+      "effective_visible": false,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 140407,
+      "contribution_pixels": 0,
+      "contribution_strength": 0
+    },
+    {
+      "name": "Designer layer 9",
+      "pixels_sha256": "a934bc9d23652aaf213279b248943f3447033949604a0db2530e00fb7993f39b",
+      "offset": [
+        48,
+        88
+      ],
+      "size": [
+        520,
+        140
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 9005,
+      "contribution_pixels": 9079,
+      "contribution_strength": 3656049
+    },
+    {
+      "name": "Designer layer 10",
+      "pixels_sha256": "8183ce62a793e8740ef64938d65c6e1776f4acf5f4ee4bc22e53290916f9d515",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1200,
+        1920
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "effective_opacity": 100.0,
+      "has_mask": false,
+      "filters": 0,
+      "ink_pixels": 2304000,
+      "contribution_pixels": 2019985,
+      "contribution_strength": 1410965088
+    }
+  ]
+}

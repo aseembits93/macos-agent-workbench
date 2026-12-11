@@ -1,0 +1,37 @@
+{
+  "canvas": [
+    1200,
+    1200
+  ],
+  "layers": [
+    {
+      "name": "Background",
+      "pixels_sha256": "33fed46672fb71655788c671770d0dc95f5fdf8d6be9a7f2985c3345b70f3f84",
+      "offset": [
+        0,
+        0
+      ],
+      "size": [
+        1200,
+        1200
+      ],
+      "effective_visible": true,
+      "opacity": 100.0,
+      "contribution_pixels": 1440000
+    }
+  ],
+  "protected_regions_match": true,
+  "regions_match": {
+    "headline": true,
+    "offer": false,
+    "variant": true
+  },
+  "draft_absent": true,
+  "badge_bbox": null,
+  "badge_content_matches": false,
+  "export_size": [
+    1200,
+    1200
+  ],
+  "export_matches": true
+}

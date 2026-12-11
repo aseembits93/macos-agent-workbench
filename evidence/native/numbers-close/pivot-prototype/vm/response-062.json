@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "error": "InfrastructureError('ssh failed (1): Traceback (most recent call last):\\n  File \"<string>\", line 1, in <module>\\n    import base64; print(base64.b64encode(open(\"/Users/agent/Downloads/pivot-probe.numbers\",\"rb\").read()).decode())\\n                                          ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nPermissionError: [Errno 13] Permission denied: \\'/Users/agent/Downloads/pivot-probe.numbers\\'\\n')",
+  "seconds": 0.1960089579806663
+}

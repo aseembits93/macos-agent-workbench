@@ -1,0 +1,29 @@
+{
+  "kind": "native_starting_state_inventory",
+  "instances": {
+    "close-01": {
+      "path": "assets/receivables-close/close-01/month-end.numbers",
+      "sha256": "865af5060f00c84402348ad88890c75034bc2df749e28920cd277e9efb37e0a7",
+      "bytes": 281728,
+      "native_pivots": 0,
+      "starting_state": "blank_close",
+      "invoices": 12
+    },
+    "close-02": {
+      "path": "assets/receivables-close/close-02/month-end.numbers",
+      "sha256": "0eb7d31391de2fe5c71e6f7b06df639c2dfe8a7bcf4c4a7f7efeebf76acae219",
+      "bytes": 285770,
+      "native_pivots": 0,
+      "starting_state": "unfinished_draft",
+      "invoices": 14
+    },
+    "close-03": {
+      "path": "assets/receivables-close/close-03/month-end.numbers",
+      "sha256": "2f6a00b2b2212b991065f8dbf5b6dac42ac6049a044de18a5d6737fe7a1a2227",
+      "bytes": 286363,
+      "native_pivots": 0,
+      "starting_state": "period_rollover",
+      "invoices": 16
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "softened_mask_1px",
+  "trusted_fixture": true,
+  "mask_before": "e03156601688265c6b3a65d4dfe030d7518ae9ce64880a4eeac1b99dfdc6479b",
+  "mask_after": "50713459429437f8d1d1381b358c381a7e96ea356576c815e166adff531ed26c",
+  "source_before": "24bdd618e8e3869191c5711e42b6fe6ee37aa65d319b84c596daf4a15d476aa0",
+  "source_after": "24bdd618e8e3869191c5711e42b6fe6ee37aa65d319b84c596daf4a15d476aa0"
+}

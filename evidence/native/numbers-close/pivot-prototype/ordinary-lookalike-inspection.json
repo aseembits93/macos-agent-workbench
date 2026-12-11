@@ -1,0 +1,1465 @@
+{
+  "schema_version": 1,
+  "parser_version": "4.23.2",
+  "sha256": "2e66473ae238377b656de5fe8d718276e88f03ee77e064c8eda53dc7e69b9508",
+  "tables": [
+    {
+      "sheet": "Sheet 1",
+      "name": "Table 1",
+      "table_uuid": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Customer",
+          "Bucket",
+          "Balance",
+          "Include"
+        ],
+        [
+          "CUS-A",
+          "Current",
+          200.0,
+          1.0
+        ],
+        [
+          "CUS-A",
+          "31-60",
+          250.0,
+          1.0
+        ],
+        [
+          "CUS-B",
+          "Current",
+          200.0,
+          1.0
+        ],
+        [
+          "CUS-B",
+          "31-60",
+          50.0,
+          1.0
+        ],
+        [
+          "CUS-C",
+          "91+",
+          300.0,
+          1.0
+        ],
+        [
+          "NEW-CUSTOMER",
+          "NEW-BUCKET",
+          777.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sheet": "Table 1 Pivot 1",
+      "name": "Table 1 Pivot",
+      "table_uuid": "544C7679-ABE5-45F1-97EC-1F01B3C4CB5A",
+      "native_pivot_flag": true,
+      "has_pivot_owner": true,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Customer",
+          "Balance (Sum)"
+        ],
+        [
+          "CUS-A",
+          450.0
+        ],
+        [
+          "CUS-B",
+          200.0
+        ]
+      ],
+      "pivot_owner_raw": {
+        "pivot_owner_uid": {
+          "lower": "17385554461173632101",
+          "upper": "6542539156782836887"
+        },
+        "grouping_columns_for_rows": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "2183487730579131083",
+                "upper": "2363377849460053700"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "6794558965619222262",
+                "upper": "9050690067655252406"
+              }
+            }
+          ]
+        },
+        "grouping_columns_for_columns": {},
+        "aggregate_columns": {
+          "aggregates": [
+            {
+              "column_uid": {
+                "lower": "14929685249658474775",
+                "upper": "16001854425425807158"
+              },
+              "level": 0,
+              "agg_type": 2,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "3408908975833197945",
+                "upper": "6407160253899002256"
+              }
+            }
+          ]
+        },
+        "flattening_dimension": 1,
+        "is_empty_pivot": false,
+        "source_table_uid": {
+          "lower": "10397544484643844968",
+          "upper": "7659024832365262241"
+        },
+        "refresh_timestamp": 818630678.190604,
+        "grpg_col_options_map": {
+          "identifier": "912206"
+        },
+        "hide_grand_total_rows": false,
+        "source_table_name": "Table 1",
+        "hide_grand_total_columns": false,
+        "formula_store": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "formula_index": 1,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "COLON_TRACT_NODE",
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      },
+                      "AST_sticky_bits": {
+                        "begin_row_is_absolute": true,
+                        "begin_column_is_absolute": true,
+                        "end_row_is_absolute": true,
+                        "end_column_is_absolute": true
+                      },
+                      "AST_colon_tract": {
+                        "absolute_column": [
+                          {
+                            "range_begin": 0,
+                            "range_end": 3
+                          }
+                        ],
+                        "absolute_row": [
+                          {
+                            "range_begin": 1,
+                            "range_end": 3
+                          }
+                        ],
+                        "preserve_rectangular": true
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "refresh_uid": {
+          "lower": "7083231641360029398",
+          "upper": "17507263400879508376"
+        },
+        "row_column_rule_change_uid": {
+          "lower": "18323541799864006213",
+          "upper": "4054413012069606549"
+        },
+        "aggregate_rule_change_uid": {
+          "lower": "18251535740963694715",
+          "upper": "6673696235550367420"
+        }
+      },
+      "source_resolved": true,
+      "source": {
+        "sheet": "Sheet 1",
+        "name": "Table 1",
+        "table_uuid": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+        "reference_formulas": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "formula_index": 1,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "COLON_TRACT_NODE",
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      },
+                      "AST_sticky_bits": {
+                        "begin_row_is_absolute": true,
+                        "begin_column_is_absolute": true,
+                        "end_row_is_absolute": true,
+                        "end_column_is_absolute": true
+                      },
+                      "AST_colon_tract": {
+                        "absolute_column": [
+                          {
+                            "range_begin": 0,
+                            "range_end": 3
+                          }
+                        ],
+                        "absolute_row": [
+                          {
+                            "range_begin": 1,
+                            "range_end": 3
+                          }
+                        ],
+                        "preserve_rectangular": true
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "coverage": "selected_range"
+      },
+      "rows": [
+        {
+          "source_column": {
+            "index": 0,
+            "headers": [
+              "Customer"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "6794558965619222262",
+              "upper": "9050690067655252406"
+            }
+          }
+        }
+      ],
+      "columns": [],
+      "values": [
+        {
+          "source_column": {
+            "index": 2,
+            "headers": [
+              "Balance"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "14929685249658474775",
+              "upper": "16001854425425807158"
+            },
+            "level": 0,
+            "agg_type": 2,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "3408908975833197945",
+              "upper": "6407160253899002256"
+            }
+          },
+          "aggregation": "sum",
+          "show_as_type": 0
+        }
+      ],
+      "grand_totals": {
+        "rows": true,
+        "columns": true
+      },
+      "filter_archives": {
+        "pivot.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.row_filter_set_pre_pivot": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        }
+      },
+      "pivot_source_cache": {
+        "table_uuid": "B84C7679-ABE5-45F1-97EC-1F01B3C4CB5A",
+        "values": [
+          [
+            "Customer",
+            "Bucket",
+            "Balance",
+            "Include"
+          ],
+          [
+            "CUS-A",
+            "Current",
+            200.0,
+            1.0
+          ],
+          [
+            "CUS-A",
+            "31-60",
+            250.0,
+            1.0
+          ],
+          [
+            "CUS-B",
+            "Current",
+            200.0,
+            1.0
+          ]
+        ],
+        "column_uids": {
+          "sorted_column_uids": [
+            {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            {
+              "lower": "14929685249658474775",
+              "upper": "16001854425425807158"
+            },
+            {
+              "lower": "6719848427115008738",
+              "upper": "16566391804491244060"
+            },
+            {
+              "lower": "9545807282056939015",
+              "upper": "18426587022919179665"
+            }
+          ],
+          "column_index_for_uid": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "column_uid_for_index": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "sorted_row_uids": [
+            {
+              "lower": "510698255820035941",
+              "upper": "1815847249238646085"
+            },
+            {
+              "lower": "15231182135482363025",
+              "upper": "1922104131677953016"
+            },
+            {
+              "lower": "14050288547979411083",
+              "upper": "7673597245856110332"
+            },
+            {
+              "lower": "4976339779829669204",
+              "upper": "10444241336588356349"
+            }
+          ],
+          "row_index_for_uid": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "row_uid_for_index": [
+            0,
+            1,
+            3,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "sheet": "Ordinary Lookalike",
+      "name": "Table 1",
+      "table_uuid": "BFE7266B-3E42-4D83-9485-5C89859A14E4",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "sheet": "Ordinary Lookalike",
+      "name": "Table 1 Pivot",
+      "table_uuid": "26A7B20E-B33D-4BD2-AF7F-6A7F9CCB7CD9",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 2,
+      "cached_values": [
+        [
+          "Bucket",
+          "31-60",
+          null,
+          91.0,
+          null,
+          "Current",
+          null,
+          "NEW-BUCKET",
+          null,
+          "Grand Total",
+          null
+        ],
+        [
+          "Customer",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)"
+        ],
+        [
+          "CUS-A",
+          1.0,
+          250.0,
+          null,
+          null,
+          1.0,
+          200.0,
+          null,
+          null,
+          2.0,
+          450.0
+        ],
+        [
+          "CUS-B",
+          1.0,
+          50.0,
+          null,
+          null,
+          1.0,
+          200.0,
+          null,
+          null,
+          2.0,
+          250.0
+        ],
+        [
+          "CUS-C",
+          null,
+          null,
+          1.0,
+          300.0,
+          null,
+          null,
+          null,
+          null,
+          1.0,
+          300.0
+        ],
+        [
+          "NEW-CUSTOMER",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1.0,
+          777.0,
+          1.0,
+          777.0
+        ],
+        [
+          "Grand Total",
+          2.0,
+          300.0,
+          1.0,
+          300.0,
+          2.0,
+          400.0,
+          1.0,
+          777.0,
+          6.0,
+          1777.0
+        ]
+      ]
+    },
+    {
+      "sheet": "Table 1 Pivot",
+      "name": "Table 1 Pivot",
+      "table_uuid": "1887B5F0-098E-4059-BCFB-26C4FA93DA5A",
+      "native_pivot_flag": true,
+      "has_pivot_owner": true,
+      "header_rows": 2,
+      "cached_values": [
+        [
+          "Bucket",
+          "Current",
+          null,
+          "31-60",
+          null,
+          "91+",
+          null,
+          "NEW-BUCKET",
+          null
+        ],
+        [
+          "Customer",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)",
+          "Customer (Count All)",
+          "Balance (Sum)"
+        ],
+        [
+          "CUS-A",
+          1.0,
+          200.0,
+          1.0,
+          250.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "CUS-B",
+          1.0,
+          200.0,
+          1.0,
+          50.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "CUS-C",
+          null,
+          null,
+          null,
+          null,
+          1.0,
+          300.0,
+          null,
+          null
+        ],
+        [
+          "NEW-CUSTOMER",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1.0,
+          777.0
+        ]
+      ],
+      "pivot_owner_raw": {
+        "pivot_owner_uid": {
+          "lower": "6431296441229346601",
+          "upper": "6546707713578433468"
+        },
+        "grouping_columns_for_rows": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "2183487730579131083",
+                "upper": "2363377849460053700"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "8740117667488628914",
+                "upper": "8810460936481150627"
+              }
+            }
+          ]
+        },
+        "grouping_columns_for_columns": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "6719848427115008738",
+                "upper": "16566391804491244060"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "4558334062938539118",
+                "upper": "3690667592779162243"
+              }
+            }
+          ]
+        },
+        "aggregate_columns": {
+          "aggregates": [
+            {
+              "column_uid": {
+                "lower": "2183487730579131083",
+                "upper": "2363377849460053700"
+              },
+              "level": 0,
+              "agg_type": 1,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "2541315741145402039",
+                "upper": "7182291911167067019"
+              }
+            },
+            {
+              "column_uid": {
+                "lower": "14929685249658474775",
+                "upper": "16001854425425807158"
+              },
+              "level": 0,
+              "agg_type": 2,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "17027856291298209887",
+                "upper": "11663944634106814105"
+              }
+            }
+          ]
+        },
+        "flattening_dimension": 1,
+        "is_empty_pivot": false,
+        "source_table_uid": {
+          "lower": "10397544484643844968",
+          "upper": "7659024832365262241"
+        },
+        "refresh_timestamp": 818630630.47301,
+        "grpg_col_options_map": {
+          "identifier": "911468"
+        },
+        "hide_grand_total_rows": false,
+        "source_table_name": "Table 1",
+        "hide_grand_total_columns": false,
+        "formula_store": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "refresh_uid": {
+          "lower": "4560994006501096443",
+          "upper": "761366392840419259"
+        },
+        "row_column_rule_change_uid": {
+          "lower": "16232410098377209334",
+          "upper": "2242748174111536556"
+        },
+        "aggregate_rule_change_uid": {
+          "lower": "5425432604642038967",
+          "upper": "5325373407098227863"
+        }
+      },
+      "source_resolved": true,
+      "source": {
+        "sheet": "Sheet 1",
+        "name": "Table 1",
+        "table_uuid": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+        "reference_formulas": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3347362664,
+                          "uuid_w1": 2420866974,
+                          "uuid_w2": 2064053665,
+                          "uuid_w3": 1783255681
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "coverage": "whole_table"
+      },
+      "rows": [
+        {
+          "source_column": {
+            "index": 0,
+            "headers": [
+              "Customer"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "8740117667488628914",
+              "upper": "8810460936481150627"
+            }
+          }
+        }
+      ],
+      "columns": [
+        {
+          "source_column": {
+            "index": 1,
+            "headers": [
+              "Bucket"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "6719848427115008738",
+              "upper": "16566391804491244060"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "4558334062938539118",
+              "upper": "3690667592779162243"
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "source_column": {
+            "index": 0,
+            "headers": [
+              "Customer"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            "level": 0,
+            "agg_type": 1,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "2541315741145402039",
+              "upper": "7182291911167067019"
+            }
+          },
+          "aggregation": "count_all",
+          "show_as_type": 0
+        },
+        {
+          "source_column": {
+            "index": 2,
+            "headers": [
+              "Balance"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "14929685249658474775",
+              "upper": "16001854425425807158"
+            },
+            "level": 0,
+            "agg_type": 2,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "17027856291298209887",
+              "upper": "11663944634106814105"
+            }
+          },
+          "aggregation": "sum",
+          "show_as_type": 0
+        }
+      ],
+      "grand_totals": {
+        "rows": true,
+        "columns": true
+      },
+      "filter_archives": {
+        "pivot.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 51,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 0,
+                    "table_uid": {
+                      "lower": "6431296441229346584",
+                      "upper": "6546707713578433468"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 0,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 4038428440,
+                            "uuid_w1": 1497402889,
+                            "uuid_w2": 3290889148,
+                            "uuid_w3": 1524274170
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 69,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 96,
+                        "AST_function_node_numArgs": 1
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        },
+        "pivot.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 50,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 0,
+                    "table_uid": {
+                      "lower": "6431296441229346584",
+                      "upper": "6546707713578433468"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 0,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 4038428440,
+                            "uuid_w1": 1497402889,
+                            "uuid_w2": 3290889148,
+                            "uuid_w3": 1524274170
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 69,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 96,
+                        "AST_function_node_numArgs": 1
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        },
+        "source.row_filter_set_pre_pivot": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 57,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 2,
+                    "table_uid": {
+                      "lower": "6431296441229346684",
+                      "upper": "6546707713578433468"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 2,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 4038428540,
+                            "uuid_w1": 1497402889,
+                            "uuid_w2": 3290889148,
+                            "uuid_w3": 1524274170
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "NUMBER_NODE",
+                        "AST_number_node_number": 0.0,
+                        "AST_number_node_decimal_low": "0",
+                        "AST_number_node_decimal_high": "3476778912330022912"
+                      },
+                      {
+                        "AST_node_type": "GREATER_THAN_NODE"
+                      },
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 2,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 4038428540,
+                            "uuid_w1": 1497402889,
+                            "uuid_w2": 3290889148,
+                            "uuid_w3": 1524274170
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 304,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 7,
+                        "AST_function_node_numArgs": 2
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        }
+      },
+      "pivot_source_cache": {
+        "table_uuid": "7C87B5F0-098E-4059-BCFB-26C4FA93DA5A",
+        "values": [
+          [
+            "Customer",
+            "Bucket",
+            "Balance",
+            "Include"
+          ],
+          [
+            "CUS-A",
+            "Current",
+            200.0,
+            1.0
+          ],
+          [
+            "CUS-A",
+            "31-60",
+            250.0,
+            1.0
+          ],
+          [
+            "CUS-B",
+            "Current",
+            200.0,
+            1.0
+          ],
+          [
+            "CUS-B",
+            "31-60",
+            50.0,
+            1.0
+          ],
+          [
+            "CUS-C",
+            "91+",
+            300.0,
+            1.0
+          ],
+          [
+            "NEW-CUSTOMER",
+            "NEW-BUCKET",
+            777.0,
+            1.0
+          ]
+        ],
+        "column_uids": {
+          "sorted_column_uids": [
+            {
+              "lower": "2183487730579131083",
+              "upper": "2363377849460053700"
+            },
+            {
+              "lower": "14929685249658474775",
+              "upper": "16001854425425807158"
+            },
+            {
+              "lower": "6719848427115008738",
+              "upper": "16566391804491244060"
+            },
+            {
+              "lower": "9545807282056939015",
+              "upper": "18426587022919179665"
+            }
+          ],
+          "column_index_for_uid": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "column_uid_for_index": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "sorted_row_uids": [
+            {
+              "lower": "510698255820035941",
+              "upper": "1815847249238646085"
+            },
+            {
+              "lower": "15231182135482363025",
+              "upper": "1922104131677953016"
+            },
+            {
+              "lower": "1205595750409080143",
+              "upper": "4954792390196836246"
+            },
+            {
+              "lower": "14050288547979411083",
+              "upper": "7673597245856110332"
+            },
+            {
+              "lower": "4976339779829669204",
+              "upper": "10444241336588356349"
+            },
+            {
+              "lower": "8472880809362766194",
+              "upper": "16702585326410535381"
+            },
+            {
+              "lower": "1102034850764236054",
+              "upper": "17096603088810367394"
+            }
+          ],
+          "row_index_for_uid": [
+            0,
+            1,
+            4,
+            3,
+            2,
+            5,
+            6
+          ],
+          "row_uid_for_index": [
+            0,
+            1,
+            4,
+            3,
+            2,
+            5,
+            6
+          ]
+        }
+      }
+    }
+  ]
+}

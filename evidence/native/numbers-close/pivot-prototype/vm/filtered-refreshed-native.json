@@ -1,0 +1,162 @@
+{
+  "document": "pivot-probe.numbers",
+  "sheets": [
+    {
+      "name": "Sheet 1",
+      "tables": [
+        {
+          "name": "Table 1",
+          "rows": 7,
+          "columns": 4,
+          "values": [
+            [
+              "Customer",
+              "Bucket",
+              "Balance",
+              "Include"
+            ],
+            [
+              "CUS-A",
+              "Current",
+              200,
+              1
+            ],
+            [
+              "CUS-A",
+              "31-60",
+              250,
+              1
+            ],
+            [
+              "CUS-B",
+              "Current",
+              200,
+              1
+            ],
+            [
+              "CUS-B",
+              "31-60",
+              50,
+              1
+            ],
+            [
+              "CUS-C",
+              "91+",
+              300,
+              1
+            ],
+            [
+              "NEW-CUSTOMER",
+              "NEW-BUCKET",
+              777,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Table 1 Pivot",
+      "tables": [
+        {
+          "name": "Table 1 Pivot",
+          "rows": 7,
+          "columns": 11,
+          "values": [
+            [
+              "Bucket",
+              "31-60",
+              null,
+              "91+",
+              null,
+              "Current",
+              null,
+              "NEW-BUCKET",
+              null,
+              "Grand Total",
+              null
+            ],
+            [
+              "Customer",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)",
+              "Customer (Count All)",
+              "Balance (Sum)"
+            ],
+            [
+              "CUS-A",
+              1,
+              250,
+              null,
+              null,
+              1,
+              200,
+              null,
+              null,
+              2,
+              450
+            ],
+            [
+              "CUS-B",
+              1,
+              50,
+              null,
+              null,
+              1,
+              200,
+              null,
+              null,
+              2,
+              250
+            ],
+            [
+              "CUS-C",
+              null,
+              null,
+              1,
+              300,
+              null,
+              null,
+              null,
+              null,
+              1,
+              300
+            ],
+            [
+              "NEW-CUSTOMER",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              1,
+              777,
+              1,
+              777
+            ],
+            [
+              "Grand Total",
+              2,
+              300,
+              1,
+              300,
+              2,
+              400,
+              1,
+              777,
+              6,
+              1777
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

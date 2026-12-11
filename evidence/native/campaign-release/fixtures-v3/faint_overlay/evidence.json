@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "preservation": [
+        "Original logo clipped or obscured",
+        "Original Logo appearance obscured",
+        "Original Badge appearance obscured"
+      ],
+      "checks": {}
+    },
+    "story": {
+      "preservation": [
+        "Original logo clipped or obscured",
+        "Original Logo appearance obscured",
+        "Original Badge appearance obscured"
+      ],
+      "checks": {}
+    }
+  },
+  "cutout": {
+    "content": true,
+    "transparency": true
+  }
+}

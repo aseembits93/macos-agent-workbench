@@ -1,0 +1,26 @@
+{
+  "untouched": {
+    "score": 0.25,
+    "strict_success": false
+  },
+  "partial": {
+    "score": 0.85,
+    "strict_success": false
+  },
+  "flattened": {
+    "score": 0.0,
+    "strict_success": false
+  },
+  "hidden_text": {
+    "score": 0.85,
+    "strict_success": false
+  },
+  "source_modified": {
+    "score": 0.0,
+    "strict_success": false
+  },
+  "mismatched_export": {
+    "score": 0.75,
+    "strict_success": false
+  }
+}

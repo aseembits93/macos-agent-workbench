@@ -1,0 +1,19 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "✅ Performed AXPress on [124] AXRadioButton \"\".",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "delivery": {
+      "mode": "background"
+    },
+    "effect": "unverifiable",
+    "route": "accessibility"
+  },
+  "isError": false
+}

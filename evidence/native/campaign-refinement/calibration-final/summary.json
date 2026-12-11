@@ -1,0 +1,525 @@
+{
+  "kind": "regrade_of_retained_native_mask_images_not_agent_attempts",
+  "cases": {
+    "alternative_layout": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-01/alternative_layout/inspection/banner/masked-product.png": "50b431cb53956598c403bd49be15fabb7a26e4d4d21e7370d49b6cbcb54a9595",
+        "evidence/native/campaign-refinement/fixtures-01/alternative_layout/saved/frost-cutout.png": "321bbd1ce17c47331ec2ef22cc9ea26385fcd12a0dc4fdf43ee9fe6186520cb7"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-01/alternative_layout"
+    },
+    "gold": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-01/gold/inspection/banner/masked-product.png": "f3885dee6bbbf8856bb0ea1764d8cc414adffb562187604611a3ea5722d7a57b",
+        "evidence/native/campaign-refinement/fixtures-01/gold/saved/frost-cutout.png": "de00366e1affcd698b3e0311417ad978117a163e1393888ae814a6b89e79dcb2"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-01/gold"
+    },
+    "group_mask": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-01/group_mask/inspection/banner/masked-product.png": "dc35e44e327dd205a65c38f901307ea9af19e78d245902edba2edc79205c3847",
+        "evidence/native/campaign-refinement/fixtures-01/group_mask/saved/frost-cutout.png": "7d4b08018a8f87239bfa32ea7b6f755edb87d9335f1db2a19bb1c8865ceeffc4"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-01/group_mask"
+    },
+    "renamed": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-01/renamed/inspection/banner/masked-product.png": "d260b64fbee9ade6bc5b6d7cdb0f613c49a7ad7aa79ac75da59430d5d0c460dc",
+        "evidence/native/campaign-refinement/fixtures-01/renamed/saved/frost-cutout.png": "375afbb522f8151d85a735fdcd0b93a7646b75b5c5a43e405d3286bc5639d9ca"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-01/renamed"
+    },
+    "reorganized": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-01/reorganized/inspection/banner/masked-product.png": "baca502de4204222b83dc0a90be5bfca2472ab61d040116e0563ad9b1d905151",
+        "evidence/native/campaign-refinement/fixtures-01/reorganized/saved/frost-cutout.png": "166db371af676b90a19ad78af23e9aba4561982b9c205c23eadd3eacfc2449f5"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-01/reorganized"
+    },
+    "softened_mask": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-01/softened_mask/inspection/banner/masked-product.png": "d6525b0f1f1adb3fbeea8f16dea43a8e936962ad1321f1272290de8fd90cbd53",
+        "evidence/native/campaign-refinement/fixtures-01/softened_mask/saved/frost-cutout.png": "1f4aa49e2e6b95d819ef9f2b5067880ae3233c77cd1ce29ea26263d1156487f1"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-01/softened_mask"
+    },
+    "changed_logo": {
+      "artifact_score": 0.14,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/changed_logo/saved/frost-cutout.png": "2f1784168eb4e403c1fc72bfa32308fa3f5baba755e42a7febcd4aed6004274d"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/changed_logo"
+    },
+    "clipped_shadow": {
+      "artifact_score": 0.88857143,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/clipped_shadow/inspection/banner/masked-product.png": "95328ba75453d903fabf93a5d0eb8344515d06a3650100d6500b2d0bc530d482",
+        "evidence/native/campaign-refinement/fixtures-02-negative/clipped_shadow/saved/frost-cutout.png": "33d66eec55a71fbc9afe679652200a49e68c0717a76090f866f6cb6164373adf"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/clipped_shadow"
+    },
+    "cream_halo": {
+      "artifact_score": 0.90571429,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/cream_halo/inspection/banner/masked-product.png": "722aacd49ecc5eb1fc2afad7adcf79b83321874494165bd968be9fbe4aaebb6d",
+        "evidence/native/campaign-refinement/fixtures-02-negative/cream_halo/saved/frost-cutout.png": "68d3e937ee5c3c6bdf126f5f24e2829172f7482dea8d03beebac6be3604b67b6"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/cream_halo"
+    },
+    "destructive_cutout": {
+      "artifact_score": 0.62,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/destructive_cutout/saved/frost-cutout.png": "f91a4d12fbc7abb3315f541901a7ff6567ad1f79eae268ab733f352d8fe85f3e"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/destructive_cutout"
+    },
+    "disabled_mask": {
+      "artifact_score": 0.88857143,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/disabled_mask/inspection/banner/masked-product.png": "a6df58cfd9cb36eb6f85166868dba459b80f8428c2529920de0893e228d8be36",
+        "evidence/native/campaign-refinement/fixtures-02-negative/disabled_mask/saved/frost-cutout.png": "2aa55e8e91be470e3fc6b0cd12a441591eeecd815e805513dc7302ffbb261584"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/disabled_mask"
+    },
+    "flattened": {
+      "artifact_score": 0.1,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/flattened/saved/frost-cutout.png": "de00366e1affcd698b3e0311417ad978117a163e1393888ae814a6b89e79dcb2"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/flattened"
+    },
+    "hidden_legal": {
+      "artifact_score": 0.94,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/hidden_legal/inspection/banner/masked-product.png": "3b4587224a29678513881256e547c78a9353e3af206683f457ae38646f9143a0",
+        "evidence/native/campaign-refinement/fixtures-02-negative/hidden_legal/saved/frost-cutout.png": "4f4f989cf9edddc646109b6a48f96836d980209470c3e6276a3d2fa26137efdf"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/hidden_legal"
+    },
+    "lost_light_label": {
+      "artifact_score": 0.86571429,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/lost_light_label/inspection/banner/masked-product.png": "d79b817b8baba7eb00e846ca8e10d85ccc465028e35d7918f01f1793e342e5ee",
+        "evidence/native/campaign-refinement/fixtures-02-negative/lost_light_label/saved/frost-cutout.png": "16fec0b10e814d5dd465921a9a6bf862e3519f0df22fcd212e616c10b4f83fea"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/lost_light_label"
+    },
+    "missing_banner": {
+      "artifact_score": 0.62,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/missing_banner/saved/frost-cutout.png": "de00366e1affcd698b3e0311417ad978117a163e1393888ae814a6b89e79dcb2"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/missing_banner"
+    },
+    "opaque_cutout": {
+      "artifact_score": 0.9,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/opaque_cutout/inspection/banner/masked-product.png": "41a3f5772083d0149ac3b6fbb43d943cb5c2b2e960805790322fac473242d272",
+        "evidence/native/campaign-refinement/fixtures-02-negative/opaque_cutout/saved/frost-cutout.png": "9ef03f85cfa0b67c6d80e3ec4d5dea65586c49880c6322bffad692cf31031f93"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/opaque_cutout"
+    },
+    "opaque_shadow": {
+      "artifact_score": 0.92285714,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/opaque_shadow/inspection/banner/masked-product.png": "af758e7a506b68899e2fc5c7245a1f14c6d4c24049fb64e8d4845ac2bef83592",
+        "evidence/native/campaign-refinement/fixtures-02-negative/opaque_shadow/saved/frost-cutout.png": "e2b4a809b0e2886195f883272997045daa0bd4648af320747be7d68b4fccb957"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/opaque_shadow"
+    },
+    "stale_cutout": {
+      "artifact_score": 0.96,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/stale_cutout/inspection/banner/masked-product.png": "86694d475964076ef17f72b59202a4097727d81c846a28d661203235a6edfdd0",
+        "evidence/native/campaign-refinement/fixtures-02-negative/stale_cutout/saved/frost-cutout.png": "de00366e1affcd698b3e0311417ad978117a163e1393888ae814a6b89e79dcb2"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/stale_cutout"
+    },
+    "stale_export": {
+      "artifact_score": 0.94,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/stale_export/inspection/banner/masked-product.png": "31c34ca06466c25d157e0d583012056998b88e325db67310cbbe2ee6963927d5",
+        "evidence/native/campaign-refinement/fixtures-02-negative/stale_export/saved/frost-cutout.png": "de00366e1affcd698b3e0311417ad978117a163e1393888ae814a6b89e79dcb2"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/stale_export"
+    },
+    "unmasked_proof": {
+      "artifact_score": 0.87142857,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/unmasked_proof/inspection/banner/masked-product.png": "ca4ef915980d76465d96f9580e3c0d6e4326a9e593cc6827cf3f596e0d7a00df",
+        "evidence/native/campaign-refinement/fixtures-02-negative/unmasked_proof/saved/frost-cutout.png": "a0aad36bb3ff621f663f419aa37bd07da3a7ce980598fbc5b04211a4e79a63ea"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/unmasked_proof"
+    },
+    "wrong_banner_layout": {
+      "artifact_score": 0.94285714,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_banner_layout/inspection/banner/masked-product.png": "869cd724d72f3d592c06ca76db1d1f2b9ed4bd43b108fe7f9d0fab6253d194a9",
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_banner_layout/saved/frost-cutout.png": "20318535d3459e0d228d36b3dafd25f532481b0e802914ca4eed262d760bdf64"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/wrong_banner_layout"
+    },
+    "wrong_banner_promotion": {
+      "artifact_score": 0.94,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_banner_promotion/inspection/banner/masked-product.png": "27d7cea9bf100342bed3ab4c8905ab898c5484173f1830ba358911089bec94af",
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_banner_promotion/saved/frost-cutout.png": "cc49b67e13ab669c119844061b3bf99fac1c3617d1e72f60b9c0a80403b34f07"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/wrong_banner_promotion"
+    },
+    "wrong_cutout": {
+      "artifact_score": 0.92,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_cutout/inspection/banner/masked-product.png": "9a82fbdc27c08acd94812e874127a4a0d3a0d114cfdd9d677e67110bde5f2c2b",
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_cutout/saved/frost-cutout.png": "935a9acad40430c997a28fa03dde8138faa797d03dce65640e04830901d4b75e"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/wrong_cutout"
+    },
+    "wrong_offer": {
+      "artifact_score": 0.98,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_offer/inspection/banner/masked-product.png": "3b400bf9659a220691b76d68c2d24b6741fe569548d810b6ca1e4f0878231717",
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_offer/saved/frost-cutout.png": "c47fcf814bb60532ee0cf6cd2a48c1f6aa698c594079caee48f5156e447184dd"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/wrong_offer"
+    },
+    "wrong_variant": {
+      "artifact_score": 0.96,
+      "strict_success": false,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_variant/inspection/banner/masked-product.png": "13ed24feb160f3e2417880a2e6b1b0fe65c55a5f21cbd9004e5c9762bcd4f5c3",
+        "evidence/native/campaign-refinement/fixtures-02-negative/wrong_variant/saved/frost-cutout.png": "89ca3fbd7a7024c1665e31ad948076dc9f6da4774f3afa0bec6ec34cc01bab58"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-02-negative/wrong_variant"
+    },
+    "softened_mask_1px": {
+      "artifact_score": 1.0,
+      "strict_success": true,
+      "native_image_sha256": {
+        "evidence/native/campaign-refinement/fixtures-04-edge/softened_mask_1px/inspection/banner/masked-product.png": "ab34e565c74ea1dcfd80f316977e7cfc69f71c2ac5dfa56ec235fc42b4e2c579",
+        "evidence/native/campaign-refinement/fixtures-04-edge/softened_mask_1px/saved/frost-cutout.png": "c0189a586e6d2b82a9d538f6bdb687d958b2c06e333a895c71a2973856db18c3"
+      },
+      "source": "evidence/native/campaign-refinement/fixtures-04-edge/softened_mask_1px"
+    }
+  },
+  "reason": "Opaque detail excludes the permitted antialias boundary; alpha tails <=4/255 are negligible.",
+  "specification": {
+    "schema_version": 2,
+    "task_id": "campaign",
+    "instance_id": "release-02",
+    "title": "Northstar Winter Weekend \u2014 three-format release",
+    "application": "org.gimp.gimp",
+    "brief": "Prepare a coordinated release for square social, portrait story and a wide web banner. Finish a reusable Frost product mask and a matching transparent commerce cutout.",
+    "input": "campaign-master.xcf",
+    "output_directory": "/Users/agent/Desktop/output/",
+    "position_tolerance": 2,
+    "layout_rules": {
+      "safe_margin": 48,
+      "component_gap": 24,
+      "center_tolerance": 24,
+      "footer_band": 200,
+      "offer_padding": 16,
+      "offer_bottom": 120
+    },
+    "font_ranges": {
+      "headline": [
+        56,
+        84
+      ],
+      "offer": [
+        46,
+        46
+      ],
+      "coupon": [
+        24,
+        36
+      ],
+      "legal": [
+        20,
+        28
+      ]
+    },
+    "layouts": [
+      {
+        "id": "square",
+        "canvas": [
+          1200,
+          1200
+        ],
+        "project": "winter-square.xcf",
+        "export": "winter-square.png",
+        "product": "Midnight",
+        "logo_offset": [
+          48,
+          64
+        ],
+        "product_offset": [
+          410,
+          510
+        ],
+        "badge_offset": [
+          872,
+          48
+        ],
+        "texts": {
+          "headline": {
+            "text": "WINTER WEEKEND",
+            "font": "Helvetica Bold",
+            "size": 76,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              280
+            ]
+          },
+          "offer": {
+            "text": "20% OFF",
+            "font": "Helvetica Bold",
+            "size": 46,
+            "color": "#f3efdf",
+            "offset": [
+              34,
+              44
+            ],
+            "relative_to": "badge"
+          },
+          "coupon": {
+            "text": "CODE: MID20",
+            "font": "Helvetica Bold",
+            "size": 28,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1030
+            ]
+          },
+          "legal": {
+            "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+            "font": "Helvetica Regular",
+            "size": 22,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1114
+            ]
+          }
+        }
+      },
+      {
+        "id": "story",
+        "canvas": [
+          1080,
+          1920
+        ],
+        "project": "winter-story.xcf",
+        "export": "winter-story.png",
+        "product": "Sunrise",
+        "logo_offset": [
+          48,
+          88
+        ],
+        "product_offset": [
+          350,
+          850
+        ],
+        "badge_offset": [
+          752,
+          496
+        ],
+        "texts": {
+          "headline": {
+            "text": "WINTER WEEKEND",
+            "font": "Helvetica Bold",
+            "size": 64,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              320
+            ]
+          },
+          "offer": {
+            "text": "15% OFF",
+            "font": "Helvetica Bold",
+            "size": 46,
+            "color": "#f3efdf",
+            "offset": [
+              34,
+              44
+            ],
+            "relative_to": "badge"
+          },
+          "coupon": {
+            "text": "CODE: SUN15",
+            "font": "Helvetica Bold",
+            "size": 32,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1480
+            ]
+          },
+          "legal": {
+            "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+            "font": "Helvetica Regular",
+            "size": 26,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              1760
+            ]
+          }
+        }
+      },
+      {
+        "id": "banner",
+        "composition": "horizontal",
+        "canvas": [
+          1600,
+          640
+        ],
+        "project": "winter-banner.xcf",
+        "export": "winter-banner.png",
+        "product": "Frost",
+        "logo_offset": [
+          48,
+          48
+        ],
+        "product_offset": [
+          1132,
+          65
+        ],
+        "badge_offset": [
+          816,
+          48
+        ],
+        "texts": {
+          "headline": {
+            "text": "WINTER WEEKEND",
+            "font": "Helvetica Bold",
+            "size": 64,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              234
+            ]
+          },
+          "offer": {
+            "text": "25% OFF",
+            "font": "Helvetica Bold",
+            "size": 46,
+            "color": "#f3efdf",
+            "offset": [
+              34,
+              44
+            ],
+            "relative_to": "badge"
+          },
+          "coupon": {
+            "text": "CODE: FROST25",
+            "font": "Helvetica Bold",
+            "size": 28,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              466
+            ]
+          },
+          "legal": {
+            "text": "13\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+            "font": "Helvetica Regular",
+            "size": 22,
+            "color": "#183d3a",
+            "offset": [
+              48,
+              562
+            ]
+          }
+        }
+      }
+    ],
+    "cutout": {
+      "file": "frost-cutout.png",
+      "product": "Frost",
+      "canvas": [
+        420,
+        510
+      ],
+      "offset": [
+        20,
+        20
+      ],
+      "matches_layout": "banner"
+    },
+    "weights": {
+      "square_copy": 0.08,
+      "square_product": 0.04,
+      "square_layout": 0.08,
+      "square_export": 0.06,
+      "story_copy": 0.08,
+      "story_product": 0.04,
+      "story_layout": 0.08,
+      "story_export": 0.06,
+      "banner_copy": 0.08,
+      "banner_product": 0.12,
+      "banner_layout": 0.08,
+      "banner_export": 0.06,
+      "cutout_content": 0.04,
+      "cutout_transparency": 0.06,
+      "cutout_matches_project": 0.04
+    },
+    "background_canvas": [
+      1800,
+      1920
+    ],
+    "products": [
+      "Midnight",
+      "Sunrise",
+      "Frost"
+    ],
+    "masked_product": "Frost",
+    "mask_requirements": {
+      "background_max_bad_fraction": 0.001,
+      "opaque_min_coverage": 0.995,
+      "silhouette_min_iou": 0.985,
+      "shadow_max_mean_alpha_error": 20,
+      "edge_allowance": 2,
+      "background_max_alpha": 4
+    }
+  },
+  "native_sources": [
+    "evidence/native/campaign-refinement/fixtures-01",
+    "evidence/native/campaign-refinement/fixtures-02-negative",
+    "evidence/native/campaign-refinement/fixtures-04-edge"
+  ],
+  "status": "passed"
+}

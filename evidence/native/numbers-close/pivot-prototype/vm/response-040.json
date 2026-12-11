@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "output": "{\n  \"refusal\": {\n    \"code\": \"bounded_resource_outside_manifest\",\n    \"message\": \"protected resource is outside the capability manifest: desktop pid 0 window 0 is outside the capability manifest\"\n  },\n  \"status\": \"refused\"\n}\n",
+  "seconds": 2.0564547079848126
+}

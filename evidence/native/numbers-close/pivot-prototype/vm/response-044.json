@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "output": "{\n  \"delivery\": {\n    \"mode\": \"not_applicable\"\n  },\n  \"effect\": \"unverifiable\",\n  \"route\": \"global_input\"\n}\n",
+  "seconds": 1.898410916008288
+}

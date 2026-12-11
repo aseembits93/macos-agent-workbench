@@ -1,0 +1,11 @@
+{
+  "path": "/Users/agent/close-calibration-02/stale_saved/fixture.numbers",
+  "kind": "edits",
+  "edits": [
+    {
+      "table": "Invoice Close",
+      "cell": "G2",
+      "value": "=MAX(F2,0)"
+    }
+  ]
+}

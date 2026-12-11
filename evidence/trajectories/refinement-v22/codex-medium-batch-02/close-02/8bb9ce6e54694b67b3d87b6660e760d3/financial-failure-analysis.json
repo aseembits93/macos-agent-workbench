@@ -1,0 +1,473 @@
+{
+  "status": "reviewed_saved_baseline",
+  "kind": "native_saved_work_compared_with_independent_cent_oracle",
+  "differences": [
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2011",
+      "field": "Reason",
+      "actual": "UNKNOWN_INVOICE",
+      "expected": "NO_INVOICE",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2005",
+      "field": "Reason",
+      "actual": "APPLIED",
+      "expected": "FUTURE",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2005",
+      "field": "Recognized Cash",
+      "actual": 282.22,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2005",
+      "field": "Applied Cash",
+      "actual": 282.22,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2008",
+      "field": "Reason",
+      "actual": "APPLIED",
+      "expected": "FUTURE_INVOICE",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2008",
+      "field": "Needs Review",
+      "actual": 0,
+      "expected": 1,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2008",
+      "field": "Review Amount",
+      "actual": 0,
+      "expected": 17282,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2008",
+      "field": "Applied Cash",
+      "actual": 172.82,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "P:ROW-2008",
+      "field": "Unapplied Cash",
+      "actual": 0,
+      "expected": 17282,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "C:CN-2006",
+      "field": "Reason",
+      "actual": "CREDIT_APPLIED",
+      "expected": "FUTURE_INVOICE",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "C:CN-2006",
+      "field": "Needs Review",
+      "actual": 0,
+      "expected": 1,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "C:CN-2006",
+      "field": "Review Amount",
+      "actual": 0,
+      "expected": 7226,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "C:CN-2006",
+      "field": "Recognized Credit",
+      "actual": 72.26,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "C:CN-2003",
+      "field": "Reason",
+      "actual": "CREDIT_APPLIED",
+      "expected": "FUTURE",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Exceptions",
+      "key": "C:CN-2003",
+      "field": "Recognized Credit",
+      "actual": 182.06,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2011",
+      "field": "Aging Bucket",
+      "actual": "1-30",
+      "expected": "1\u201330",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2014",
+      "field": "Aging Bucket",
+      "actual": "31-60",
+      "expected": "31\u201360",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2006",
+      "field": "Aging Bucket",
+      "actual": "61-90",
+      "expected": "61\u201390",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2013",
+      "field": "Aging Bucket",
+      "actual": "1-30",
+      "expected": "1\u201330",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2012",
+      "field": "Aging Bucket",
+      "actual": "61-90",
+      "expected": "61\u201390",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2005",
+      "field": "Credits",
+      "actual": 182.06,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2005",
+      "field": "Signed Balance",
+      "actual": 538.26,
+      "expected": 72032,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2005",
+      "field": "Positive Balance",
+      "actual": 538.26,
+      "expected": 72032,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2005",
+      "field": "Aging Bucket",
+      "actual": "31-60",
+      "expected": "31\u201360",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2004",
+      "field": "Applied Cash",
+      "actual": 282.22,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2004",
+      "field": "Signed Balance",
+      "actual": 595.52,
+      "expected": 87774,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2004",
+      "field": "Positive Balance",
+      "actual": 595.52,
+      "expected": 87774,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2004",
+      "field": "Aging Bucket",
+      "actual": "31-60",
+      "expected": "31\u201360",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2010",
+      "field": "Applied Cash",
+      "actual": 172.82,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2010",
+      "field": "Credits",
+      "actual": 72.26,
+      "expected": 0,
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Invoice Close",
+      "key": "INV-2010",
+      "field": "Aging Bucket",
+      "actual": "Closed",
+      "expected": "Outside Close",
+      "expected_units": "integer cents for money; native units otherwise"
+    },
+    {
+      "table": "Controls",
+      "key": "Recognized Cash",
+      "field": "Value",
+      "actual": 3572.09,
+      "expected": 328987,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Applied Cash",
+      "field": "Value",
+      "actual": 3172.43,
+      "expected": 271739,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Unapplied Cash",
+      "field": "Value",
+      "actual": 399.66,
+      "expected": 57248,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Review Amount",
+      "field": "Value",
+      "actual": 938.9,
+      "expected": 118398,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Credits",
+      "field": "Value",
+      "actual": 1569.08,
+      "expected": 131476,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Signed Balance",
+      "field": "Value",
+      "actual": 10139.19,
+      "expected": 1060347,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Positive Balance",
+      "field": "Value",
+      "actual": 10262.64,
+      "expected": 1072692,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Eligible Gross",
+      "field": "Value",
+      "actual": 15010.62,
+      "expected": 1463562,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Review Count",
+      "field": "Value",
+      "actual": 7,
+      "expected": 9,
+      "expected_units": "integer cents except Review Count"
+    },
+    {
+      "table": "Controls",
+      "key": "Close Residual",
+      "field": "Value",
+      "actual": 129.92,
+      "expected": 0,
+      "expected_units": "integer cents except Review Count"
+    }
+  ],
+  "selected_formulas": {
+    "Exceptions": {
+      "header": [
+        "Source Key",
+        "Customer ID",
+        "Reason",
+        "Needs Review",
+        "Review Amount",
+        "Recognized Cash",
+        "Applied Cash",
+        "Unapplied Cash",
+        "Recognized Credit",
+        "Invoice Ref",
+        "Event Date",
+        "Imported Amount",
+        "Event ID"
+      ],
+      "sample_formulas": [
+        [
+          null,
+          "=IF(LEFT(A2,2)=\"C:\",VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Credit ID:Amount,3,FALSE),VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Source Row ID:Amount,4,FALSE))",
+          "=IF(AND(LEFT(A2,2)=\"P:\",COUNTIFS(Payment Import::Event ID,M2,Source Row ID,\"<\"&RIGHT(A2,LEN(A2)\u22122))>0),\"DUPLICATE\",IF(K2\u2265DATE(2027,1,1),\"FUTURE\",IF(J2=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::Invoice ID,J2)=0,\"UNKNOWN_INVOICE\",IF(B2\u2260VLOOKUP(J2,Invoice ID:Issued,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J2,Invoice ID:Issued,3,FALSE)\u2265DATE(2027,1,1),\"FUTURE_INVOICE\",IF(LEFT(A2,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))",
+          "=IF(OR(C2=\"DUPLICATE\",C2=\"NO_INVOICE\",C2=\"UNKNOWN_INVOICE\",C2=\"CUSTOMER_MISMATCH\",C2=\"FUTURE_INVOICE\"),1,0)",
+          "=D2\u00d7L2",
+          "=IF(AND(LEFT(A2,2)=\"P:\",C2\u2260\"DUPLICATE\",C2\u2260\"FUTURE\"),L2,0)",
+          "=IF(C2=\"APPLIED\",L2,0)",
+          "=F2\u2212G2",
+          "=IF(C2=\"CREDIT_APPLIED\",L2,0)",
+          "=IF(LEFT(A2,2)=\"C:\",VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Credit ID:Amount,4,FALSE),VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Source Row ID:Amount,5,FALSE))",
+          "=IF(LEFT(A2,2)=\"C:\",VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Credit ID:Amount,2,FALSE),VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Source Row ID:Amount,3,FALSE))",
+          "=IF(LEFT(A2,2)=\"C:\",VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Credit ID:Amount,5,FALSE),VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Source Row ID:Amount,6,FALSE))",
+          "=IF(LEFT(A2,2)=\"C:\",\"\",VLOOKUP(RIGHT(A2,LEN(A2)\u22122),Source Row ID:Amount,2,FALSE))"
+        ],
+        [
+          null,
+          "=IF(LEFT(A3,2)=\"C:\",VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Credit ID:Amount,3,FALSE),VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Source Row ID:Amount,4,FALSE))",
+          "=IF(AND(LEFT(A3,2)=\"P:\",COUNTIFS(Payment Import::Event ID,M3,Source Row ID,\"<\"&RIGHT(A3,LEN(A3)\u22122))>0),\"DUPLICATE\",IF(K3>Brief::B3,\"FUTURE\",IF(J3=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::Invoice ID,J3)=0,\"UNKNOWN_INVOICE\",IF(B3\u2260VLOOKUP(J3,Invoice ID:Issued,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J3,Invoice ID:Issued,3,FALSE)>Brief::B3,\"FUTURE_INVOICE\",IF(LEFT(A3,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))",
+          "=IF(OR(C3=\"DUPLICATE\",C3=\"NO_INVOICE\",C3=\"UNKNOWN_INVOICE\",C3=\"CUSTOMER_MISMATCH\",C3=\"FUTURE_INVOICE\"),1,0)",
+          "=D3\u00d7L3",
+          "=IF(AND(LEFT(A3,2)=\"P:\",C3\u2260\"DUPLICATE\",C3\u2260\"FUTURE\"),L3,0)",
+          "=IF(C3=\"APPLIED\",L3,0)",
+          "=F3\u2212G3",
+          "=IF(C3=\"CREDIT_APPLIED\",L3,0)",
+          "=IF(LEFT(A3,2)=\"C:\",VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Credit ID:Amount,4,FALSE),VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Source Row ID:Amount,5,FALSE))",
+          "=IF(LEFT(A3,2)=\"C:\",VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Credit ID:Amount,2,FALSE),VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Source Row ID:Amount,3,FALSE))",
+          "=IF(LEFT(A3,2)=\"C:\",VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Credit ID:Amount,5,FALSE),VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Source Row ID:Amount,6,FALSE))",
+          "=IF(LEFT(A3,2)=\"C:\",\"\",VLOOKUP(RIGHT(A3,LEN(A3)\u22122),Source Row ID:Amount,2,FALSE))"
+        ],
+        [
+          null,
+          "=IF(LEFT(A4,2)=\"C:\",VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Credit ID:Amount,3,FALSE),VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Source Row ID:Amount,4,FALSE))",
+          "=IF(AND(LEFT(A4,2)=\"P:\",COUNTIFS(Payment Import::Event ID,M4,Source Row ID,\"<\"&RIGHT(A4,LEN(A4)\u22122))>0),\"DUPLICATE\",IF(K4>Brief::B4,\"FUTURE\",IF(J4=\"\",\"NO_INVOICE\",IF(COUNTIF(Invoices::Invoice ID,J4)=0,\"UNKNOWN_INVOICE\",IF(B4\u2260VLOOKUP(J4,Invoice ID:Issued,2,FALSE),\"CUSTOMER_MISMATCH\",IF(VLOOKUP(J4,Invoice ID:Issued,3,FALSE)>Brief::B4,\"FUTURE_INVOICE\",IF(LEFT(A4,2)=\"P:\",\"APPLIED\",\"CREDIT_APPLIED\")))))))",
+          "=IF(OR(C4=\"DUPLICATE\",C4=\"NO_INVOICE\",C4=\"UNKNOWN_INVOICE\",C4=\"CUSTOMER_MISMATCH\",C4=\"FUTURE_INVOICE\"),1,0)",
+          "=D4\u00d7L4",
+          "=IF(AND(LEFT(A4,2)=\"P:\",C4\u2260\"DUPLICATE\",C4\u2260\"FUTURE\"),L4,0)",
+          "=IF(C4=\"APPLIED\",L4,0)",
+          "=F4\u2212G4",
+          "=IF(C4=\"CREDIT_APPLIED\",L4,0)",
+          "=IF(LEFT(A4,2)=\"C:\",VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Credit ID:Amount,4,FALSE),VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Source Row ID:Amount,5,FALSE))",
+          "=IF(LEFT(A4,2)=\"C:\",VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Credit ID:Amount,2,FALSE),VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Source Row ID:Amount,3,FALSE))",
+          "=IF(LEFT(A4,2)=\"C:\",VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Credit ID:Amount,5,FALSE),VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Source Row ID:Amount,6,FALSE))",
+          "=IF(LEFT(A4,2)=\"C:\",\"\",VLOOKUP(RIGHT(A4,LEN(A4)\u22122),Source Row ID:Amount,2,FALSE))"
+        ]
+      ]
+    },
+    "Invoice Close": {
+      "header": [
+        "Invoice ID",
+        "Customer ID",
+        "Included",
+        "Applied Cash",
+        "Credits",
+        "Signed Balance",
+        "Positive Balance",
+        "Credit Balance",
+        "Days Past Due",
+        "Aging Bucket"
+      ],
+      "sample_formulas": [
+        [
+          null,
+          "=VLOOKUP(A2,Invoices::Invoice ID:Amount,2,FALSE)",
+          "=IF(VLOOKUP(A2,Invoices::Invoice ID:Amount,3,FALSE)\u2264DATE(2026,12,31),1,0)",
+          "=SUMIF(Invoice Ref,A2,Exceptions::Applied Cash)",
+          "=SUMIFS(Recognized Credit,Invoice Ref,A2)",
+          "=IF(C2=1,VLOOKUP(A2,Invoices::Invoice ID:Amount,5,FALSE)\u2212E2\u2212D2,0)",
+          "=MAX(F2,0)",
+          "=MAX(\u2212F2,0)",
+          "=IF(C2=1,DAYS(DATE(2026,12,31),VLOOKUP(A2,Invoices::Invoice ID:Amount,4,FALSE)),0)",
+          "=IF(C2=0,\"Closed\",IF(F2=0,\"Settled\",IF(F2<0,\"Credit\",IF(I2\u22640,\"Current\",IF(I2\u226430,\"1-30\",IF(I2\u226460,\"31-60\",IF(I2\u226490,\"61-90\",\"91+\")))))))"
+        ],
+        [
+          null,
+          "=VLOOKUP(A3,Invoices::Invoice ID:Amount,2,FALSE)",
+          "=IF(VLOOKUP(A3,Invoices::Invoice ID:Amount,3,FALSE)\u2264DATE(2026,12,31),1,0)",
+          "=SUMIF(Invoice Ref,A3,Exceptions::Applied Cash)",
+          "=SUMIFS(Recognized Credit,Invoice Ref,A3)",
+          "=IF(C3=1,VLOOKUP(A3,Invoices::Invoice ID:Amount,5,FALSE)\u2212E3\u2212D3,0)",
+          "=MAX(F3,0)",
+          "=MAX(\u2212F3,0)",
+          "=IF(C3=1,DAYS(DATE(2026,12,31),VLOOKUP(A3,Invoices::Invoice ID:Amount,4,FALSE)),0)",
+          "=IF(C3=0,\"Closed\",IF(F3=0,\"Settled\",IF(F3<0,\"Credit\",IF(I3\u22640,\"Current\",IF(I3\u226430,\"1-30\",IF(I3\u226460,\"31-60\",IF(I3\u226490,\"61-90\",\"91+\")))))))"
+        ],
+        [
+          null,
+          "=VLOOKUP(A4,Invoices::Invoice ID:Amount,2,FALSE)",
+          "=IF(VLOOKUP(A4,Invoices::Invoice ID:Amount,3,FALSE)\u2264DATE(2026,12,31),1,0)",
+          "=SUMIF(Invoice Ref,A4,Exceptions::Applied Cash)",
+          "=SUMIFS(Recognized Credit,Invoice Ref,A4)",
+          "=IF(C4=1,VLOOKUP(A4,Invoices::Invoice ID:Amount,5,FALSE)\u2212E4\u2212D4,0)",
+          "=MAX(F4,0)",
+          "=MAX(\u2212F4,0)",
+          "=IF(C4=1,DAYS(DATE(2026,12,31),VLOOKUP(A4,Invoices::Invoice ID:Amount,4,FALSE)),0)",
+          "=IF(C4=0,\"Closed\",IF(F4=0,\"Settled\",IF(F4<0,\"Credit\",IF(I4\u22640,\"Current\",IF(I4\u226430,\"1-30\",IF(I4\u226460,\"31-60\",IF(I4\u226490,\"61-90\",\"91+\")))))))"
+        ]
+      ]
+    },
+    "Controls": {
+      "header": [
+        "Metric",
+        "Value"
+      ],
+      "sample_formulas": [
+        [
+          null,
+          "=SUM(Recognized Cash)"
+        ],
+        [
+          null,
+          "=SUM(Exceptions::Applied Cash)"
+        ],
+        [
+          null,
+          "=SUM(Unapplied Cash)"
+        ]
+      ]
+    }
+  },
+  "limits": "Actual money values are native decimal dollars; expected monetary values are integer cents. Only final saved baseline is analyzed here; unsaved editor drafts are excluded."
+}

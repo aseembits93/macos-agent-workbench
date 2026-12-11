@@ -1,0 +1,6 @@
+{
+  "kind": "transport_probe_not_agent_rollout",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "tools": []
+}

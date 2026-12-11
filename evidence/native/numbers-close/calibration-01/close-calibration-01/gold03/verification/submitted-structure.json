@@ -1,0 +1,3484 @@
+{
+  "schema_version": 1,
+  "parser_version": "4.23.2",
+  "sha256": "e2384952fe51590b1ab4deb8e6beca0ebe6d233061e04b0e80d9de663a4a3331",
+  "tables": [
+    {
+      "sheet": "Brief",
+      "name": "Brief",
+      "table_uuid": "68B384C7-9E7F-4B90-A1F5-067B81524A6A",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Northstar receivables close",
+          "Month-end policy and report definitions"
+        ],
+        [
+          "Reporting date",
+          "2027-01-31 12:00:00"
+        ],
+        [
+          "Work order",
+          "Complete Invoice Close, Exceptions and Controls with reusable formulas. Create two NEW native Numbers pivots. Refresh after final edits and save month-end-close.numbers in Desktop/output."
+        ],
+        [
+          "Starting work",
+          "Outputs contain pasted values from the previous close. Replace stale values with current reusable formulas."
+        ],
+        [
+          "Freedom",
+          "Use the supplied output tables and retain their column meanings. Helpers, formulas, row sorting and presentation are your choice. The two report sheets start empty."
+        ],
+        [
+          "Preserve",
+          "Retain every imported value/ID and this reporting date. Source tables: Customers, Invoices, Payment Import, Credit Notes. Helper columns are allowed. Match by IDs; display names can coincide."
+        ],
+        [
+          "Cutoff",
+          "Include invoice issues, receipts and credits dated ON OR BEFORE the reporting date. Future invoices have no current-close balance."
+        ],
+        [
+          "Duplicates first",
+          "Identical Event IDs are one receipt. Smallest Source Row ID is canonical (IDs are zero padded); all other physical copies are DUPLICATE even if future dated. Preserve every copy. No conflicting imports or reversals occur."
+        ],
+        [
+          "Then future",
+          "After duplicate handling, future receipts/credits are FUTURE: all recognized amounts zero, Needs Review 0."
+        ],
+        [
+          "Allocation checks",
+          "For in-period receipts/credits: blank invoice = NO_INVOICE; unknown invoice = UNKNOWN_INVOICE; wrong customer = CUSTOMER_MISMATCH; future invoice = FUTURE_INVOICE. Use that precedence. These require review."
+        ],
+        [
+          "Receipts",
+          "Canonical in-period receipts are recognized cash, including invalid allocations. Valid allocation = APPLIED; otherwise all cash is unapplied. Never spread unapplied money across other invoices."
+        ],
+        [
+          "Credit notes",
+          "Valid in-period credit = CREDIT_APPLIED. Invalid references are excluded from recognized credit and flagged for review. A credit is never cash."
+        ],
+        [
+          "Invoice Close",
+          "One row per Invoice ID. Customer ID is looked up by ID. Included is numeric 1 for eligible invoices, otherwise 0. Applied Cash and Credits come only from valid in-period allocations."
+        ],
+        [
+          "Balances",
+          "Signed Balance = included gross - Credits - Applied Cash (zero for future invoices). Keep negatives. Positive Balance = max(Signed Balance,0). Credit Balance = max(-Signed Balance,0)."
+        ],
+        [
+          "Days and aging",
+          "Days Past Due = reporting date minus due date for INCLUDED invoices; zero for future invoices. Positive balances: Current when days <= 0, then 1\u201330, 31\u201360, 61\u201390, 91+. Other buckets: Settled for zero, Credit for negative, Outside Close for future invoices."
+        ],
+        [
+          "Exceptions keys",
+          "One row per physical receipt/credit record, including valid/future rows. Source Key = P: + Source Row ID or C: + Credit ID. Customer ID is the imported customer's ID."
+        ],
+        [
+          "Reasons",
+          "Exact codes: APPLIED, CREDIT_APPLIED, FUTURE, DUPLICATE, NO_INVOICE, UNKNOWN_INVOICE, CUSTOMER_MISMATCH, FUTURE_INVOICE. Each record has one primary reason."
+        ],
+        [
+          "Review fields",
+          "Needs Review is numeric 1 for DUPLICATE or any invalid allocation, 0 otherwise. Review Amount is the imported amount for review rows, zero otherwise. It measures records needing investigation, not money lost."
+        ],
+        [
+          "Exception amounts",
+          "Recognized Cash counts canonical in-period receipts only. Applied Cash is valid allocation only. Unapplied Cash = Recognized - Applied. Recognized Credit is valid in-period credits only. Other amounts are zero."
+        ],
+        [
+          "Controls",
+          "Fill every supplied component and residual with formulas. Review Count counts physical review rows. Review Amount sums their amounts. Cash Residual = Recognized - Applied - Unapplied."
+        ],
+        [
+          "Other residuals",
+          "Close Residual = Eligible Gross - Credits - Applied Cash - Signed Balance. Aging Residual = Positive Balance - Credit Balance - Signed Balance. All three residuals should be zero; components must also be right."
+        ],
+        [
+          "Customer aging pivot",
+          "On Aging Report create a native pivot from the WHOLE Invoice Close table: Customer ID rows; Aging Bucket columns; SUM Positive Balance. Include only positive balances; show row and column grand totals."
+        ],
+        [
+          "Exception pivot",
+          "On Exception Report create a native pivot from the WHOLE Exceptions table: Reason rows; Customer ID columns; COUNT ALL Source Key AND SUM Review Amount. Include Needs Review > 0; show row and column grand totals for both measures."
+        ],
+        [
+          "Pivot flexibility",
+          "Use native condition filters with equivalent behavior. Keep the Values field in columns. Sorting, titles and styling are free. Empty zero combinations may be omitted. Pasted summaries, ordinary tables, selected fixed ranges, COUNT numeric, average or percentages do not replace the required pivots."
+        ],
+        [
+          "Refresh and reuse",
+          "All output cells except prefilled IDs use formulas. Changing amounts, dates, references or source row ordering must recalculate by ID. Native pivot refresh is separate: refresh both reports after the final edit, then save."
+        ],
+        [
+          "Verification",
+          "Saved values are read BEFORE refresh; a stale saved report loses that credit. On disposable copies the verifier changes inputs, recalculates, and refreshes existing pivots. Separate pivot-only checks append eligible/excluded rows and new categories directly to the derived source tables. The verifier never repairs a pivot."
+        ],
+        [
+          "Units",
+          "USD, positive imported amounts. Required amount/count fields must be numeric. Preserve signed invoice credit balances. Original synthetic benchmark data."
+        ]
+      ]
+    },
+    {
+      "sheet": "Customers",
+      "name": "Customers",
+      "table_uuid": "725FF8C1-4386-40E5-B450-B0F16D0C73EF",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Customer ID",
+          "Display Name"
+        ],
+        [
+          "CUS-303",
+          "Cedar Books"
+        ],
+        [
+          "CUS-304",
+          "Juniper Supply"
+        ],
+        [
+          "CUS-302",
+          "Alder Studio"
+        ],
+        [
+          "CUS-301",
+          "Alder Studio"
+        ]
+      ]
+    },
+    {
+      "sheet": "Invoices",
+      "name": "Invoices",
+      "table_uuid": "FC47D87E-127A-4AAB-9115-613DEA4CC4A8",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Invoice ID",
+          "Customer ID",
+          "Issued",
+          "Due",
+          "Amount"
+        ],
+        [
+          "INV-3013",
+          "CUS-301",
+          "2026-12-17 12:00:00",
+          "2027-01-16 12:00:00",
+          1554.11
+        ],
+        [
+          "INV-3015",
+          "CUS-303",
+          "2026-10-28 11:00:00",
+          "2026-11-27 12:00:00",
+          1704.11
+        ],
+        [
+          "INV-3010",
+          "CUS-302",
+          "2027-02-01 12:00:00",
+          "2027-03-02 12:00:00",
+          1329.11
+        ],
+        [
+          "INV-3011",
+          "CUS-303",
+          "2026-12-02 12:00:00",
+          "2027-01-01 12:00:00",
+          1404.11
+        ],
+        [
+          "INV-3001",
+          "CUS-301",
+          "2027-01-01 12:00:00",
+          "2027-01-31 12:00:00",
+          654.11
+        ],
+        [
+          "INV-3007",
+          "CUS-303",
+          "2026-10-03 11:00:00",
+          "2026-11-02 12:00:00",
+          1104.11
+        ],
+        [
+          "INV-3009",
+          "CUS-301",
+          "2027-01-06 12:00:00",
+          "2027-02-05 12:00:00",
+          1254.11
+        ],
+        [
+          "INV-3012",
+          "CUS-304",
+          "2026-10-03 11:00:00",
+          "2026-11-02 12:00:00",
+          1479.11
+        ],
+        [
+          "INV-3008",
+          "CUS-304",
+          "2026-10-02 11:00:00",
+          "2026-11-01 12:00:00",
+          1179.11
+        ],
+        [
+          "INV-3005",
+          "CUS-301",
+          "2026-11-02 12:00:00",
+          "2026-12-02 12:00:00",
+          954.11
+        ],
+        [
+          "INV-3002",
+          "CUS-302",
+          "2026-12-31 12:00:00",
+          "2027-01-30 12:00:00",
+          729.11
+        ],
+        [
+          "INV-3004",
+          "CUS-304",
+          "2026-12-01 12:00:00",
+          "2026-12-31 12:00:00",
+          879.11
+        ],
+        [
+          "INV-3014",
+          "CUS-302",
+          "2026-11-27 12:00:00",
+          "2026-12-27 12:00:00",
+          1629.11
+        ],
+        [
+          "INV-3003",
+          "CUS-303",
+          "2026-12-02 12:00:00",
+          "2027-01-01 12:00:00",
+          804.11
+        ],
+        [
+          "INV-3016",
+          "CUS-304",
+          "2026-09-28 11:00:00",
+          "2026-10-28 11:00:00",
+          1779.11
+        ],
+        [
+          "INV-3006",
+          "CUS-302",
+          "2026-11-01 12:00:00",
+          "2026-12-01 12:00:00",
+          1029.11
+        ]
+      ]
+    },
+    {
+      "sheet": "Payment Import",
+      "name": "Payment Import",
+      "table_uuid": "DABA32AF-2A11-4D80-8DB7-7A57F38384F7",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Source Row ID",
+          "Event ID",
+          "Date",
+          "Customer ID",
+          "Invoice ID",
+          "Amount"
+        ],
+        [
+          "ROW-3016",
+          "EV-3016",
+          "2027-02-02 12:00:00",
+          "CUS-304",
+          "INV-3016",
+          225.79
+        ],
+        [
+          "ROW-3003",
+          "EV-3003",
+          "2027-01-28 12:00:00",
+          "CUS-302",
+          "INV-3002",
+          729.11
+        ],
+        [
+          "ROW-3011",
+          "EV-3011",
+          "2027-01-30 12:00:00",
+          "CUS-304",
+          null,
+          115.13
+        ],
+        [
+          "ROW-3006",
+          "EV-3006",
+          "2027-01-31 12:00:00",
+          "CUS-301",
+          "INV-3005",
+          233.63
+        ],
+        [
+          "ROW-3005",
+          "EV-3005",
+          "2027-02-01 12:00:00",
+          "CUS-304",
+          "INV-3004",
+          283.33
+        ],
+        [
+          "ROW-3014",
+          "EV-3001",
+          "2027-01-23 12:00:00",
+          "CUS-301",
+          "INV-3001",
+          183.69
+        ],
+        [
+          "ROW-3008",
+          "EV-3008",
+          "2027-01-30 12:00:00",
+          "CUS-302",
+          "INV-3010",
+          174.23
+        ],
+        [
+          "ROW-3004",
+          "EV-3004",
+          "2027-01-29 12:00:00",
+          "CUS-303",
+          "INV-3003",
+          927.56
+        ],
+        [
+          "ROW-3009",
+          "EV-3009",
+          "2027-01-27 12:00:00",
+          "CUS-304",
+          "INV-3011",
+          134.53
+        ],
+        [
+          "ROW-3013",
+          "EV-3013",
+          "2027-01-25 12:00:00",
+          "CUS-301",
+          "INV-3013",
+          335.43
+        ],
+        [
+          "ROW-3007",
+          "EV-3007",
+          "2027-01-30 12:00:00",
+          "CUS-301",
+          "INV-3009",
+          193.93
+        ],
+        [
+          "ROW-3015",
+          "EV-3015",
+          "2027-01-31 12:00:00",
+          "CUS-303",
+          "INV-3015",
+          215.73
+        ],
+        [
+          "ROW-3010",
+          "EV-3010",
+          "2027-01-26 12:00:00",
+          "CUS-304",
+          "INV-MISSING",
+          154.82999999999998
+        ],
+        [
+          "ROW-3001",
+          "EV-3001",
+          "2027-01-23 12:00:00",
+          "CUS-301",
+          "INV-3001",
+          183.69
+        ],
+        [
+          "ROW-3002",
+          "EV-3002",
+          "2027-01-31 12:00:00",
+          "CUS-301",
+          "INV-3001",
+          123.50999999999999
+        ],
+        [
+          "ROW-3012",
+          "EV-3001",
+          "2027-01-23 12:00:00",
+          "CUS-301",
+          "INV-3001",
+          183.69
+        ]
+      ]
+    },
+    {
+      "sheet": "Credit Notes",
+      "name": "Credit Notes",
+      "table_uuid": "3096E864-A554-47B7-A748-AB0755C32329",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Credit ID",
+          "Date",
+          "Customer ID",
+          "Invoice ID",
+          "Amount"
+        ],
+        [
+          "CN-3004",
+          "2027-01-30 12:00:00",
+          "CUS-304",
+          "INV-MISSING",
+          93.21000000000001
+        ],
+        [
+          "CN-3007",
+          "2027-01-28 12:00:00",
+          "CUS-302",
+          "INV-3014",
+          273.81
+        ],
+        [
+          "CN-3001",
+          "2027-01-31 12:00:00",
+          "CUS-302",
+          "INV-3006",
+          213.03
+        ],
+        [
+          "CN-3005",
+          "2027-01-30 12:00:00",
+          "CUS-304",
+          "INV-3009",
+          83.27
+        ],
+        [
+          "CN-3003",
+          "2027-02-01 12:00:00",
+          "CUS-301",
+          "INV-3005",
+          183.09
+        ],
+        [
+          "CN-3006",
+          "2027-01-30 12:00:00",
+          "CUS-302",
+          "INV-3010",
+          73.39
+        ],
+        [
+          "CN-3002",
+          "2027-01-29 12:00:00",
+          "CUS-303",
+          "INV-3007",
+          1104.11
+        ]
+      ]
+    },
+    {
+      "sheet": "Invoice Close",
+      "name": "Invoice Close",
+      "table_uuid": "58454DDF-FA49-4FCE-AAB1-DFEAA62FF2AA",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Invoice ID",
+          "Customer ID",
+          "Included",
+          "Applied Cash",
+          "Credits",
+          "Signed Balance",
+          "Positive Balance",
+          "Credit Balance",
+          "Days Past Due",
+          "Aging Bucket"
+        ],
+        [
+          "INV-3001",
+          "CUS-301",
+          1.0,
+          307.2,
+          0.0,
+          346.90999999999997,
+          346.90999999999997,
+          0.0,
+          0.0,
+          "Current"
+        ],
+        [
+          "INV-3002",
+          "CUS-302",
+          1.0,
+          729.11,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          "Settled"
+        ],
+        [
+          "INV-3003",
+          "CUS-303",
+          1.0,
+          927.56,
+          0.0,
+          -123.45,
+          0.0,
+          123.45,
+          30.0,
+          "Credit"
+        ],
+        [
+          "INV-3004",
+          "CUS-304",
+          1.0,
+          0.0,
+          0.0,
+          879.11,
+          879.11,
+          0.0,
+          31.0,
+          "31\u201360"
+        ],
+        [
+          "INV-3005",
+          "CUS-301",
+          1.0,
+          233.63,
+          0.0,
+          720.48,
+          720.48,
+          0.0,
+          60.0,
+          "31\u201360"
+        ],
+        [
+          "INV-3006",
+          "CUS-302",
+          1.0,
+          0.0,
+          213.03,
+          816.0799999999999,
+          816.0799999999999,
+          0.0,
+          61.0,
+          "61\u201390"
+        ],
+        [
+          "INV-3007",
+          "CUS-303",
+          1.0,
+          0.0,
+          1104.11,
+          0.0,
+          0.0,
+          0.0,
+          90.0,
+          "Settled"
+        ],
+        [
+          "INV-3008",
+          "CUS-304",
+          1.0,
+          0.0,
+          0.0,
+          1179.11,
+          1179.11,
+          0.0,
+          91.0,
+          "91+"
+        ],
+        [
+          "INV-3009",
+          "CUS-301",
+          1.0,
+          193.93,
+          0.0,
+          1060.1799999999998,
+          1060.1799999999998,
+          0.0,
+          -5.0,
+          "Current"
+        ],
+        [
+          "INV-3010",
+          "CUS-302",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "Outside Close"
+        ],
+        [
+          "INV-3011",
+          "CUS-303",
+          1.0,
+          0.0,
+          0.0,
+          1404.11,
+          1404.11,
+          0.0,
+          30.0,
+          "1\u201330"
+        ],
+        [
+          "INV-3012",
+          "CUS-304",
+          1.0,
+          0.0,
+          0.0,
+          1479.11,
+          1479.11,
+          0.0,
+          90.0,
+          "61\u201390"
+        ],
+        [
+          "INV-3013",
+          "CUS-301",
+          1.0,
+          335.43,
+          0.0,
+          1218.6799999999998,
+          1218.6799999999998,
+          0.0,
+          15.0,
+          "1\u201330"
+        ],
+        [
+          "INV-3014",
+          "CUS-302",
+          1.0,
+          0.0,
+          273.81,
+          1355.3,
+          1355.3,
+          0.0,
+          35.0,
+          "31\u201360"
+        ],
+        [
+          "INV-3015",
+          "CUS-303",
+          1.0,
+          215.73,
+          0.0,
+          1488.3799999999999,
+          1488.3799999999999,
+          0.0,
+          65.0,
+          "61\u201390"
+        ],
+        [
+          "INV-3016",
+          "CUS-304",
+          1.0,
+          0.0,
+          0.0,
+          1779.11,
+          1779.11,
+          0.0,
+          95.0,
+          "91+"
+        ]
+      ]
+    },
+    {
+      "sheet": "Aging Report",
+      "name": "Invoice Close Pivot",
+      "table_uuid": "248BB86B-F412-4ED3-8B4A-EEBE5BA7AB0C",
+      "native_pivot_flag": true,
+      "has_pivot_owner": true,
+      "header_rows": 2,
+      "cached_values": [
+        [
+          "Aging Bucket",
+          "Current",
+          "Settled",
+          "Credit",
+          "31\u201360",
+          "61\u201390",
+          "91+",
+          "Outside Close",
+          "1\u201330"
+        ],
+        [
+          "Customer ID",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "Positive Balance (Sum)"
+        ],
+        [
+          "CUS-301",
+          1407.09,
+          null,
+          null,
+          720.48,
+          null,
+          null,
+          null,
+          1218.6799999999998
+        ],
+        [
+          "CUS-302",
+          null,
+          0.0,
+          null,
+          1355.3,
+          816.0799999999999,
+          null,
+          0.0,
+          null
+        ],
+        [
+          "CUS-303",
+          null,
+          0.0,
+          0.0,
+          null,
+          1488.3799999999999,
+          null,
+          null,
+          1404.11
+        ],
+        [
+          "CUS-304",
+          null,
+          null,
+          null,
+          879.11,
+          1479.11,
+          2958.22,
+          null,
+          null
+        ]
+      ],
+      "pivot_owner_raw": {
+        "pivot_owner_uid": {
+          "lower": "15226128231174802229",
+          "upper": "913007361959807627"
+        },
+        "grouping_columns_for_rows": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "1398062415485665931",
+                "upper": "17677204047055418103"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "163875015096456670",
+                "upper": "999878702489448881"
+              }
+            }
+          ]
+        },
+        "grouping_columns_for_columns": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "14141982455336590265",
+                "upper": "12976625340567494788"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "18033504911534770575",
+                "upper": "12271165111486932383"
+              }
+            }
+          ]
+        },
+        "aggregate_columns": {
+          "aggregates": [
+            {
+              "column_uid": {
+                "lower": "2975833938315283943",
+                "upper": "6207180340801387678"
+              },
+              "level": 0,
+              "agg_type": 2,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "12200242870283343881",
+                "upper": "7036378544705602227"
+              }
+            }
+          ]
+        },
+        "flattening_dimension": 1,
+        "is_empty_pivot": false,
+        "source_table_uid": {
+          "lower": "14866182236810331480",
+          "upper": "12317960324763333034"
+        },
+        "refresh_timestamp": 818634350.913124,
+        "grpg_col_options_map": {
+          "identifier": "951206"
+        },
+        "hide_grand_total_rows": false,
+        "source_table_name": "Invoice Close",
+        "hide_grand_total_columns": false,
+        "formula_store": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3746383192,
+                          "uuid_w1": 3461302778,
+                          "uuid_w2": 3940528554,
+                          "uuid_w3": 2867998630
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "refresh_uid": {
+          "lower": "8020810584894706077",
+          "upper": "17584734191285569445"
+        },
+        "row_column_rule_change_uid": {
+          "lower": "12703150810219070570",
+          "upper": "1127321943580281985"
+        },
+        "aggregate_rule_change_uid": {
+          "lower": "11477826233981975899",
+          "upper": "5420757172825143684"
+        }
+      },
+      "source_resolved": true,
+      "source": {
+        "sheet": "Invoice Close",
+        "name": "Invoice Close",
+        "table_uuid": "58454DDF-FA49-4FCE-AAB1-DFEAA62FF2AA",
+        "reference_formulas": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 3746383192,
+                          "uuid_w1": 3461302778,
+                          "uuid_w2": 3940528554,
+                          "uuid_w3": 2867998630
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "coverage": "whole_table"
+      },
+      "rows": [
+        {
+          "source_column": {
+            "index": 1,
+            "headers": [
+              "Customer ID"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "1398062415485665931",
+              "upper": "17677204047055418103"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "163875015096456670",
+              "upper": "999878702489448881"
+            }
+          }
+        }
+      ],
+      "columns": [
+        {
+          "source_column": {
+            "index": 9,
+            "headers": [
+              "Aging Bucket"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "14141982455336590265",
+              "upper": "12976625340567494788"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "18033504911534770575",
+              "upper": "12271165111486932383"
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "source_column": {
+            "index": 6,
+            "headers": [
+              "Positive Balance"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "2975833938315283943",
+              "upper": "6207180340801387678"
+            },
+            "level": 0,
+            "agg_type": 2,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "12200242870283343881",
+              "upper": "7036378544705602227"
+            }
+          },
+          "aggregation": "sum",
+          "show_as_type": 0
+        }
+      ],
+      "hidden_rows": [],
+      "hidden_columns": [
+        {
+          "category": "Settled",
+          "measure_index": 0
+        },
+        {
+          "category": "Outside Close",
+          "measure_index": 0
+        },
+        {
+          "category": "Credit",
+          "measure_index": 0
+        }
+      ],
+      "visibility_resolved": true,
+      "grand_totals": {
+        "rows": true,
+        "columns": true
+      },
+      "filter_archives": {
+        "pivot.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 51,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 0,
+                    "table_uid": {
+                      "lower": "15226128231174802212",
+                      "upper": "913007361959807627"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 0,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 1807256356,
+                            "uuid_w1": 3545109236,
+                            "uuid_w2": 3203287691,
+                            "uuid_w3": 212576091
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 69,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 96,
+                        "AST_function_node_numArgs": 1
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        },
+        "pivot.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 50,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 0,
+                    "table_uid": {
+                      "lower": "15226128231174802212",
+                      "upper": "913007361959807627"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 0,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 1807256356,
+                            "uuid_w1": 3545109236,
+                            "uuid_w2": 3203287691,
+                            "uuid_w3": 212576091
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 69,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 96,
+                        "AST_function_node_numArgs": 1
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 57,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 5,
+                    "table_uid": {
+                      "lower": "15226128231174802312",
+                      "upper": "913007361959807627"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 5,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 1807256456,
+                            "uuid_w1": 3545109236,
+                            "uuid_w2": 3203287691,
+                            "uuid_w3": 212576091
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "NUMBER_NODE",
+                        "AST_number_node_number": 0.0,
+                        "AST_number_node_decimal_low": "0",
+                        "AST_number_node_decimal_high": "3476778912330022912"
+                      },
+                      {
+                        "AST_node_type": "GREATER_THAN_NODE"
+                      },
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 5,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 1807256456,
+                            "uuid_w1": 3545109236,
+                            "uuid_w2": 3203287691,
+                            "uuid_w3": 212576091
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 304,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 7,
+                        "AST_function_node_numArgs": 2
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        }
+      },
+      "pivot_source_cache": {
+        "table_uuid": "888BB86B-F412-4ED3-8B4A-EEBE5BA7AB0C",
+        "values": [
+          [
+            "Invoice ID",
+            "Customer ID",
+            "Included",
+            "Applied Cash",
+            "Credits",
+            "Signed Balance",
+            "Positive Balance",
+            "Credit Balance",
+            "Days Past Due",
+            "Aging Bucket"
+          ],
+          [
+            "INV-3001",
+            "CUS-301",
+            1.0,
+            307.2,
+            0.0,
+            346.90999999999997,
+            346.90999999999997,
+            0.0,
+            0.0,
+            "Current"
+          ],
+          [
+            "INV-3002",
+            "CUS-302",
+            1.0,
+            729.11,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            "Settled"
+          ],
+          [
+            "INV-3003",
+            "CUS-303",
+            1.0,
+            927.56,
+            0.0,
+            -123.45,
+            0.0,
+            123.45,
+            30.0,
+            "Credit"
+          ],
+          [
+            "INV-3004",
+            "CUS-304",
+            1.0,
+            0.0,
+            0.0,
+            879.11,
+            879.11,
+            0.0,
+            31.0,
+            "31\u201360"
+          ],
+          [
+            "INV-3005",
+            "CUS-301",
+            1.0,
+            233.63,
+            0.0,
+            720.48,
+            720.48,
+            0.0,
+            60.0,
+            "31\u201360"
+          ],
+          [
+            "INV-3006",
+            "CUS-302",
+            1.0,
+            0.0,
+            213.03,
+            816.0799999999999,
+            816.0799999999999,
+            0.0,
+            61.0,
+            "61\u201390"
+          ],
+          [
+            "INV-3007",
+            "CUS-303",
+            1.0,
+            0.0,
+            1104.11,
+            0.0,
+            0.0,
+            0.0,
+            90.0,
+            "Settled"
+          ],
+          [
+            "INV-3008",
+            "CUS-304",
+            1.0,
+            0.0,
+            0.0,
+            1179.11,
+            1179.11,
+            0.0,
+            91.0,
+            "91+"
+          ],
+          [
+            "INV-3009",
+            "CUS-301",
+            1.0,
+            193.93,
+            0.0,
+            1060.1799999999998,
+            1060.1799999999998,
+            0.0,
+            -5.0,
+            "Current"
+          ],
+          [
+            "INV-3010",
+            "CUS-302",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "Outside Close"
+          ],
+          [
+            "INV-3011",
+            "CUS-303",
+            1.0,
+            0.0,
+            0.0,
+            1404.11,
+            1404.11,
+            0.0,
+            30.0,
+            "1\u201330"
+          ],
+          [
+            "INV-3012",
+            "CUS-304",
+            1.0,
+            0.0,
+            0.0,
+            1479.11,
+            1479.11,
+            0.0,
+            90.0,
+            "61\u201390"
+          ],
+          [
+            "INV-3013",
+            "CUS-301",
+            1.0,
+            335.43,
+            0.0,
+            1218.6799999999998,
+            1218.6799999999998,
+            0.0,
+            15.0,
+            "1\u201330"
+          ],
+          [
+            "INV-3014",
+            "CUS-302",
+            1.0,
+            0.0,
+            273.81,
+            1355.3,
+            1355.3,
+            0.0,
+            35.0,
+            "31\u201360"
+          ],
+          [
+            "INV-3015",
+            "CUS-303",
+            1.0,
+            215.73,
+            0.0,
+            1488.3799999999999,
+            1488.3799999999999,
+            0.0,
+            65.0,
+            "61\u201390"
+          ],
+          [
+            "INV-3016",
+            "CUS-304",
+            1.0,
+            0.0,
+            0.0,
+            1779.11,
+            1779.11,
+            0.0,
+            95.0,
+            "91+"
+          ]
+        ],
+        "column_uids": {
+          "sorted_column_uids": [
+            {
+              "lower": "9302111865543583509",
+              "upper": "4783737628500809693"
+            },
+            {
+              "lower": "91259088805076273",
+              "upper": "5913911789808927385"
+            },
+            {
+              "lower": "2975833938315283943",
+              "upper": "6207180340801387678"
+            },
+            {
+              "lower": "12191556599310939058",
+              "upper": "7368524005113185919"
+            },
+            {
+              "lower": "9528524352810031648",
+              "upper": "7992552287235376687"
+            },
+            {
+              "lower": "14581764123197372608",
+              "upper": "8616342591301535167"
+            },
+            {
+              "lower": "8449118696097419691",
+              "upper": "9025718582231062714"
+            },
+            {
+              "lower": "14141982455336590265",
+              "upper": "12976625340567494788"
+            },
+            {
+              "lower": "7731517407000998343",
+              "upper": "14094767830603805327"
+            },
+            {
+              "lower": "1398062415485665931",
+              "upper": "17677204047055418103"
+            }
+          ],
+          "column_index_for_uid": [
+            2,
+            5,
+            6,
+            4,
+            0,
+            3,
+            8,
+            9,
+            7,
+            1
+          ],
+          "column_uid_for_index": [
+            4,
+            9,
+            0,
+            5,
+            3,
+            1,
+            2,
+            8,
+            6,
+            7
+          ],
+          "sorted_row_uids": [
+            {
+              "lower": "12103287547160703254",
+              "upper": "344109759594389754"
+            },
+            {
+              "lower": "10909952353917833591",
+              "upper": "607053171760353689"
+            },
+            {
+              "lower": "17024415314832974851",
+              "upper": "1428443908600578698"
+            },
+            {
+              "lower": "11834451210833601556",
+              "upper": "2228812346370235851"
+            },
+            {
+              "lower": "7975255142866854775",
+              "upper": "2967183532485642962"
+            },
+            {
+              "lower": "5793196023307986329",
+              "upper": "5731680041420977843"
+            },
+            {
+              "lower": "3912906719982960703",
+              "upper": "7927979419798448267"
+            },
+            {
+              "lower": "5278510527936990642",
+              "upper": "8842092033260538797"
+            },
+            {
+              "lower": "2038101904282194149",
+              "upper": "8916241621851194247"
+            },
+            {
+              "lower": "14915198146645639240",
+              "upper": "12399811469643742817"
+            },
+            {
+              "lower": "2760325606452332431",
+              "upper": "12575541933477248389"
+            },
+            {
+              "lower": "17169343873922964660",
+              "upper": "14888620138872837510"
+            },
+            {
+              "lower": "1157912182431024752",
+              "upper": "14959610569848368121"
+            },
+            {
+              "lower": "6290590039829405472",
+              "upper": "16287561427841252777"
+            },
+            {
+              "lower": "16017716327159444843",
+              "upper": "16523307928544740715"
+            },
+            {
+              "lower": "9880633813982230625",
+              "upper": "16648520009388364031"
+            },
+            {
+              "lower": "4293157251452214423",
+              "upper": "17378761383399910291"
+            }
+          ],
+          "row_index_for_uid": [
+            4,
+            7,
+            11,
+            9,
+            5,
+            6,
+            12,
+            16,
+            13,
+            8,
+            15,
+            10,
+            2,
+            14,
+            0,
+            1,
+            3
+          ],
+          "row_uid_for_index": [
+            14,
+            15,
+            12,
+            16,
+            0,
+            4,
+            5,
+            1,
+            9,
+            3,
+            11,
+            2,
+            6,
+            8,
+            13,
+            10,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "sheet": "Exceptions",
+      "name": "Exceptions",
+      "table_uuid": "4BF73783-19DA-4E3B-9FC0-E20B9D9FA463",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Source Key",
+          "Customer ID",
+          "Reason",
+          "Needs Review",
+          "Review Amount",
+          "Recognized Cash",
+          "Applied Cash",
+          "Unapplied Cash",
+          "Recognized Credit",
+          "Invoice ID helper",
+          "Date helper",
+          "Amount helper",
+          "Type helper",
+          "Duplicate helper"
+        ],
+        [
+          "C:CN-3001",
+          "CUS-302",
+          "CREDIT_APPLIED",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          213.03,
+          "INV-3006",
+          "2027-01-31 12:00:00",
+          213.03,
+          "C",
+          0.0
+        ],
+        [
+          "C:CN-3002",
+          "CUS-303",
+          "CREDIT_APPLIED",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1104.11,
+          "INV-3007",
+          "2027-01-29 12:00:00",
+          1104.11,
+          "C",
+          0.0
+        ],
+        [
+          "C:CN-3003",
+          "CUS-301",
+          "FUTURE",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3005",
+          "2027-02-01 12:00:00",
+          183.09,
+          "C",
+          0.0
+        ],
+        [
+          "C:CN-3004",
+          "CUS-304",
+          "UNKNOWN_INVOICE",
+          1.0,
+          93.21000000000001,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-MISSING",
+          "2027-01-30 12:00:00",
+          93.21000000000001,
+          "C",
+          0.0
+        ],
+        [
+          "C:CN-3005",
+          "CUS-304",
+          "CUSTOMER_MISMATCH",
+          1.0,
+          83.27,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3009",
+          "2027-01-30 12:00:00",
+          83.27,
+          "C",
+          0.0
+        ],
+        [
+          "C:CN-3006",
+          "CUS-302",
+          "FUTURE_INVOICE",
+          1.0,
+          73.39,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3010",
+          "2027-01-30 12:00:00",
+          73.39,
+          "C",
+          0.0
+        ],
+        [
+          "C:CN-3007",
+          "CUS-302",
+          "CREDIT_APPLIED",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          273.81,
+          "INV-3014",
+          "2027-01-28 12:00:00",
+          273.81,
+          "C",
+          0.0
+        ],
+        [
+          "P:ROW-3001",
+          "CUS-301",
+          "APPLIED",
+          0.0,
+          0.0,
+          183.69,
+          183.69,
+          0.0,
+          0.0,
+          "INV-3001",
+          "2027-01-23 12:00:00",
+          183.69,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3002",
+          "CUS-301",
+          "APPLIED",
+          0.0,
+          0.0,
+          123.50999999999999,
+          123.50999999999999,
+          0.0,
+          0.0,
+          "INV-3001",
+          "2027-01-31 12:00:00",
+          123.50999999999999,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3003",
+          "CUS-302",
+          "APPLIED",
+          0.0,
+          0.0,
+          729.11,
+          729.11,
+          0.0,
+          0.0,
+          "INV-3002",
+          "2027-01-28 12:00:00",
+          729.11,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3004",
+          "CUS-303",
+          "APPLIED",
+          0.0,
+          0.0,
+          927.56,
+          927.56,
+          0.0,
+          0.0,
+          "INV-3003",
+          "2027-01-29 12:00:00",
+          927.56,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3005",
+          "CUS-304",
+          "FUTURE",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3004",
+          "2027-02-01 12:00:00",
+          283.33,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3006",
+          "CUS-301",
+          "APPLIED",
+          0.0,
+          0.0,
+          233.63,
+          233.63,
+          0.0,
+          0.0,
+          "INV-3005",
+          "2027-01-31 12:00:00",
+          233.63,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3007",
+          "CUS-301",
+          "APPLIED",
+          0.0,
+          0.0,
+          193.93,
+          193.93,
+          0.0,
+          0.0,
+          "INV-3009",
+          "2027-01-30 12:00:00",
+          193.93,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3008",
+          "CUS-302",
+          "FUTURE_INVOICE",
+          1.0,
+          174.23,
+          174.23,
+          0.0,
+          174.23,
+          0.0,
+          "INV-3010",
+          "2027-01-30 12:00:00",
+          174.23,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3009",
+          "CUS-304",
+          "CUSTOMER_MISMATCH",
+          1.0,
+          134.53,
+          134.53,
+          0.0,
+          134.53,
+          0.0,
+          "INV-3011",
+          "2027-01-27 12:00:00",
+          134.53,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3010",
+          "CUS-304",
+          "UNKNOWN_INVOICE",
+          1.0,
+          154.82999999999998,
+          154.82999999999998,
+          0.0,
+          154.82999999999998,
+          0.0,
+          "INV-MISSING",
+          "2027-01-26 12:00:00",
+          154.82999999999998,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3011",
+          "CUS-304",
+          "NO_INVOICE",
+          1.0,
+          115.13,
+          115.13,
+          0.0,
+          115.13,
+          0.0,
+          0.0,
+          "2027-01-30 12:00:00",
+          115.13,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3012",
+          "CUS-301",
+          "DUPLICATE",
+          1.0,
+          183.69,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3001",
+          "2027-01-23 12:00:00",
+          183.69,
+          "P",
+          1.0
+        ],
+        [
+          "P:ROW-3013",
+          "CUS-301",
+          "APPLIED",
+          0.0,
+          0.0,
+          335.43,
+          335.43,
+          0.0,
+          0.0,
+          "INV-3013",
+          "2027-01-25 12:00:00",
+          335.43,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3014",
+          "CUS-301",
+          "DUPLICATE",
+          1.0,
+          183.69,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3001",
+          "2027-01-23 12:00:00",
+          183.69,
+          "P",
+          2.0
+        ],
+        [
+          "P:ROW-3015",
+          "CUS-303",
+          "APPLIED",
+          0.0,
+          0.0,
+          215.73,
+          215.73,
+          0.0,
+          0.0,
+          "INV-3015",
+          "2027-01-31 12:00:00",
+          215.73,
+          "P",
+          0.0
+        ],
+        [
+          "P:ROW-3016",
+          "CUS-304",
+          "FUTURE",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          "INV-3016",
+          "2027-02-02 12:00:00",
+          225.79,
+          "P",
+          0.0
+        ]
+      ]
+    },
+    {
+      "sheet": "Exception Report",
+      "name": "Exceptions Pivot",
+      "table_uuid": "097F5B3B-F6CC-4A07-B982-4701A2A700F4",
+      "native_pivot_flag": true,
+      "has_pivot_owner": true,
+      "header_rows": 2,
+      "cached_values": [
+        [
+          "Customer ID",
+          "CUS-302",
+          null,
+          "CUS-303",
+          null,
+          "CUS-301",
+          null,
+          "CUS-304",
+          null
+        ],
+        [
+          "Reason",
+          "Review Amount (Sum)",
+          "Source Key (Count All)",
+          "Review Amount (Sum)",
+          "Source Key (Count All)",
+          "Review Amount (Sum)",
+          "Source Key (Count All)",
+          "Review Amount (Sum)",
+          "Source Key (Count All)"
+        ],
+        [
+          "CREDIT_APPLIED",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "FUTURE",
+          null,
+          null,
+          null,
+          null,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          "UNKNOWN_INVOICE",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          248.04,
+          2.0
+        ],
+        [
+          "CUSTOMER_MISMATCH",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          217.79999999999998,
+          2.0
+        ],
+        [
+          "FUTURE_INVOICE",
+          247.62,
+          2.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "APPLIED",
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          null,
+          null
+        ],
+        [
+          "NO_INVOICE",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          115.13,
+          1.0
+        ],
+        [
+          "DUPLICATE",
+          null,
+          null,
+          null,
+          null,
+          367.38,
+          2.0,
+          null,
+          null
+        ]
+      ],
+      "pivot_owner_raw": {
+        "pivot_owner_uid": {
+          "lower": "525457664471957274",
+          "upper": "17582237259502420665"
+        },
+        "grouping_columns_for_rows": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "14495812986674319537",
+                "upper": "12817664239123852485"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "2829796447567012345",
+                "upper": "10910535124776834946"
+              }
+            }
+          ]
+        },
+        "grouping_columns_for_columns": {
+          "group_column": [
+            {
+              "column_uid": {
+                "lower": "6582624605735270769",
+                "upper": "5238564995416213999"
+              },
+              "grouping_type": 0,
+              "grouping_column_uid": {
+                "lower": "3768659813304836335",
+                "upper": "16477447979946090399"
+              }
+            }
+          ]
+        },
+        "aggregate_columns": {
+          "aggregates": [
+            {
+              "column_uid": {
+                "lower": "7134802604187433347",
+                "upper": "6198181506218246386"
+              },
+              "level": 0,
+              "agg_type": 2,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "7297334740258028735",
+                "upper": "2617392785802413970"
+              }
+            },
+            {
+              "column_uid": {
+                "lower": "8538162393994699064",
+                "upper": "2798982188583304503"
+              },
+              "level": 0,
+              "agg_type": 1,
+              "show_as_type": 0,
+              "column_aggregate_uid": {
+                "lower": "14360671348709426787",
+                "upper": "3620355923425451451"
+              }
+            }
+          ]
+        },
+        "flattening_dimension": 1,
+        "is_empty_pivot": false,
+        "source_table_uid": {
+          "lower": "4273592899531700043",
+          "upper": "7180039202793504927"
+        },
+        "refresh_timestamp": 818634355.4757,
+        "grpg_col_options_map": {
+          "identifier": "951711"
+        },
+        "hide_grand_total_rows": false,
+        "source_table_name": "Exceptions",
+        "hide_grand_total_columns": false,
+        "formula_store": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 2201483083,
+                          "uuid_w1": 995023385,
+                          "uuid_w2": 199409823,
+                          "uuid_w3": 1671733149
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "refresh_uid": {
+          "lower": "15367059871986854097",
+          "upper": "10007357514904017594"
+        },
+        "row_column_rule_change_uid": {
+          "lower": "7371064509058491142",
+          "upper": "13764108117361371298"
+        },
+        "aggregate_rule_change_uid": {
+          "lower": "18393313659385728500",
+          "upper": "11299186246482547645"
+        }
+      },
+      "source_resolved": true,
+      "source": {
+        "sheet": "Exceptions",
+        "name": "Exceptions",
+        "table_uuid": "4BF73783-19DA-4E3B-9FC0-E20B9D9FA463",
+        "reference_formulas": {
+          "next_formula_index": 0,
+          "formulas": [
+            {
+              "formula_index": 0,
+              "formula": {
+                "AST_node_array": {
+                  "AST_node": [
+                    {
+                      "AST_node_type": "CELL_REFERENCE_NODE",
+                      "AST_column": {
+                        "column": 0,
+                        "absolute": true
+                      },
+                      "AST_row": {
+                        "row": 0,
+                        "absolute": true
+                      },
+                      "AST_cross_table_reference_extra_info": {
+                        "table_id": {
+                          "uuid_w0": 2201483083,
+                          "uuid_w1": 995023385,
+                          "uuid_w2": 199409823,
+                          "uuid_w3": 1671733149
+                        }
+                      }
+                    },
+                    {
+                      "AST_node_type": "FUNCTION_NODE",
+                      "AST_function_node_index": 168,
+                      "AST_function_node_numArgs": 1
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "coverage": "whole_table"
+      },
+      "rows": [
+        {
+          "source_column": {
+            "index": 2,
+            "headers": [
+              "Reason"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "14495812986674319537",
+              "upper": "12817664239123852485"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "2829796447567012345",
+              "upper": "10910535124776834946"
+            }
+          }
+        }
+      ],
+      "columns": [
+        {
+          "source_column": {
+            "index": 1,
+            "headers": [
+              "Customer ID"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "6582624605735270769",
+              "upper": "5238564995416213999"
+            },
+            "grouping_type": 0,
+            "grouping_column_uid": {
+              "lower": "3768659813304836335",
+              "upper": "16477447979946090399"
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "source_column": {
+            "index": 4,
+            "headers": [
+              "Review Amount"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "7134802604187433347",
+              "upper": "6198181506218246386"
+            },
+            "level": 0,
+            "agg_type": 2,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "7297334740258028735",
+              "upper": "2617392785802413970"
+            }
+          },
+          "aggregation": "sum",
+          "show_as_type": 0
+        },
+        {
+          "source_column": {
+            "index": 0,
+            "headers": [
+              "Source Key"
+            ]
+          },
+          "raw": {
+            "column_uid": {
+              "lower": "8538162393994699064",
+              "upper": "2798982188583304503"
+            },
+            "level": 0,
+            "agg_type": 1,
+            "show_as_type": 0,
+            "column_aggregate_uid": {
+              "lower": "14360671348709426787",
+              "upper": "3620355923425451451"
+            }
+          },
+          "aggregation": "count_all",
+          "show_as_type": 0
+        }
+      ],
+      "hidden_rows": [
+        "FUTURE",
+        "CREDIT_APPLIED",
+        "APPLIED"
+      ],
+      "hidden_columns": [
+        {
+          "category": "CUS-303",
+          "measure_index": 1
+        },
+        {
+          "category": "CUS-303",
+          "measure_index": 0
+        }
+      ],
+      "visibility_resolved": true,
+      "grand_totals": {
+        "rows": true,
+        "columns": true
+      },
+      "filter_archives": {
+        "pivot.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 51,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 0,
+                    "table_uid": {
+                      "lower": "525457664471957257",
+                      "upper": "17582237259502420665"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 0,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 995852041,
+                            "uuid_w1": 122342646,
+                            "uuid_w2": 21463737,
+                            "uuid_w3": 4093683618
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 69,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 96,
+                        "AST_function_node_numArgs": 1
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        },
+        "pivot.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 50,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 0,
+                    "table_uid": {
+                      "lower": "525457664471957257",
+                      "upper": "17582237259502420665"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 0,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 995852041,
+                            "uuid_w1": 122342646,
+                            "uuid_w2": 21463737,
+                            "uuid_w3": 4093683618
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 69,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 96,
+                        "AST_function_node_numArgs": 1
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "source.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].column_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": false,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0
+          ]
+        },
+        "pivot_source_cache.hidden_states_owner.hidden_states[0].row_hidden_state_extent.filter_set": {
+          "type": "FilterSetArchiveTypeAll",
+          "is_enabled": true,
+          "needs_formula_rewrite_for_import": false,
+          "filter_offsets": [
+            0,
+            1
+          ],
+          "filter_rules": [
+            {
+              "predicate": {
+                "predicate_type": 57,
+                "qualifier1": 0,
+                "qualifier2": 0,
+                "param_value0": {
+                  "arg_type": 4,
+                  "relative_cell_ref": {
+                    "relative_row_offset": 0,
+                    "relative_column_offset": 2,
+                    "table_uid": {
+                      "lower": "525457664471957357",
+                      "upper": "17582237259502420665"
+                    },
+                    "preserve_column": false,
+                    "preserve_row": false,
+                    "is_spanning_column": false,
+                    "is_spanning_row": false
+                  },
+                  "preserve_row": false,
+                  "preserve_column": false
+                },
+                "param_value1": {
+                  "arg_type": 0
+                },
+                "param_value2": {
+                  "arg_type": 0
+                },
+                "formula": {
+                  "AST_node_array": {
+                    "AST_node": [
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 2,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 995852141,
+                            "uuid_w1": 122342646,
+                            "uuid_w2": 21463737,
+                            "uuid_w3": 4093683618
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "NUMBER_NODE",
+                        "AST_number_node_number": 0.0,
+                        "AST_number_node_decimal_low": "0",
+                        "AST_number_node_decimal_high": "3476778912330022912"
+                      },
+                      {
+                        "AST_node_type": "GREATER_THAN_NODE"
+                      },
+                      {
+                        "AST_node_type": "CELL_REFERENCE_NODE",
+                        "AST_column": {
+                          "column": 2,
+                          "absolute": false
+                        },
+                        "AST_row": {
+                          "row": 0,
+                          "absolute": false
+                        },
+                        "AST_cross_table_reference_extra_info": {
+                          "table_id": {
+                            "uuid_w0": 995852141,
+                            "uuid_w1": 122342646,
+                            "uuid_w2": 21463737,
+                            "uuid_w3": 4093683618
+                          }
+                        }
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 304,
+                        "AST_function_node_numArgs": 1
+                      },
+                      {
+                        "AST_node_type": "FUNCTION_NODE",
+                        "AST_function_node_index": 7,
+                        "AST_function_node_numArgs": 2
+                      }
+                    ]
+                  }
+                },
+                "for_conditional_style": false
+              }
+            }
+          ]
+        }
+      },
+      "pivot_source_cache": {
+        "table_uuid": "6D7F5B3B-F6CC-4A07-B982-4701A2A700F4",
+        "values": [
+          [
+            "Source Key",
+            "Customer ID",
+            "Reason",
+            "Needs Review",
+            "Review Amount",
+            "Recognized Cash",
+            "Applied Cash",
+            "Unapplied Cash",
+            "Recognized Credit",
+            "Invoice ID helper",
+            "Date helper",
+            "Amount helper",
+            "Type helper",
+            "Duplicate helper"
+          ],
+          [
+            "C:CN-3001",
+            "CUS-302",
+            "CREDIT_APPLIED",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            213.03,
+            "INV-3006",
+            "2027-01-31 12:00:00",
+            213.03,
+            "C",
+            0.0
+          ],
+          [
+            "C:CN-3002",
+            "CUS-303",
+            "CREDIT_APPLIED",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1104.11,
+            "INV-3007",
+            "2027-01-29 12:00:00",
+            1104.11,
+            "C",
+            0.0
+          ],
+          [
+            "C:CN-3003",
+            "CUS-301",
+            "FUTURE",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3005",
+            "2027-02-01 12:00:00",
+            183.09,
+            "C",
+            0.0
+          ],
+          [
+            "C:CN-3004",
+            "CUS-304",
+            "UNKNOWN_INVOICE",
+            1.0,
+            93.21000000000001,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-MISSING",
+            "2027-01-30 12:00:00",
+            93.21000000000001,
+            "C",
+            0.0
+          ],
+          [
+            "C:CN-3005",
+            "CUS-304",
+            "CUSTOMER_MISMATCH",
+            1.0,
+            83.27,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3009",
+            "2027-01-30 12:00:00",
+            83.27,
+            "C",
+            0.0
+          ],
+          [
+            "C:CN-3006",
+            "CUS-302",
+            "FUTURE_INVOICE",
+            1.0,
+            73.39,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3010",
+            "2027-01-30 12:00:00",
+            73.39,
+            "C",
+            0.0
+          ],
+          [
+            "C:CN-3007",
+            "CUS-302",
+            "CREDIT_APPLIED",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            273.81,
+            "INV-3014",
+            "2027-01-28 12:00:00",
+            273.81,
+            "C",
+            0.0
+          ],
+          [
+            "P:ROW-3001",
+            "CUS-301",
+            "APPLIED",
+            0.0,
+            0.0,
+            183.69,
+            183.69,
+            0.0,
+            0.0,
+            "INV-3001",
+            "2027-01-23 12:00:00",
+            183.69,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3002",
+            "CUS-301",
+            "APPLIED",
+            0.0,
+            0.0,
+            123.50999999999999,
+            123.50999999999999,
+            0.0,
+            0.0,
+            "INV-3001",
+            "2027-01-31 12:00:00",
+            123.50999999999999,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3003",
+            "CUS-302",
+            "APPLIED",
+            0.0,
+            0.0,
+            729.11,
+            729.11,
+            0.0,
+            0.0,
+            "INV-3002",
+            "2027-01-28 12:00:00",
+            729.11,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3004",
+            "CUS-303",
+            "APPLIED",
+            0.0,
+            0.0,
+            927.56,
+            927.56,
+            0.0,
+            0.0,
+            "INV-3003",
+            "2027-01-29 12:00:00",
+            927.56,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3005",
+            "CUS-304",
+            "FUTURE",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3004",
+            "2027-02-01 12:00:00",
+            283.33,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3006",
+            "CUS-301",
+            "APPLIED",
+            0.0,
+            0.0,
+            233.63,
+            233.63,
+            0.0,
+            0.0,
+            "INV-3005",
+            "2027-01-31 12:00:00",
+            233.63,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3007",
+            "CUS-301",
+            "APPLIED",
+            0.0,
+            0.0,
+            193.93,
+            193.93,
+            0.0,
+            0.0,
+            "INV-3009",
+            "2027-01-30 12:00:00",
+            193.93,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3008",
+            "CUS-302",
+            "FUTURE_INVOICE",
+            1.0,
+            174.23,
+            174.23,
+            0.0,
+            174.23,
+            0.0,
+            "INV-3010",
+            "2027-01-30 12:00:00",
+            174.23,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3009",
+            "CUS-304",
+            "CUSTOMER_MISMATCH",
+            1.0,
+            134.53,
+            134.53,
+            0.0,
+            134.53,
+            0.0,
+            "INV-3011",
+            "2027-01-27 12:00:00",
+            134.53,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3010",
+            "CUS-304",
+            "UNKNOWN_INVOICE",
+            1.0,
+            154.82999999999998,
+            154.82999999999998,
+            0.0,
+            154.82999999999998,
+            0.0,
+            "INV-MISSING",
+            "2027-01-26 12:00:00",
+            154.82999999999998,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3011",
+            "CUS-304",
+            "NO_INVOICE",
+            1.0,
+            115.13,
+            115.13,
+            0.0,
+            115.13,
+            0.0,
+            0.0,
+            "2027-01-30 12:00:00",
+            115.13,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3012",
+            "CUS-301",
+            "DUPLICATE",
+            1.0,
+            183.69,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3001",
+            "2027-01-23 12:00:00",
+            183.69,
+            "P",
+            1.0
+          ],
+          [
+            "P:ROW-3013",
+            "CUS-301",
+            "APPLIED",
+            0.0,
+            0.0,
+            335.43,
+            335.43,
+            0.0,
+            0.0,
+            "INV-3013",
+            "2027-01-25 12:00:00",
+            335.43,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3014",
+            "CUS-301",
+            "DUPLICATE",
+            1.0,
+            183.69,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3001",
+            "2027-01-23 12:00:00",
+            183.69,
+            "P",
+            2.0
+          ],
+          [
+            "P:ROW-3015",
+            "CUS-303",
+            "APPLIED",
+            0.0,
+            0.0,
+            215.73,
+            215.73,
+            0.0,
+            0.0,
+            "INV-3015",
+            "2027-01-31 12:00:00",
+            215.73,
+            "P",
+            0.0
+          ],
+          [
+            "P:ROW-3016",
+            "CUS-304",
+            "FUTURE",
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            "INV-3016",
+            "2027-02-02 12:00:00",
+            225.79,
+            "P",
+            0.0
+          ]
+        ],
+        "column_uids": {
+          "sorted_column_uids": [
+            {
+              "lower": "9395521779694897018",
+              "upper": "440474423541823161"
+            },
+            {
+              "lower": "12342039252074835745",
+              "upper": "1120748272369598142"
+            },
+            {
+              "lower": "4126242127102825316",
+              "upper": "2409182171805627311"
+            },
+            {
+              "lower": "8538162393994699064",
+              "upper": "2798982188583304503"
+            },
+            {
+              "lower": "2037077933880578113",
+              "upper": "3262612010447420081"
+            },
+            {
+              "lower": "6582624605735270769",
+              "upper": "5238564995416213999"
+            },
+            {
+              "lower": "4198349557689333312",
+              "upper": "5563209885475146655"
+            },
+            {
+              "lower": "7134802604187433347",
+              "upper": "6198181506218246386"
+            },
+            {
+              "lower": "17602112284226399607",
+              "upper": "7313886169927102894"
+            },
+            {
+              "lower": "6938888018791330164",
+              "upper": "11147813754831733402"
+            },
+            {
+              "lower": "14495812986674319537",
+              "upper": "12817664239123852485"
+            },
+            {
+              "lower": "12485897589394737671",
+              "upper": "16691540949736030100"
+            },
+            {
+              "lower": "17026783485865831993",
+              "upper": "16909589456305068165"
+            },
+            {
+              "lower": "1100721835000767662",
+              "upper": "16972082801250780324"
+            }
+          ],
+          "column_index_for_uid": [
+            3,
+            5,
+            7,
+            0,
+            8,
+            1,
+            12,
+            4,
+            6,
+            11,
+            2,
+            10,
+            13,
+            9
+          ],
+          "column_uid_for_index": [
+            3,
+            5,
+            10,
+            0,
+            7,
+            1,
+            8,
+            2,
+            4,
+            13,
+            11,
+            9,
+            6,
+            12
+          ],
+          "sorted_row_uids": [
+            {
+              "lower": "14216108099680542429",
+              "upper": "362254789112903078"
+            },
+            {
+              "lower": "4840777050348683880",
+              "upper": "395576636360005236"
+            },
+            {
+              "lower": "15150400474954435685",
+              "upper": "651374815776287640"
+            },
+            {
+              "lower": "1565241041645991150",
+              "upper": "1230131039621244254"
+            },
+            {
+              "lower": "3978875864387613004",
+              "upper": "1247204567840212488"
+            },
+            {
+              "lower": "17420523127086203161",
+              "upper": "1369220038085380232"
+            },
+            {
+              "lower": "16567613166129922513",
+              "upper": "1494596835256636112"
+            },
+            {
+              "lower": "17096992982299103436",
+              "upper": "2393209442399532452"
+            },
+            {
+              "lower": "6504304687417597455",
+              "upper": "3001123431983942573"
+            },
+            {
+              "lower": "6598549504640432724",
+              "upper": "3425730832529897069"
+            },
+            {
+              "lower": "5710710202937178291",
+              "upper": "3717216903093469615"
+            },
+            {
+              "lower": "4488230525851624032",
+              "upper": "6106298174500932999"
+            },
+            {
+              "lower": "8665210179005353983",
+              "upper": "6331488491245799599"
+            },
+            {
+              "lower": "4870668601617711569",
+              "upper": "6366835872227295746"
+            },
+            {
+              "lower": "9458959923302919155",
+              "upper": "7903743585355651509"
+            },
+            {
+              "lower": "8665105944167671426",
+              "upper": "10105320441799884710"
+            },
+            {
+              "lower": "10448477502565207369",
+              "upper": "12093866280089931662"
+            },
+            {
+              "lower": "11568695642001093798",
+              "upper": "12872773282097172751"
+            },
+            {
+              "lower": "10250596582115027117",
+              "upper": "13365709573312198812"
+            },
+            {
+              "lower": "16369649196174496945",
+              "upper": "13504117086471213461"
+            },
+            {
+              "lower": "4918146022723895476",
+              "upper": "14024740701325818809"
+            },
+            {
+              "lower": "17600820655438618458",
+              "upper": "14061299544259970186"
+            },
+            {
+              "lower": "5210148805449937277",
+              "upper": "15640404491043345836"
+            },
+            {
+              "lower": "3046276795550804826",
+              "upper": "16405709605633413031"
+            }
+          ],
+          "row_index_for_uid": [
+            13,
+            1,
+            11,
+            2,
+            9,
+            5,
+            3,
+            17,
+            18,
+            0,
+            12,
+            10,
+            14,
+            6,
+            15,
+            20,
+            8,
+            7,
+            16,
+            4,
+            19,
+            22,
+            21,
+            23
+          ],
+          "row_uid_for_index": [
+            9,
+            1,
+            3,
+            6,
+            19,
+            5,
+            13,
+            17,
+            16,
+            4,
+            11,
+            2,
+            10,
+            0,
+            12,
+            14,
+            18,
+            7,
+            8,
+            20,
+            15,
+            22,
+            21,
+            23
+          ]
+        }
+      }
+    },
+    {
+      "sheet": "Controls",
+      "name": "Controls",
+      "table_uuid": "88A557CE-0DF9-4D16-97AB-26BCB2CEDEF3",
+      "native_pivot_flag": false,
+      "has_pivot_owner": false,
+      "header_rows": 1,
+      "cached_values": [
+        [
+          "Metric",
+          "Value"
+        ],
+        [
+          "Recognized Cash",
+          3521.31
+        ],
+        [
+          "Applied Cash",
+          2942.5899999999997
+        ],
+        [
+          "Unapplied Cash",
+          578.72
+        ],
+        [
+          "Eligible Gross",
+          18136.65
+        ],
+        [
+          "Credits",
+          1590.9499999999998
+        ],
+        [
+          "Signed Balance",
+          13603.11
+        ],
+        [
+          "Positive Balance",
+          13726.560000000001
+        ],
+        [
+          "Credit Balance",
+          123.45
+        ],
+        [
+          "Review Count",
+          9.0
+        ],
+        [
+          "Review Amount",
+          1195.97
+        ],
+        [
+          "Cash Residual",
+          0.0
+        ],
+        [
+          "Close Residual",
+          0.0
+        ],
+        [
+          "Aging Residual",
+          0.0
+        ]
+      ]
+    }
+  ]
+}

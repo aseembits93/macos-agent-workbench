@@ -1,0 +1,178 @@
+{
+  "source": {
+    "reporting_date": "2026-03-31",
+    "invoices": [
+      {
+        "invoice_id": "NS-3009",
+        "customer": "Alder Studio",
+        "issued": "2026-02-01",
+        "due": "2026-03-03",
+        "amount_cents": 45000
+      },
+      {
+        "invoice_id": "NS-3007",
+        "customer": "Juniper Supply",
+        "issued": "2026-03-01",
+        "due": "2026-03-31",
+        "amount_cents": 54600
+      },
+      {
+        "invoice_id": "NS-3004",
+        "customer": "Marlow Design",
+        "issued": "2026-03-13",
+        "due": "2026-04-12",
+        "amount_cents": 66100
+      },
+      {
+        "invoice_id": "NS-3011",
+        "customer": "Juniper Supply",
+        "issued": "2026-03-01",
+        "due": "2026-03-31",
+        "amount_cents": 75500
+      },
+      {
+        "invoice_id": "NS-3008",
+        "customer": "Marlow Design",
+        "issued": "2026-03-13",
+        "due": "2026-04-12",
+        "amount_cents": 86400
+      },
+      {
+        "invoice_id": "NS-3001",
+        "customer": "Alder Studio",
+        "issued": "2026-02-01",
+        "due": "2026-03-03",
+        "amount_cents": 82400
+      },
+      {
+        "invoice_id": "NS-3010",
+        "customer": "Cedar Books",
+        "issued": "2026-02-21",
+        "due": "2026-03-23",
+        "amount_cents": 28400
+      },
+      {
+        "invoice_id": "NS-3005",
+        "customer": "Alder Studio",
+        "issued": "2026-02-01",
+        "due": "2026-03-03",
+        "amount_cents": 24000
+      },
+      {
+        "invoice_id": "NS-3002",
+        "customer": "Cedar Books",
+        "issued": "2026-02-21",
+        "due": "2026-03-23",
+        "amount_cents": 27700
+      },
+      {
+        "invoice_id": "NS-3006",
+        "customer": "Cedar Books",
+        "issued": "2026-02-21",
+        "due": "2026-03-23",
+        "amount_cents": 43600
+      },
+      {
+        "invoice_id": "NS-3003",
+        "customer": "Juniper Supply",
+        "issued": "2026-03-01",
+        "due": "2026-03-31",
+        "amount_cents": 85900
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "PAY-3011-1",
+        "invoice_id": "NS-3011",
+        "date": "2026-03-19",
+        "amount_cents": 18875
+      },
+      {
+        "payment_id": "PAY-3011-2",
+        "invoice_id": "NS-3011",
+        "date": "2026-03-31",
+        "amount_cents": 18875
+      },
+      {
+        "payment_id": "PAY-3007-3",
+        "invoice_id": "NS-3007",
+        "date": "2026-04-05",
+        "amount_cents": 13650
+      },
+      {
+        "payment_id": "PAY-3004-1",
+        "invoice_id": "NS-3004",
+        "date": "2026-04-09",
+        "amount_cents": 33050
+      },
+      {
+        "payment_id": "PAY-3002-1",
+        "invoice_id": "NS-3002",
+        "date": "2026-03-28",
+        "amount_cents": 27700
+      },
+      {
+        "payment_id": "PAY-3003-1",
+        "invoice_id": "NS-3003",
+        "date": "2026-03-19",
+        "amount_cents": 21475
+      },
+      {
+        "payment_id": "PAY-3010-1",
+        "invoice_id": "NS-3010",
+        "date": "2026-03-28",
+        "amount_cents": 28400
+      },
+      {
+        "payment_id": "PAY-3011-3",
+        "invoice_id": "NS-3011",
+        "date": "2026-04-05",
+        "amount_cents": 18875
+      },
+      {
+        "payment_id": "PAY-3003-2",
+        "invoice_id": "NS-3003",
+        "date": "2026-03-31",
+        "amount_cents": 21475
+      },
+      {
+        "payment_id": "PAY-3003-3",
+        "invoice_id": "NS-3003",
+        "date": "2026-04-05",
+        "amount_cents": 21475
+      },
+      {
+        "payment_id": "PAY-3008-1",
+        "invoice_id": "NS-3008",
+        "date": "2026-04-09",
+        "amount_cents": 43200
+      },
+      {
+        "payment_id": "PAY-3006-1",
+        "invoice_id": "NS-3006",
+        "date": "2026-03-28",
+        "amount_cents": 43600
+      },
+      {
+        "payment_id": "PAY-3007-1",
+        "invoice_id": "NS-3007",
+        "date": "2026-03-19",
+        "amount_cents": 13650
+      },
+      {
+        "payment_id": "PAY-3007-2",
+        "invoice_id": "NS-3007",
+        "date": "2026-03-31",
+        "amount_cents": 13650
+      }
+    ],
+    "customers": [
+      "Juniper Supply",
+      "Cedar Books",
+      "Marlow Design",
+      "Alder Studio"
+    ]
+  },
+  "gold": false,
+  "destination": "/Users/example/Downloads/macos_agent_workbench/assets/receivables/ar-03/receivables.numbers"
+}

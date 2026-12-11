@@ -1,0 +1,94 @@
+F.F                                                                      [100%]Task exception was never retrieved
+future: <Task finished name='Task-3' coro=<Environment.step() done, defined at /Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21/src/macos_agent_workbench/environment.py:215> exception=InfrastructureError('Screenshot response exceeded 30 seconds')>
+Traceback (most recent call last):
+  File "/Users/example/.local/share/uv/python/cpython-3.13.7-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21/tests/test_environment.py", line 205, in delayed_capture
+    await release.wait()
+  File "/Users/example/.local/share/uv/python/cpython-3.13.7-macos-aarch64-none/lib/python3.13/asyncio/locks.py", line 213, in wait
+    await fut
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21/src/macos_agent_workbench/environment.py", line 175, in _capture
+    png = await asyncio.wait_for(self.backend.capture(), timeout=30)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/example/.local/share/uv/python/cpython-3.13.7-macos-aarch64-none/lib/python3.13/asyncio/tasks.py", line 506, in wait_for
+    async with timeouts.timeout(timeout):
+               ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/example/.local/share/uv/python/cpython-3.13.7-macos-aarch64-none/lib/python3.13/asyncio/timeouts.py", line 116, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21/src/macos_agent_workbench/environment.py", line 258, in step
+    obs = await self._observe("waited" if parsed.kind == "wait" else "delivered")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21/src/macos_agent_workbench/environment.py", line 197, in _observe
+    png, width, height = await self._capture()
+                         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/example/Downloads/macos_agent_workbench/.cache/release-checkout-v21/src/macos_agent_workbench/environment.py", line 177, in _capture
+    raise InfrastructureError("Screenshot response exceeded 30 seconds") from error
+macos_agent_workbench.policy.InfrastructureError: Screenshot response exceeded 30 seconds
+
+=================================== FAILURES ===================================
+____ test_capture_queue_does_not_start_input_delivery_or_stop_guard_polling ____
+
+backend = <conftest.FakeBackend object at 0x10966bcb0>
+tmp_path = PosixPath('/private/var/folders/gt/6989l91x4ls_47vdhp33t7sm0000gn/T/pytest-of-aseemsaxena/pytest-98/test_capture_queue_does_not_st0')
+
+    async def test_capture_queue_does_not_start_input_delivery_or_stop_guard_polling(backend, tmp_path):
+        async with Environment(backend, tmp_path, monitor_interval=.01) as env:
+            obs = await env.reset("receivables", "ar-01")
+            capturing, release = asyncio.Event(), asyncio.Event()
+    
+            async def delayed_capture():
+                capturing.set()
+                await release.wait()
+                return backend.png
+    
+            backend.capture = delayed_capture
+            await asyncio.wait_for(capturing.wait(), .5)
+            sequence = backend.sequence
+            action = asyncio.create_task(env.step({"kind": "key", "keys": ["escape"],
+                                                   "observation_id": obs.observation_id}))
+            await asyncio.sleep(.05)
+>           assert not backend.calls and env._actions == 0
+E           AssertionError: assert (not [('press_key', {'key': 'escape', 'scope': 'desktop'})])
+E            +  where [('press_key', {'key': 'escape', 'scope': 'desktop'})] = <conftest.FakeBackend object at 0x10966bcb0>.calls
+
+tests/test_environment.py:214: AssertionError
+____________ test_observation_and_recording_captures_are_serialized ____________
+
+backend = <conftest.FakeBackend object at 0x10974e350>
+tmp_path = PosixPath('/private/var/folders/gt/6989l91x4ls_47vdhp33t7sm0000gn/T/pytest-of-aseemsaxena/pytest-98/test_observation_and_recording0')
+
+    async def test_observation_and_recording_captures_are_serialized(backend, tmp_path):
+        async with Environment(backend, tmp_path) as env:
+            await env.reset("receivables", "ar-01")
+            await env._stop_monitor()
+            active, maximum = 0, 0
+    
+            async def delayed_capture():
+                nonlocal active, maximum
+                active += 1
+                maximum = max(maximum, active)
+                await asyncio.sleep(.01)
+                active -= 1
+                return backend.png
+    
+            backend.capture = delayed_capture
+            await asyncio.gather(env._capture(), env.observe(), env._capture())
+>           assert maximum == 1
+E           assert 3 == 1
+
+tests/test_environment.py:262: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_environment.py::test_capture_queue_does_not_start_input_delivery_or_stop_guard_polling
+FAILED tests/test_environment.py::test_observation_and_recording_captures_are_serialized
+2 failed, 1 passed, 28 deselected in 30.23s

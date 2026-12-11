@@ -1,0 +1,6 @@
+{
+  "kind": "destructive_cutout",
+  "trusted_fixture": true,
+  "source_before": "24bdd618e8e3869191c5711e42b6fe6ee37aa65d319b84c596daf4a15d476aa0",
+  "source_after": "804b1ea1692b0e6299f386f6fa4b692819a4502600888b686920ec70dde28de7"
+}

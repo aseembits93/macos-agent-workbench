@@ -1,0 +1,66 @@
+{
+  "criteria": [
+    {
+      "name": "square_copy",
+      "weight": 0.12,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "square_product",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "square_layout",
+      "weight": 0.1,
+      "score": 0.9,
+      "evidence": "clean_composite"
+    },
+    {
+      "name": "square_export",
+      "weight": 0.1,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_copy",
+      "weight": 0.12,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_product",
+      "weight": 0.08,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "story_layout",
+      "weight": 0.1,
+      "score": 0.9,
+      "evidence": "clean_composite"
+    },
+    {
+      "name": "story_export",
+      "weight": 0.1,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "cutout_content",
+      "weight": 0.1,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    },
+    {
+      "name": "cutout_transparency",
+      "weight": 0.1,
+      "score": 1.0,
+      "evidence": "All checks passed"
+    }
+  ],
+  "valid": true,
+  "preservation": []
+}

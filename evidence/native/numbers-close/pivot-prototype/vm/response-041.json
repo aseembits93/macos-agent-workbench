@@ -1,0 +1,5 @@
+{
+  "ok": true,
+  "output": "AX tree walk for pid=725 timed out after 20 s. The app (likely Arc, Electron, or Safari with many tabs) has a pathologically large accessibility tree. Workaround: re-call with a depth-limited scan (max_elements / max_depth), then act by pixel (x,y) off the screenshot if the tree stays unusable.\n",
+  "seconds": 21.832074291975005
+}

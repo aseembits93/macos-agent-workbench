@@ -1,0 +1,16 @@
+pfctl: Use of -f option, could result in flushing of rules
+present in the main ruleset added by the system at startup.
+See /etc/pf.conf for further details.
+
+No ALTQ support in kernel
+ALTQ related functions disabled
+No ALTQ support in kernel
+ALTQ related functions disabled
+pf enabled
+No ALTQ support in kernel
+ALTQ related functions disabled
+pkill: signalling pid 486: Operation not permitted
+pkill: signalling pid 532: Operation not permitted
+pkill: signalling pid 625: Operation not permitted
+pkill: signalling pid 879: Operation not permitted
+pkill: signalling pid 1613: Operation not permitted

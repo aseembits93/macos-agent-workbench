@@ -1,0 +1,38 @@
+{
+  "criteria": [
+    {
+      "name": "paid",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Source records, customer keys, or reporting date changed"
+    },
+    {
+      "name": "outstanding",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Source records, customer keys, or reporting date changed"
+    },
+    {
+      "name": "overdue",
+      "weight": 0.2,
+      "score": 0.0,
+      "evidence": "Source records, customer keys, or reporting date changed"
+    },
+    {
+      "name": "customers",
+      "weight": 0.25,
+      "score": 0.0,
+      "evidence": "Source records, customer keys, or reporting date changed"
+    },
+    {
+      "name": "formulas",
+      "weight": 0.15,
+      "score": 0.0,
+      "evidence": "Source records, customer keys, or reporting date changed"
+    }
+  ],
+  "valid": false,
+  "preservation": [
+    "Source records, customer keys, or reporting date changed"
+  ]
+}

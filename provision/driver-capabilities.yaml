@@ -1,0 +1,17 @@
+version: 3
+expires_after: 2h
+idle_timeout: 65m
+allow:
+  tools:
+    - check_permissions
+    - get_desktop_state
+    - click
+    - move_cursor
+    - drag
+    - scroll
+    - type_text
+    - press_key
+    - hotkey
+resources:
+  desktop:
+    display: true

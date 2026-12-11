@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "layouts": {
+    "square": {
+      "preservation": [
+        "Original Logo artwork missing, duplicated, resized or changed"
+      ],
+      "checks": {}
+    },
+    "story": {
+      "preservation": [
+        "Original Logo artwork missing, duplicated, resized or changed"
+      ],
+      "checks": {}
+    },
+    "banner": {
+      "preservation": [
+        "Original Logo artwork missing, duplicated, resized or changed"
+      ],
+      "checks": {}
+    }
+  },
+  "cutout": {
+    "content": true,
+    "transparency": true,
+    "matches_project": true
+  }
+}

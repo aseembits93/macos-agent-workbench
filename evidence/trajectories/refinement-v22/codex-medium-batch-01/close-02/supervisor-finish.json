@@ -1,0 +1,18 @@
+{
+  "episode_id": "2cc91a6cb7a646c8acf8cfad1feeb87e",
+  "artifact_score": 0.0,
+  "reward": 0.0,
+  "strict_success": false,
+  "interaction_policy": "unverified",
+  "termination_reason": "infrastructure_failure",
+  "grade": {
+    "criteria": [],
+    "valid": false,
+    "preservation": [
+      "Verification unavailable"
+    ]
+  },
+  "actions": 0,
+  "elapsed_seconds": 30.794,
+  "infrastructure_error": "Episode initialization failed: ssh failed (255): Connection timed out during banner exchange\r\nConnection to 192.168.64.207 port 22 timed out\r\n"
+}

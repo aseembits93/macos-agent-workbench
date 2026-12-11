@@ -1,0 +1,65 @@
+{
+  "data": [
+    {
+      "name": "adk-docs",
+      "environmentId": null,
+      "runtimeStatus": "disabled",
+      "pluginId": null,
+      "httpOrigin": null,
+      "serverInfo": null,
+      "serverCapabilities": null,
+      "toolListMeta": null,
+      "tools": {},
+      "toolsError": null,
+      "resources": [],
+      "resourceTemplates": [],
+      "authStatus": "unsupported"
+    },
+    {
+      "name": "computer-use",
+      "environmentId": null,
+      "runtimeStatus": "disabled",
+      "pluginId": null,
+      "httpOrigin": null,
+      "serverInfo": null,
+      "serverCapabilities": null,
+      "toolListMeta": null,
+      "tools": {},
+      "toolsError": null,
+      "resources": [],
+      "resourceTemplates": [],
+      "authStatus": "unsupported"
+    },
+    {
+      "name": "node_repl",
+      "environmentId": null,
+      "runtimeStatus": "disabled",
+      "pluginId": null,
+      "httpOrigin": null,
+      "serverInfo": null,
+      "serverCapabilities": null,
+      "toolListMeta": null,
+      "tools": {},
+      "toolsError": null,
+      "resources": [],
+      "resourceTemplates": [],
+      "authStatus": "unsupported"
+    },
+    {
+      "name": "webmcp",
+      "environmentId": null,
+      "runtimeStatus": "disabled",
+      "pluginId": null,
+      "httpOrigin": null,
+      "serverInfo": null,
+      "serverCapabilities": null,
+      "toolListMeta": null,
+      "tools": {},
+      "toolsError": null,
+      "resources": [],
+      "resourceTemplates": [],
+      "authStatus": "unsupported"
+    }
+  ],
+  "nextCursor": null
+}

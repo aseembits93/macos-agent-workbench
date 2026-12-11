@@ -1,0 +1,38 @@
+{
+  "close-01": {
+    "preserved": true,
+    "scores": {
+      "cash_and_credit": 0.0,
+      "exceptions": 0.0,
+      "invoice_close": 0.0,
+      "aging": 0.0,
+      "controls": 0.0
+    },
+    "formula_coverage": 0.0,
+    "extract_seconds": 23.07616695901379
+  },
+  "close-02": {
+    "preserved": true,
+    "scores": {
+      "cash_and_credit": 0.0,
+      "exceptions": 0.0,
+      "invoice_close": 0.09523809523809523,
+      "aging": 0.0,
+      "controls": 0.0
+    },
+    "formula_coverage": 0.04013377926421405,
+    "extract_seconds": 23.494837458012626
+  },
+  "close-03": {
+    "preserved": true,
+    "scores": {
+      "cash_and_credit": 0.7708333333333334,
+      "exceptions": 0.5208333333333334,
+      "invoice_close": 0.7053571428571428,
+      "aging": 0.15625,
+      "controls": 0.5
+    },
+    "formula_coverage": 0.0,
+    "extract_seconds": 25.723984832991846
+  }
+}

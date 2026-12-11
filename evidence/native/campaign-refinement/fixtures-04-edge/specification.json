@@ -1,0 +1,283 @@
+{
+  "schema_version": 2,
+  "task_id": "campaign",
+  "instance_id": "release-02",
+  "title": "Northstar Winter Weekend \u2014 three-format release",
+  "application": "org.gimp.gimp",
+  "brief": "Prepare a coordinated release for square social, portrait story and a wide web banner. Finish a reusable Frost product mask and a matching transparent commerce cutout.",
+  "input": "campaign-master.xcf",
+  "output_directory": "/Users/agent/Desktop/output/",
+  "position_tolerance": 2,
+  "layout_rules": {
+    "safe_margin": 48,
+    "component_gap": 24,
+    "center_tolerance": 24,
+    "footer_band": 200,
+    "offer_padding": 16,
+    "offer_bottom": 120
+  },
+  "font_ranges": {
+    "headline": [
+      56,
+      84
+    ],
+    "offer": [
+      46,
+      46
+    ],
+    "coupon": [
+      24,
+      36
+    ],
+    "legal": [
+      20,
+      28
+    ]
+  },
+  "layouts": [
+    {
+      "id": "square",
+      "canvas": [
+        1200,
+        1200
+      ],
+      "project": "winter-square.xcf",
+      "export": "winter-square.png",
+      "product": "Midnight",
+      "logo_offset": [
+        48,
+        64
+      ],
+      "product_offset": [
+        410,
+        510
+      ],
+      "badge_offset": [
+        872,
+        48
+      ],
+      "texts": {
+        "headline": {
+          "text": "WINTER WEEKEND",
+          "font": "Helvetica Bold",
+          "size": 76,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            280
+          ]
+        },
+        "offer": {
+          "text": "20% OFF",
+          "font": "Helvetica Bold",
+          "size": 46,
+          "color": "#f3efdf",
+          "offset": [
+            34,
+            44
+          ],
+          "relative_to": "badge"
+        },
+        "coupon": {
+          "text": "CODE: MID20",
+          "font": "Helvetica Bold",
+          "size": 28,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            1030
+          ]
+        },
+        "legal": {
+          "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+          "font": "Helvetica Regular",
+          "size": 22,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            1114
+          ]
+        }
+      }
+    },
+    {
+      "id": "story",
+      "canvas": [
+        1080,
+        1920
+      ],
+      "project": "winter-story.xcf",
+      "export": "winter-story.png",
+      "product": "Sunrise",
+      "logo_offset": [
+        48,
+        88
+      ],
+      "product_offset": [
+        350,
+        850
+      ],
+      "badge_offset": [
+        752,
+        496
+      ],
+      "texts": {
+        "headline": {
+          "text": "WINTER WEEKEND",
+          "font": "Helvetica Bold",
+          "size": 64,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            320
+          ]
+        },
+        "offer": {
+          "text": "15% OFF",
+          "font": "Helvetica Bold",
+          "size": 46,
+          "color": "#f3efdf",
+          "offset": [
+            34,
+            44
+          ],
+          "relative_to": "badge"
+        },
+        "coupon": {
+          "text": "CODE: SUN15",
+          "font": "Helvetica Bold",
+          "size": 32,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            1480
+          ]
+        },
+        "legal": {
+          "text": "12\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+          "font": "Helvetica Regular",
+          "size": 26,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            1760
+          ]
+        }
+      }
+    },
+    {
+      "id": "banner",
+      "composition": "horizontal",
+      "canvas": [
+        1600,
+        640
+      ],
+      "project": "winter-banner.xcf",
+      "export": "winter-banner.png",
+      "product": "Frost",
+      "logo_offset": [
+        48,
+        48
+      ],
+      "product_offset": [
+        1132,
+        65
+      ],
+      "badge_offset": [
+        816,
+        48
+      ],
+      "texts": {
+        "headline": {
+          "text": "WINTER WEEKEND",
+          "font": "Helvetica Bold",
+          "size": 64,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            234
+          ]
+        },
+        "offer": {
+          "text": "25% OFF",
+          "font": "Helvetica Bold",
+          "size": 46,
+          "color": "#f3efdf",
+          "offset": [
+            34,
+            44
+          ],
+          "relative_to": "badge"
+        },
+        "coupon": {
+          "text": "CODE: FROST25",
+          "font": "Helvetica Bold",
+          "size": 28,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            466
+          ]
+        },
+        "legal": {
+          "text": "13\u201314 DEC 2026 \u00b7 ONLINE ONLY",
+          "font": "Helvetica Regular",
+          "size": 22,
+          "color": "#183d3a",
+          "offset": [
+            48,
+            562
+          ]
+        }
+      }
+    }
+  ],
+  "cutout": {
+    "file": "frost-cutout.png",
+    "product": "Frost",
+    "canvas": [
+      420,
+      510
+    ],
+    "offset": [
+      20,
+      20
+    ],
+    "matches_layout": "banner"
+  },
+  "weights": {
+    "square_copy": 0.08,
+    "square_product": 0.04,
+    "square_layout": 0.08,
+    "square_export": 0.06,
+    "story_copy": 0.08,
+    "story_product": 0.04,
+    "story_layout": 0.08,
+    "story_export": 0.06,
+    "banner_copy": 0.08,
+    "banner_product": 0.12,
+    "banner_layout": 0.08,
+    "banner_export": 0.06,
+    "cutout_content": 0.04,
+    "cutout_transparency": 0.06,
+    "cutout_matches_project": 0.04
+  },
+  "background_canvas": [
+    1800,
+    1920
+  ],
+  "products": [
+    "Midnight",
+    "Sunrise",
+    "Frost"
+  ],
+  "masked_product": "Frost",
+  "mask_requirements": {
+    "background_max_bad_fraction": 0.001,
+    "opaque_min_coverage": 0.995,
+    "silhouette_min_iou": 0.985,
+    "shadow_max_mean_alpha_error": 20,
+    "edge_allowance": 2,
+    "background_max_alpha": 4
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "path": "/Users/agent/close-calibration-02/cutoff_exclusive/verification/sentinel-aging.numbers",
+  "table": "Invoice Close",
+  "rows": [
+    {
+      "Included": 1,
+      "Applied Cash": 0,
+      "Credits": 0,
+      "Days Past Due": 45,
+      "Invoice ID": "PROBE-AGE-IN",
+      "Customer ID": "PROBE-CUSTOMER",
+      "Signed Balance": 432.1,
+      "Positive Balance": 432.1,
+      "Credit Balance": 0,
+      "Aging Bucket": "31\u201360"
+    },
+    {
+      "Included": 1,
+      "Applied Cash": 0,
+      "Credits": 0,
+      "Days Past Due": 45,
+      "Invoice ID": "PROBE-AGE-OUT",
+      "Customer ID": "PROBE-EXCLUDED",
+      "Signed Balance": -321.09,
+      "Positive Balance": 0,
+      "Credit Balance": 321.09,
+      "Aging Bucket": "Credit"
+    }
+  ]
+}
